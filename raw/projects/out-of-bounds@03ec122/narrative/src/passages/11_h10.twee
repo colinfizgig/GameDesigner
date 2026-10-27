@@ -1,0 +1,64 @@
+:: H10_Arrive [hole-10 portal-painted]
+<<par 4>>
+
+The Natural History wing is a single diorama behind glass: a canyon, painted and modelled. There are ferns, a waterfall and a long-necked dinosaur in plaster. But there's no glass in the frame, and a warm wet wind is blowing out of it. You step through the frame and onto a ledge of black basalt, a mile above the floor of a green chasm.
+
+It's real. The ferns are as big as houses. Steam rises off a river. Birds that aren't birds scream far below.
+
+On the ledge across the chasm stands the twin of the Big Boot, fiberglass and tooled, its toe aimed at a big red iron lever. The rope bridge hangs drawn up against the far wall.
+
+And lying in the ferns by the lever, curled round it like a cat round a warm stove, is a dinosaur the size of a city bus.
+
+<<set $sawLever to true>>\
+* [[Look closer->H10_Look]]
+* [[Back to the rotunda->Museum_Hub]]
+
+:: H10_Look [hole-10]
+<<if $bridgeDown>>The bridge is down, swaying gently over the drop. On the far side the mother dinosaur sleeps on, one huge foot twitching to the music.
+
+<<if not $songPlayed>>She's waking up. You'll need the song.<</if>>
+
+* [[Cross the bridge->H10_Cross]]
+<<else>>The mother dinosaur is curled with her tail across the lever's handle, holding it fast. Whenever a bird screams she lifts her head, looks around and settles again. She isn't asleep, just resting. If anything lands near that lever she'll be up.
+
+The twin boot's toe points straight at the lever. Anything shot out of that toe would hit the handle square.
+
+<<if $songPlayed>>Then you notice: under the screaming of the birds, very faint, from a speaker post someone bolted to the rock, B-7 is playing. The mother dinosaur's eyes are closed. As you watch, she sighs, rolls over off the lever, and sleeps.
+
+Now the lever is free. You need something to hit it from the far side.<<else>>She has to be properly asleep, and not just resting, before the lever can move.<</if>>
+
+<<if $knowsBootTwin>>You know a way to put the ball into that boot.<</if>>
+<</if>>
+
+* [[Back->H10_Arrive]]
+
+:: H10_Lever [hole-10 portal-dark]
+<<set $bridgeDown to true>>\
+The ball vanishes into the heel. Somewhere under the Flats there's a rushing, like a train in a tunnel.
+
+You aren't there to see it, but this is what happens: the ball shoots out of the twin boot's toe on the far ledge of the chasm, flies three feet, and hits the red lever's handle dead square. The lever swings over with a //clank// you can feel through the ground under the Big Boot, and the rope bridge drops across the chasm, unrolling plank over plank.
+
+The ball rolls down the canyon, into the river, and three minutes later, back down the dry riverbed to your feet, green with moss and smelling of rain.
+
+[[Pick it up->H06_Arrive]]
+
+:: H10_Cross [hole-10]
+<<if not $songPlayed>>Halfway across, the bridge creaks, and the mother dinosaur opens one eye as big as a hubcap and looks at you. You back up very slowly.
+
+[[Back->H10_Look]]<<else>>You cross on the swaying planks with the music rising from below, past the mother dinosaur's head. She's so close you could touch her eyelid, which flutters, dreaming. Her breath smells like cut grass.
+
+<<link "Keep going" "H10_Solved">><<stroke>><</link>><</if>>
+
+:: H10_Solved [hole-10]
+<<holed 10>>\
+On the far side, past the lever and the twin boot, a path winds up the canyon wall through the ferns. At the top of it, half buried in the slope at a crazy angle and still faintly glowing, is a flying saucer.
+
+Near the path, the ferns have been cut down in a long clean stripe as wide as a car. The ground there is bare and swept, and the moss on the rocks is gone. Where the stripe crosses the river, the water has stopped flowing, its surface wiped flat and still like a mirror. Even the dinosaurs don't sleep near that stripe.
+
+* [[Climb to the saucer->H11_Arrive]]
+* [[Back across to the rotunda->Museum_Hub]]
+
+:: H10_FarLedge [game hole-10]
+On the far side, past the lever and the twin boot, the canyon wall goes straight up. At the top of it, on a mesa of its own that nothing could climb, half buried at a crazy angle and still faintly glowing, is a flying saucer. The only way up there is a painting.
+
+Near the wall, the ferns have been cut down in a long clean stripe as wide as a car. The ground there is bare and swept, and the moss on the rocks is gone. Where the stripe crosses the river far below, the water has stopped flowing, its surface wiped flat and still like a mirror. Even the dinosaurs don't sleep near that stripe.

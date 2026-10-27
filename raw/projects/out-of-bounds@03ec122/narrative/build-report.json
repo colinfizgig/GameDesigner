@@ -1,0 +1,1994 @@
+{
+  "passages": 242,
+  "pipeline": {
+    "story_id": "out-of-bounds",
+    "phase_1_world_bible": "complete",
+    "phase_2_regions": {
+      "count": 6,
+      "status": "ok"
+    },
+    "phase_3_locations": {
+      "count": 21,
+      "missing_regions": [],
+      "disconnected": [],
+      "status": "ok"
+    },
+    "phase_4_node_grounding": {
+      "total_nodes": 242,
+      "linked": 225,
+      "unlinked": [
+        "StoryInit",
+        "StoryCaption",
+        "Widgets",
+        "StoryMenu",
+        "Shadow_Tee",
+        "Shadow_Holds",
+        "Shadow_Rule",
+        "Shadow_Back",
+        "Shadow_Elsewhere",
+        "Shadow_Whistle",
+        "Shadow_Stray",
+        "Shadow_Nudge",
+        "Shadow_Sniff",
+        "Shadow_Swept",
+        "Clue_Shadow_Log",
+        "Hint_Shadow_1",
+        "Hint_Shadow_2"
+      ],
+      "invalid_location_refs": [],
+      "status": "incomplete"
+    },
+    "phase_4_5_epistemic": {
+      "status": "warnings",
+      "warnings_found": 102,
+      "character_coverage": {
+        "you": "safe (introduced_by: null)",
+        "projectionist": "2 warning(s)",
+        "family": "safe (introduced_by: null)",
+        "janitor": "safe",
+        "surveyors": "2 warning(s)"
+      },
+      "note": "Run audit_context_blindness() for full details and fix suggestions."
+    },
+    "phase_5_prompts": {
+      "locations_with_prompt": 0,
+      "locations_missing_prompt": [
+        "route66_course",
+        "h01_belly",
+        "h02_station",
+        "h03_bridge",
+        "h04_motel",
+        "h05_drivein",
+        "h06_boot",
+        "h07_diner",
+        "h08_islands",
+        "h09_museum",
+        "museum_rotunda",
+        "h10_chasm",
+        "h11_saucer",
+        "h12_mall",
+        "h13_galleries",
+        "h14_clocks",
+        "h15_chess",
+        "h16_lighthouse",
+        "h17_workshop",
+        "h18_replica",
+        "h19_nineteenth"
+      ],
+      "status": "incomplete"
+    },
+    "phase_6_export_ready": false,
+    "phase_7_greybox_layout": {
+      "located": 0,
+      "unlocated": [
+        "route66_course",
+        "h01_belly",
+        "h02_station",
+        "h03_bridge",
+        "h04_motel",
+        "h05_drivein",
+        "h06_boot",
+        "h07_diner",
+        "h08_islands",
+        "h09_museum",
+        "museum_rotunda",
+        "h10_chasm",
+        "h11_saucer",
+        "h12_mall",
+        "h13_galleries",
+        "h14_clocks",
+        "h15_chess",
+        "h16_lighthouse",
+        "h17_workshop",
+        "h18_replica",
+        "h19_nineteenth"
+      ],
+      "terrain_present": false,
+      "contour_count": 0,
+      "path_count": 0,
+      "zones_with_boundary": 0,
+      "biome_zone_count": 0,
+      "default_biome": null,
+      "prop_count": 0,
+      "patch_count": 0,
+      "building_count": 0,
+      "dressed": false,
+      "status": "not_started"
+    },
+    "recommended_next_step": "Ground 17 node(s) to locations via bulk_link_nodes_to_locations(). If node content has no spatial hints, call suggest_location_mappings() first."
+  },
+  "spatial": {
+    "status": "ok",
+    "error_count": 0,
+    "warning_count": 1,
+    "errors": [],
+    "warnings": [
+      "17 node(s) have no location_id (ungrounded): ['StoryInit', 'StoryCaption', 'Widgets', 'StoryMenu', 'Shadow_Tee', 'Shadow_Holds', 'Shadow_Rule', 'Shadow_Back', 'Shadow_Elsewhere', 'Shadow_Whistle'] … and 7 more"
+    ],
+    "location_count": 21,
+    "region_count": 6,
+    "ungrounded_node_count": 17,
+    "tip": "No errors found. Review warnings."
+  },
+  "story": {
+    "story_id": "out-of-bounds",
+    "overall_status": "warnings",
+    "structural": {
+      "status": "ok",
+      "start_errors": [],
+      "broken_links": [],
+      "dead_ends": [
+        "INFO: Node 'StoryInit' has no outgoing links (dead end).",
+        "INFO: Node 'StoryCaption' has no outgoing links (dead end).",
+        "INFO: Node 'Widgets' has no outgoing links (dead end).",
+        "INFO: Node 'Scorecard' has no outgoing links (dead end).",
+        "INFO: Node 'Endings' has no outgoing links (dead end).",
+        "INFO: Node 'Museum_Course' has no outgoing links (dead end).",
+        "INFO: Node 'H03_Slime' has no outgoing links (dead end).",
+        "INFO: Node 'H03_Pipe' has no outgoing links (dead end).",
+        "INFO: Node 'H10_FarLedge' has no outgoing links (dead end).",
+        "INFO: Node 'H15_Won' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H01_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H01_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H01_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H02_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H02_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H02_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H03_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H03_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H03_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H04_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H04_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H04_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H05_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H05_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H05_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H06_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H06_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H06_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H07_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H07_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H07_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H08_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H08_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H08_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H09_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H09_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H09_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H10_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H10_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H10_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H11_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H11_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H11_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H12_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H12_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H12_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H13_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H13_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H13_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H14_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H14_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H14_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H15_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H15_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H15_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H16_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H16_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H16_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H17_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H17_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H17_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H18_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H18_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H18_3' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H19_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H19_2' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_H19_3' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H01' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H02' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H04' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H05' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H08' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H11' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H12' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H14' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H15' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H16' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H17' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H18' has no outgoing links (dead end).",
+        "INFO: Node 'CUP_Arrive' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_H03_Cupboard' has no outgoing links (dead end).",
+        "INFO: Node 'Shadow_Tee' has no outgoing links (dead end).",
+        "INFO: Node 'Shadow_Holds' has no outgoing links (dead end).",
+        "INFO: Node 'Shadow_Rule' has no outgoing links (dead end).",
+        "INFO: Node 'Shadow_Back' has no outgoing links (dead end).",
+        "INFO: Node 'Shadow_Elsewhere' has no outgoing links (dead end).",
+        "INFO: Node 'Shadow_Whistle' has no outgoing links (dead end).",
+        "INFO: Node 'Shadow_Stray' has no outgoing links (dead end).",
+        "INFO: Node 'Shadow_Nudge' has no outgoing links (dead end).",
+        "INFO: Node 'Shadow_Sniff' has no outgoing links (dead end).",
+        "INFO: Node 'Shadow_Swept' has no outgoing links (dead end).",
+        "INFO: Node 'Clue_Shadow_Log' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_Shadow_1' has no outgoing links (dead end).",
+        "INFO: Node 'Hint_Shadow_2' has no outgoing links (dead end)."
+      ],
+      "scene_issues": [
+        "INFO: 31 node(s) not assigned to any scene: ['StoryInit', 'StoryCaption', 'Widgets', 'Flats_Hub', 'Museum_Hub']…."
+      ],
+      "bottleneck_notes": [
+        "INFO: From bottleneck 'H01_Solved', ending(s) ['End_Voice', 'Scorecard'] are reachable without passing through another bottleneck. This may be an intentional early-exit or a structural gap.",
+        "INFO: From bottleneck 'H03_Solved', ending(s) ['End_Voice', 'Scorecard'] are reachable without passing through another bottleneck. This may be an intentional early-exit or a structural gap.",
+        "INFO: From bottleneck 'H05_Focus', ending(s) ['End_Voice', 'Scorecard'] are reachable without passing through another bottleneck. This may be an intentional early-exit or a structural gap.",
+        "INFO: From bottleneck 'H09_Solved', ending(s) ['End_Voice', 'Scorecard'] are reachable without passing through another bottleneck. This may be an intentional early-exit or a structural gap.",
+        "INFO: From bottleneck 'H16_Solved', ending(s) ['End_Voice', 'Scorecard'] are reachable without passing through another bottleneck. This may be an intentional early-exit or a structural gap.",
+        "INFO: From bottleneck 'H18_Solved', ending(s) ['End_BothHome', 'End_Home', 'End_Later']… are reachable without passing through another bottleneck. This may be an intentional early-exit or a structural gap."
+      ],
+      "other": []
+    },
+    "epistemic": {
+      "status": "warnings",
+      "warnings": [
+        {
+          "type": "CONTEXT_BLINDNESS_WARNING",
+          "subtype": "knowledge_blindness",
+          "node": "StoryCaption",
+          "item": "your_placard",
+          "label": "your catalogue card",
+          "known_by": "sawOwnPlacard",
+          "unsafe_paths": [
+            [
+              "StoryCaption"
+            ]
+          ],
+          "unsafe_path_count": 1,
+          "suggestion": "Remove 'your catalogue card' on unsafe paths — no fallback defined"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_roadmap",
+          "suggestion": "$has_roadmap is never set on any path reaching 'StoryCaption'. This <<if $has_roadmap>> branch is dead code. Variable is set by: ['H02_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_scorecard",
+          "suggestion": "$has_scorecard is never set on any path reaching 'StoryCaption'. This <<if $has_scorecard>> branch is dead code. Variable is set by: ['H01_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_lyleball",
+          "suggestion": "$has_lyleball is never set on any path reaching 'StoryCaption'. This <<if $has_lyleball>> branch is dead code. Variable is set by: ['H17_Exhibit1']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_napkin",
+          "suggestion": "$has_napkin is never set on any path reaching 'StoryCaption'. This <<if $has_napkin>> branch is dead code. Variable is set by: ['H07_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_reel_wings",
+          "suggestion": "$has_reel_wings is never set on any path reaching 'StoryCaption'. This <<if $has_reel_wings>> branch is dead code. Variable is set by: ['H08_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_lantern",
+          "suggestion": "$has_lantern is never set on any path reaching 'StoryCaption'. This <<if $has_lantern>> branch is dead code. Variable is set by: ['H04_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_lens",
+          "suggestion": "$has_lens is never set on any path reaching 'StoryCaption'. This <<if $has_lens>> branch is dead code. Variable is set by: ['H13_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_reel_endgame",
+          "suggestion": "$has_reel_endgame is never set on any path reaching 'StoryCaption'. This <<if $has_reel_endgame>> branch is dead code. Variable is set by: ['H12_Cinema']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_ticket",
+          "suggestion": "$has_ticket is never set on any path reaching 'StoryCaption'. This <<if $has_ticket>> branch is dead code. Variable is set by: ['H05_Ticket']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_coin",
+          "suggestion": "$has_coin is never set on any path reaching 'StoryCaption'. This <<if $has_coin>> branch is dead code. Variable is set by: ['H12_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_cell",
+          "suggestion": "$has_cell is never set on any path reaching 'StoryCaption'. This <<if $has_cell>> branch is dead code. Variable is set by: ['H11_Solved']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "StoryCaption",
+          "variable": "_bag",
+          "suggestion": "Declare $_bag via declare_variable() tool."
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_windkey",
+          "suggestion": "$has_windkey is never set on any path reaching 'StoryCaption'. This <<if $has_windkey>> branch is dead code. Variable is set by: ['H15_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_wedge",
+          "suggestion": "$has_wedge is never set on any path reaching 'StoryCaption'. This <<if $has_wedge>> branch is dead code. Variable is set by: ['H03_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_placard",
+          "suggestion": "$has_placard is never set on any path reaching 'StoryCaption'. This <<if $has_placard>> branch is dead code. Variable is set by: ['H17_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "StoryCaption",
+          "variable": "has_fuel",
+          "suggestion": "$has_fuel is never set on any path reaching 'StoryCaption'. This <<if $has_fuel>> branch is dead code. Variable is set by: ['H02_Pump']"
+        },
+        {
+          "type": "CONTEXT_BLINDNESS_WARNING",
+          "subtype": "name_blindness",
+          "node": "Widgets",
+          "character": "surveyors",
+          "character_name": "the Surveyors",
+          "introduced_by": "metSurveyors",
+          "unsafe_paths": [
+            [
+              "Widgets"
+            ]
+          ],
+          "unsafe_path_count": 1,
+          "suggestion": "Replace 'the Surveyors' with: <<if metSurveyors>>the Surveyors<<else>>the tall figures with mirror faces<<endif>>"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "Widgets",
+          "variable": "metSurveyors",
+          "suggestion": "$metSurveyors is never set on any path reaching 'Widgets'. This <<if $metSurveyors>> branch is dead code. Variable is set by: ['H11_Arrive']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "Flats_Hub",
+          "variable": "songPlayed",
+          "suggestion": "$songPlayed is never set on any path reaching 'Flats_Hub'. This <<if $songPlayed>> branch is dead code. Variable is set by: ['H07_Jukebox']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "Flats_Hub",
+          "variable": "projectorFocused",
+          "suggestion": "$projectorFocused is never set on any path reaching 'Flats_Hub'. This <<if $projectorFocused>> branch is dead code. Variable is set by: ['H05_Focus']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "Flats_Hub",
+          "variable": "beamLit",
+          "suggestion": "$beamLit is never set on any path reaching 'Flats_Hub'. This <<if $beamLit>> branch is dead code. Variable is set by: ['H16_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "Flats_Hub",
+          "variable": "knowsLyle",
+          "suggestion": "$knowsLyle is never set on any path reaching 'Flats_Hub'. This <<if $knowsLyle>> branch is dead code. Variable is set by: ['H05_Focus']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "Flats_Hub",
+          "variable": "janitorSeen",
+          "suggestion": "$janitorSeen is never set on any path reaching 'Flats_Hub'. This <<if $janitorSeen>> branch is dead code. Variable is set by: ['H13_Arrive']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "Museum_Hub",
+          "variable": "bridgeDown",
+          "suggestion": "$bridgeDown is never set on any path reaching 'Museum_Hub'. This <<if $bridgeDown>> branch is dead code. Variable is set by: ['H10_Lever']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Endings",
+          "variable": "_found",
+          "suggestion": "Declare $_found via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Endings",
+          "variable": "recall",
+          "suggestion": "Declare $recall via declare_variable() tool."
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H02_Arrive",
+          "variable": "has_cell",
+          "suggestion": "$has_cell is never set on any path reaching 'H02_Arrive'. This <<if $has_cell>> branch is dead code. Variable is set by: ['H11_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H02_Tires",
+          "variable": "has_roadmap",
+          "suggestion": "$has_roadmap is never set on any path reaching 'H02_Tires'. This <<if $has_roadmap>> branch is dead code. Variable is set by: ['H02_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H04_Arrive",
+          "variable": "hourSet",
+          "suggestion": "$hourSet is never set on any path reaching 'H04_Arrive'. This <<if $hourSet>> branch is dead code. Variable is set by: ['H14_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H05_Arrive",
+          "variable": "has_lens",
+          "suggestion": "$has_lens is never set on any path reaching 'H05_Arrive'. This <<if $has_lens>> branch is dead code. Variable is set by: ['H13_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H05_Arrive",
+          "variable": "projectorFocused",
+          "suggestion": "$projectorFocused is never set on any path reaching 'H05_Arrive'. This <<if $projectorFocused>> branch is dead code. Variable is set by: ['H05_Focus']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H05_Arrive",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H05_Booth",
+          "variable": "knowsLyle",
+          "suggestion": "$knowsLyle is never set on any path reaching 'H05_Booth'. This <<if $knowsLyle>> branch is dead code. Variable is set by: ['H05_Focus']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H05_BoxOffice",
+          "variable": "has_reel_wings",
+          "suggestion": "$has_reel_wings is never set on any path reaching 'H05_BoxOffice'. This <<if $has_reel_wings>> branch is dead code. Variable is set by: ['H08_Solved']"
+        },
+        {
+          "type": "CONTEXT_BLINDNESS_WARNING",
+          "subtype": "name_blindness",
+          "node": "H05_Focus",
+          "character": "projectionist",
+          "character_name": "Lyle Doss",
+          "introduced_by": "knowsLyle",
+          "unsafe_paths": [
+            [
+              "Start",
+              "Slip_Course",
+              "Slip_Hole18",
+              "Slip_Cave",
+              "H01_Arrive",
+              "H01_Look",
+              "H01_Putt_Bank",
+              "H01_Solved",
+              "H01_Voice",
+              "Flats_Hub",
+              "H05_Arrive"
+            ]
+          ],
+          "unsafe_path_count": 1,
+          "suggestion": "Replace 'Lyle Doss' with: <<if knowsLyle>>Lyle Doss<<else>>the voice in the speakers<<endif>>"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H05_Screen",
+          "variable": "has_reel_endgame",
+          "suggestion": "$has_reel_endgame is never set on any path reaching 'H05_Screen'. This <<if $has_reel_endgame>> branch is dead code. Variable is set by: ['H12_Cinema']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "Lyle_Bargain",
+          "variable": "has_lyleball",
+          "suggestion": "$has_lyleball is never set on any path reaching 'Lyle_Bargain'. This <<if $has_lyleball>> branch is dead code. Variable is set by: ['H17_Exhibit1']"
+        },
+        {
+          "type": "CONTEXT_BLINDNESS_WARNING",
+          "subtype": "name_blindness",
+          "node": "Lyle_Free",
+          "character": "projectionist",
+          "character_name": "Lyle Doss",
+          "introduced_by": "knowsLyle",
+          "unsafe_paths": [
+            [
+              "Start",
+              "Slip_Course",
+              "Slip_Hole18",
+              "Slip_Cave",
+              "H01_Arrive",
+              "H01_Look",
+              "H01_Putt_Bank",
+              "H01_Solved",
+              "H01_Voice",
+              "Flats_Hub",
+              "Lyle_Bargain"
+            ]
+          ],
+          "unsafe_path_count": 1,
+          "suggestion": "Replace 'Lyle Doss' with: <<if knowsLyle>>Lyle Doss<<else>>the voice in the speakers<<endif>>"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H06_Look",
+          "variable": "has_roadmap",
+          "suggestion": "$has_roadmap is never set on any path reaching 'H06_Look'. This <<if $has_roadmap>> branch is dead code. Variable is set by: ['H02_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H06_Look",
+          "variable": "sawLever",
+          "suggestion": "$sawLever is never set on any path reaching 'H06_Look'. This <<if $sawLever>> branch is dead code. Variable is set by: ['H10_Arrive']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H06_Solved",
+          "variable": "has_roadmap",
+          "suggestion": "$has_roadmap is never set on any path reaching 'H06_Solved'. This <<if $has_roadmap>> branch is dead code. Variable is set by: ['H02_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H06_Putt_Firm",
+          "variable": "sawLever",
+          "suggestion": "$sawLever is never set on any path reaching 'H06_Putt_Firm'. This <<if $sawLever>> branch is dead code. Variable is set by: ['H10_Arrive']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H07_Arrive",
+          "variable": "has_coin",
+          "suggestion": "$has_coin is never set on any path reaching 'H07_Arrive'. This <<if $has_coin>> branch is dead code. Variable is set by: ['H12_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H07_Look",
+          "variable": "songPlayed",
+          "suggestion": "$songPlayed is never set on any path reaching 'H07_Look'. This <<if $songPlayed>> branch is dead code. Variable is set by: ['H07_Jukebox']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H08_Arrive",
+          "variable": "songPlayed",
+          "suggestion": "$songPlayed is never set on any path reaching 'H08_Arrive'. This <<if $songPlayed>> branch is dead code. Variable is set by: ['H07_Jukebox']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H08_Solved",
+          "variable": "visited",
+          "suggestion": "Declare $visited via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H09_Look",
+          "variable": "_need",
+          "suggestion": "Declare $_need via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H09_Look",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H09_Solved",
+          "variable": "visited",
+          "suggestion": "Declare $visited via declare_variable() tool."
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H10_Look",
+          "variable": "songPlayed",
+          "suggestion": "$songPlayed is never set on any path reaching 'H10_Look'. This <<if $songPlayed>> branch is dead code. Variable is set by: ['H07_Jukebox']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H10_Look",
+          "variable": "knowsBootTwin",
+          "suggestion": "$knowsBootTwin is never set on any path reaching 'H10_Look'. This <<if $knowsBootTwin>> branch is dead code. Variable is set by: ['H06_Solved']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H10_Look",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H10_Look",
+          "variable": "bridgeDown",
+          "suggestion": "$bridgeDown is never set on any path reaching 'H10_Look'. This <<if $bridgeDown>> branch is dead code. Variable is set by: ['H10_Lever']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H10_Cross",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "CONTEXT_BLINDNESS_WARNING",
+          "subtype": "name_blindness",
+          "node": "H11_Arrive",
+          "character": "surveyors",
+          "character_name": "the Surveyors",
+          "introduced_by": "metSurveyors",
+          "unsafe_paths": [
+            [
+              "Start",
+              "Slip_Course",
+              "Slip_Hole18",
+              "Slip_Cave",
+              "H01_Arrive",
+              "H01_Look",
+              "H01_Putt_Bank",
+              "H01_Solved",
+              "H01_Voice",
+              "Flats_Hub",
+              "Museum_Hub"
+            ],
+            [
+              "Start",
+              "Slip_Course",
+              "Slip_Hole18",
+              "Slip_Cave",
+              "H01_Arrive",
+              "H01_Look",
+              "H01_Putt_Bank",
+              "H01_Solved",
+              "H01_Voice",
+              "Flats_Hub",
+              "H09_Arrive",
+              "H09_Look",
+              "H09_Putt",
+              "H09_Solved",
+              "Museum_Hub"
+            ]
+          ],
+          "unsafe_path_count": 2,
+          "suggestion": "Replace 'the Surveyors' with: <<if metSurveyors>>the Surveyors<<else>>the tall figures with mirror faces<<endif>>"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H11_Again",
+          "variable": "cellReturned",
+          "suggestion": "$cellReturned is never set on any path reaching 'H11_Again'. This <<if $cellReturned>> branch is dead code. Variable is set by: ['H11_Return']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H11_Again",
+          "variable": "has_fuel",
+          "suggestion": "$has_fuel is never set on any path reaching 'H11_Again'. This <<if $has_fuel>> branch is dead code. Variable is set by: ['H02_Pump']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H12_Walk",
+          "variable": "visited",
+          "suggestion": "Declare $visited via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H12_Solved",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H12_Cinema",
+          "variable": "has_reel_endgame",
+          "suggestion": "$has_reel_endgame is never set on any path reaching 'H12_Cinema'. This <<if $has_reel_endgame>> branch is dead code. Variable is set by: ['H12_Cinema']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H14_Arrive",
+          "variable": "visited",
+          "suggestion": "Declare $visited via declare_variable() tool."
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H14_Look",
+          "variable": "hourSet",
+          "suggestion": "$hourSet is never set on any path reaching 'H14_Look'. This <<if $hourSet>> branch is dead code. Variable is set by: ['H14_Solved']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H14_Look",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H15_Arrive",
+          "variable": "visited",
+          "suggestion": "Declare $visited via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H15_Arrive",
+          "variable": "endgameShown",
+          "suggestion": "Declare $endgameShown via declare_variable() tool."
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H16_Arrive",
+          "variable": "has_fuel",
+          "suggestion": "$has_fuel is never set on any path reaching 'H16_Arrive'. This <<if $has_fuel>> branch is dead code. Variable is set by: ['H02_Pump']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H16_Tape",
+          "variable": "visited",
+          "suggestion": "Declare $visited via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H17_Arrive",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H17_Solved",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H18_Arrive",
+          "variable": "songPlayed",
+          "suggestion": "$songPlayed is never set on any path reaching 'H18_Arrive'. This <<if $songPlayed>> branch is dead code. Variable is set by: ['H07_Jukebox']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H18_Look",
+          "variable": "has_placard",
+          "suggestion": "$has_placard is never set on any path reaching 'H18_Look'. This <<if $has_placard>> branch is dead code. Variable is set by: ['H17_Solved']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H18_Walk",
+          "variable": "lyleFree",
+          "suggestion": "$lyleFree is never set on any path reaching 'H18_Walk'. This <<if $lyleFree>> branch is dead code. Variable is set by: ['Lyle_Free']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H19_Window",
+          "variable": "lyleFree",
+          "suggestion": "$lyleFree is never set on any path reaching 'H19_Window'. This <<if $lyleFree>> branch is dead code. Variable is set by: ['Lyle_Free']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "H19_Window",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "H19_Putt_Centre",
+          "variable": "lyleFree",
+          "suggestion": "$lyleFree is never set on any path reaching 'H19_Putt_Centre'. This <<if $lyleFree>> branch is dead code. Variable is set by: ['Lyle_Free']"
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H02_1",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H02_2",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H02_3",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H05_1",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H05_2",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H05_3",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H06_3",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H07_1",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H07_2",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H07_3",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H10_3",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H14_1",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H14_2",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H14_3",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H15_1",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H15_2",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H15_3",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H16_1",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H16_2",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H16_3",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H17_1",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H17_2",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "UNDECLARED_VARIABLE_WARNING",
+          "node": "Hint_H17_3",
+          "variable": "not",
+          "suggestion": "Declare $not via declare_variable() tool."
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "End_Home",
+          "variable": "cellReturned",
+          "suggestion": "$cellReturned is never set on any path reaching 'End_Home'. This <<if $cellReturned>> branch is dead code. Variable is set by: ['H11_Return']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "End_Later",
+          "variable": "cellReturned",
+          "suggestion": "$cellReturned is never set on any path reaching 'End_Later'. This <<if $cellReturned>> branch is dead code. Variable is set by: ['H11_Return']"
+        },
+        {
+          "type": "DEAD_BRANCH_WARNING",
+          "node": "End_BothHome",
+          "variable": "cellReturned",
+          "suggestion": "$cellReturned is never set on any path reaching 'End_BothHome'. This <<if $cellReturned>> branch is dead code. Variable is set by: ['H11_Return']"
+        }
+      ],
+      "warnings_found": 102,
+      "nodes_audited": 242,
+      "character_coverage": {
+        "you": "safe (introduced_by: null)",
+        "projectionist": "2 warning(s)",
+        "family": "safe (introduced_by: null)",
+        "janitor": "safe",
+        "surveyors": "2 warning(s)"
+      }
+    },
+    "spatial": {
+      "status": "incomplete",
+      "unlinked_nodes": [
+        "StoryInit",
+        "StoryCaption",
+        "Widgets",
+        "StoryMenu",
+        "Shadow_Tee",
+        "Shadow_Holds",
+        "Shadow_Rule",
+        "Shadow_Back",
+        "Shadow_Elsewhere",
+        "Shadow_Whistle",
+        "Shadow_Stray",
+        "Shadow_Nudge",
+        "Shadow_Sniff",
+        "Shadow_Swept",
+        "Clue_Shadow_Log",
+        "Hint_Shadow_1",
+        "Hint_Shadow_2"
+      ],
+      "note": "Run validate_spatial for full spatial integrity checks."
+    }
+  },
+  "stats": {
+    "story_id": "out-of-bounds",
+    "title": "Out of Bounds",
+    "target_format": "twee",
+    "node_count": 242,
+    "total_words": 21738,
+    "avg_words_per_node": 90,
+    "ending_count": 7,
+    "endings": [
+      "End_Home",
+      "End_Later",
+      "End_BothHome",
+      "End_Voice",
+      "End_StrandedTime",
+      "End_LostBall",
+      "End_Swept"
+    ],
+    "total_links": 243,
+    "variable_count": 40,
+    "character_count": 4,
+    "command_count": 0,
+    "act_count": 3,
+    "scene_count": 21,
+    "bottleneck_count": 6
+  },
+  "context_blindness": {
+    "status": "warnings",
+    "warnings": [
+      {
+        "type": "CONTEXT_BLINDNESS_WARNING",
+        "subtype": "knowledge_blindness",
+        "node": "StoryCaption",
+        "item": "your_placard",
+        "label": "your catalogue card",
+        "known_by": "sawOwnPlacard",
+        "unsafe_paths": [
+          [
+            "StoryCaption"
+          ]
+        ],
+        "unsafe_path_count": 1,
+        "suggestion": "Remove 'your catalogue card' on unsafe paths — no fallback defined"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_roadmap",
+        "suggestion": "$has_roadmap is never set on any path reaching 'StoryCaption'. This <<if $has_roadmap>> branch is dead code. Variable is set by: ['H02_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_scorecard",
+        "suggestion": "$has_scorecard is never set on any path reaching 'StoryCaption'. This <<if $has_scorecard>> branch is dead code. Variable is set by: ['H01_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_lyleball",
+        "suggestion": "$has_lyleball is never set on any path reaching 'StoryCaption'. This <<if $has_lyleball>> branch is dead code. Variable is set by: ['H17_Exhibit1']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_napkin",
+        "suggestion": "$has_napkin is never set on any path reaching 'StoryCaption'. This <<if $has_napkin>> branch is dead code. Variable is set by: ['H07_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_reel_wings",
+        "suggestion": "$has_reel_wings is never set on any path reaching 'StoryCaption'. This <<if $has_reel_wings>> branch is dead code. Variable is set by: ['H08_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_lantern",
+        "suggestion": "$has_lantern is never set on any path reaching 'StoryCaption'. This <<if $has_lantern>> branch is dead code. Variable is set by: ['H04_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_lens",
+        "suggestion": "$has_lens is never set on any path reaching 'StoryCaption'. This <<if $has_lens>> branch is dead code. Variable is set by: ['H13_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_reel_endgame",
+        "suggestion": "$has_reel_endgame is never set on any path reaching 'StoryCaption'. This <<if $has_reel_endgame>> branch is dead code. Variable is set by: ['H12_Cinema']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_ticket",
+        "suggestion": "$has_ticket is never set on any path reaching 'StoryCaption'. This <<if $has_ticket>> branch is dead code. Variable is set by: ['H05_Ticket']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_coin",
+        "suggestion": "$has_coin is never set on any path reaching 'StoryCaption'. This <<if $has_coin>> branch is dead code. Variable is set by: ['H12_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_cell",
+        "suggestion": "$has_cell is never set on any path reaching 'StoryCaption'. This <<if $has_cell>> branch is dead code. Variable is set by: ['H11_Solved']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "StoryCaption",
+        "variable": "_bag",
+        "suggestion": "Declare $_bag via declare_variable() tool."
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_windkey",
+        "suggestion": "$has_windkey is never set on any path reaching 'StoryCaption'. This <<if $has_windkey>> branch is dead code. Variable is set by: ['H15_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_wedge",
+        "suggestion": "$has_wedge is never set on any path reaching 'StoryCaption'. This <<if $has_wedge>> branch is dead code. Variable is set by: ['H03_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_placard",
+        "suggestion": "$has_placard is never set on any path reaching 'StoryCaption'. This <<if $has_placard>> branch is dead code. Variable is set by: ['H17_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "StoryCaption",
+        "variable": "has_fuel",
+        "suggestion": "$has_fuel is never set on any path reaching 'StoryCaption'. This <<if $has_fuel>> branch is dead code. Variable is set by: ['H02_Pump']"
+      },
+      {
+        "type": "CONTEXT_BLINDNESS_WARNING",
+        "subtype": "name_blindness",
+        "node": "Widgets",
+        "character": "surveyors",
+        "character_name": "the Surveyors",
+        "introduced_by": "metSurveyors",
+        "unsafe_paths": [
+          [
+            "Widgets"
+          ]
+        ],
+        "unsafe_path_count": 1,
+        "suggestion": "Replace 'the Surveyors' with: <<if metSurveyors>>the Surveyors<<else>>the tall figures with mirror faces<<endif>>"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "Widgets",
+        "variable": "metSurveyors",
+        "suggestion": "$metSurveyors is never set on any path reaching 'Widgets'. This <<if $metSurveyors>> branch is dead code. Variable is set by: ['H11_Arrive']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "Flats_Hub",
+        "variable": "songPlayed",
+        "suggestion": "$songPlayed is never set on any path reaching 'Flats_Hub'. This <<if $songPlayed>> branch is dead code. Variable is set by: ['H07_Jukebox']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "Flats_Hub",
+        "variable": "projectorFocused",
+        "suggestion": "$projectorFocused is never set on any path reaching 'Flats_Hub'. This <<if $projectorFocused>> branch is dead code. Variable is set by: ['H05_Focus']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "Flats_Hub",
+        "variable": "beamLit",
+        "suggestion": "$beamLit is never set on any path reaching 'Flats_Hub'. This <<if $beamLit>> branch is dead code. Variable is set by: ['H16_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "Flats_Hub",
+        "variable": "knowsLyle",
+        "suggestion": "$knowsLyle is never set on any path reaching 'Flats_Hub'. This <<if $knowsLyle>> branch is dead code. Variable is set by: ['H05_Focus']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "Flats_Hub",
+        "variable": "janitorSeen",
+        "suggestion": "$janitorSeen is never set on any path reaching 'Flats_Hub'. This <<if $janitorSeen>> branch is dead code. Variable is set by: ['H13_Arrive']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "Museum_Hub",
+        "variable": "bridgeDown",
+        "suggestion": "$bridgeDown is never set on any path reaching 'Museum_Hub'. This <<if $bridgeDown>> branch is dead code. Variable is set by: ['H10_Lever']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Endings",
+        "variable": "_found",
+        "suggestion": "Declare $_found via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Endings",
+        "variable": "recall",
+        "suggestion": "Declare $recall via declare_variable() tool."
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H02_Arrive",
+        "variable": "has_cell",
+        "suggestion": "$has_cell is never set on any path reaching 'H02_Arrive'. This <<if $has_cell>> branch is dead code. Variable is set by: ['H11_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H02_Tires",
+        "variable": "has_roadmap",
+        "suggestion": "$has_roadmap is never set on any path reaching 'H02_Tires'. This <<if $has_roadmap>> branch is dead code. Variable is set by: ['H02_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H04_Arrive",
+        "variable": "hourSet",
+        "suggestion": "$hourSet is never set on any path reaching 'H04_Arrive'. This <<if $hourSet>> branch is dead code. Variable is set by: ['H14_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H05_Arrive",
+        "variable": "has_lens",
+        "suggestion": "$has_lens is never set on any path reaching 'H05_Arrive'. This <<if $has_lens>> branch is dead code. Variable is set by: ['H13_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H05_Arrive",
+        "variable": "projectorFocused",
+        "suggestion": "$projectorFocused is never set on any path reaching 'H05_Arrive'. This <<if $projectorFocused>> branch is dead code. Variable is set by: ['H05_Focus']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H05_Arrive",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H05_Booth",
+        "variable": "knowsLyle",
+        "suggestion": "$knowsLyle is never set on any path reaching 'H05_Booth'. This <<if $knowsLyle>> branch is dead code. Variable is set by: ['H05_Focus']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H05_BoxOffice",
+        "variable": "has_reel_wings",
+        "suggestion": "$has_reel_wings is never set on any path reaching 'H05_BoxOffice'. This <<if $has_reel_wings>> branch is dead code. Variable is set by: ['H08_Solved']"
+      },
+      {
+        "type": "CONTEXT_BLINDNESS_WARNING",
+        "subtype": "name_blindness",
+        "node": "H05_Focus",
+        "character": "projectionist",
+        "character_name": "Lyle Doss",
+        "introduced_by": "knowsLyle",
+        "unsafe_paths": [
+          [
+            "Start",
+            "Slip_Course",
+            "Slip_Hole18",
+            "Slip_Cave",
+            "H01_Arrive",
+            "H01_Look",
+            "H01_Putt_Bank",
+            "H01_Solved",
+            "H01_Voice",
+            "Flats_Hub",
+            "H05_Arrive"
+          ]
+        ],
+        "unsafe_path_count": 1,
+        "suggestion": "Replace 'Lyle Doss' with: <<if knowsLyle>>Lyle Doss<<else>>the voice in the speakers<<endif>>"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H05_Screen",
+        "variable": "has_reel_endgame",
+        "suggestion": "$has_reel_endgame is never set on any path reaching 'H05_Screen'. This <<if $has_reel_endgame>> branch is dead code. Variable is set by: ['H12_Cinema']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "Lyle_Bargain",
+        "variable": "has_lyleball",
+        "suggestion": "$has_lyleball is never set on any path reaching 'Lyle_Bargain'. This <<if $has_lyleball>> branch is dead code. Variable is set by: ['H17_Exhibit1']"
+      },
+      {
+        "type": "CONTEXT_BLINDNESS_WARNING",
+        "subtype": "name_blindness",
+        "node": "Lyle_Free",
+        "character": "projectionist",
+        "character_name": "Lyle Doss",
+        "introduced_by": "knowsLyle",
+        "unsafe_paths": [
+          [
+            "Start",
+            "Slip_Course",
+            "Slip_Hole18",
+            "Slip_Cave",
+            "H01_Arrive",
+            "H01_Look",
+            "H01_Putt_Bank",
+            "H01_Solved",
+            "H01_Voice",
+            "Flats_Hub",
+            "Lyle_Bargain"
+          ]
+        ],
+        "unsafe_path_count": 1,
+        "suggestion": "Replace 'Lyle Doss' with: <<if knowsLyle>>Lyle Doss<<else>>the voice in the speakers<<endif>>"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H06_Look",
+        "variable": "has_roadmap",
+        "suggestion": "$has_roadmap is never set on any path reaching 'H06_Look'. This <<if $has_roadmap>> branch is dead code. Variable is set by: ['H02_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H06_Look",
+        "variable": "sawLever",
+        "suggestion": "$sawLever is never set on any path reaching 'H06_Look'. This <<if $sawLever>> branch is dead code. Variable is set by: ['H10_Arrive']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H06_Solved",
+        "variable": "has_roadmap",
+        "suggestion": "$has_roadmap is never set on any path reaching 'H06_Solved'. This <<if $has_roadmap>> branch is dead code. Variable is set by: ['H02_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H06_Putt_Firm",
+        "variable": "sawLever",
+        "suggestion": "$sawLever is never set on any path reaching 'H06_Putt_Firm'. This <<if $sawLever>> branch is dead code. Variable is set by: ['H10_Arrive']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H07_Arrive",
+        "variable": "has_coin",
+        "suggestion": "$has_coin is never set on any path reaching 'H07_Arrive'. This <<if $has_coin>> branch is dead code. Variable is set by: ['H12_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H07_Look",
+        "variable": "songPlayed",
+        "suggestion": "$songPlayed is never set on any path reaching 'H07_Look'. This <<if $songPlayed>> branch is dead code. Variable is set by: ['H07_Jukebox']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H08_Arrive",
+        "variable": "songPlayed",
+        "suggestion": "$songPlayed is never set on any path reaching 'H08_Arrive'. This <<if $songPlayed>> branch is dead code. Variable is set by: ['H07_Jukebox']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H08_Solved",
+        "variable": "visited",
+        "suggestion": "Declare $visited via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H09_Look",
+        "variable": "_need",
+        "suggestion": "Declare $_need via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H09_Look",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H09_Solved",
+        "variable": "visited",
+        "suggestion": "Declare $visited via declare_variable() tool."
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H10_Look",
+        "variable": "songPlayed",
+        "suggestion": "$songPlayed is never set on any path reaching 'H10_Look'. This <<if $songPlayed>> branch is dead code. Variable is set by: ['H07_Jukebox']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H10_Look",
+        "variable": "knowsBootTwin",
+        "suggestion": "$knowsBootTwin is never set on any path reaching 'H10_Look'. This <<if $knowsBootTwin>> branch is dead code. Variable is set by: ['H06_Solved']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H10_Look",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H10_Look",
+        "variable": "bridgeDown",
+        "suggestion": "$bridgeDown is never set on any path reaching 'H10_Look'. This <<if $bridgeDown>> branch is dead code. Variable is set by: ['H10_Lever']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H10_Cross",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "CONTEXT_BLINDNESS_WARNING",
+        "subtype": "name_blindness",
+        "node": "H11_Arrive",
+        "character": "surveyors",
+        "character_name": "the Surveyors",
+        "introduced_by": "metSurveyors",
+        "unsafe_paths": [
+          [
+            "Start",
+            "Slip_Course",
+            "Slip_Hole18",
+            "Slip_Cave",
+            "H01_Arrive",
+            "H01_Look",
+            "H01_Putt_Bank",
+            "H01_Solved",
+            "H01_Voice",
+            "Flats_Hub",
+            "Museum_Hub"
+          ],
+          [
+            "Start",
+            "Slip_Course",
+            "Slip_Hole18",
+            "Slip_Cave",
+            "H01_Arrive",
+            "H01_Look",
+            "H01_Putt_Bank",
+            "H01_Solved",
+            "H01_Voice",
+            "Flats_Hub",
+            "H09_Arrive",
+            "H09_Look",
+            "H09_Putt",
+            "H09_Solved",
+            "Museum_Hub"
+          ]
+        ],
+        "unsafe_path_count": 2,
+        "suggestion": "Replace 'the Surveyors' with: <<if metSurveyors>>the Surveyors<<else>>the tall figures with mirror faces<<endif>>"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H11_Again",
+        "variable": "cellReturned",
+        "suggestion": "$cellReturned is never set on any path reaching 'H11_Again'. This <<if $cellReturned>> branch is dead code. Variable is set by: ['H11_Return']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H11_Again",
+        "variable": "has_fuel",
+        "suggestion": "$has_fuel is never set on any path reaching 'H11_Again'. This <<if $has_fuel>> branch is dead code. Variable is set by: ['H02_Pump']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H12_Walk",
+        "variable": "visited",
+        "suggestion": "Declare $visited via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H12_Solved",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H12_Cinema",
+        "variable": "has_reel_endgame",
+        "suggestion": "$has_reel_endgame is never set on any path reaching 'H12_Cinema'. This <<if $has_reel_endgame>> branch is dead code. Variable is set by: ['H12_Cinema']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H14_Arrive",
+        "variable": "visited",
+        "suggestion": "Declare $visited via declare_variable() tool."
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H14_Look",
+        "variable": "hourSet",
+        "suggestion": "$hourSet is never set on any path reaching 'H14_Look'. This <<if $hourSet>> branch is dead code. Variable is set by: ['H14_Solved']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H14_Look",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H15_Arrive",
+        "variable": "visited",
+        "suggestion": "Declare $visited via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H15_Arrive",
+        "variable": "endgameShown",
+        "suggestion": "Declare $endgameShown via declare_variable() tool."
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H16_Arrive",
+        "variable": "has_fuel",
+        "suggestion": "$has_fuel is never set on any path reaching 'H16_Arrive'. This <<if $has_fuel>> branch is dead code. Variable is set by: ['H02_Pump']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H16_Tape",
+        "variable": "visited",
+        "suggestion": "Declare $visited via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H17_Arrive",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H17_Solved",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H18_Arrive",
+        "variable": "songPlayed",
+        "suggestion": "$songPlayed is never set on any path reaching 'H18_Arrive'. This <<if $songPlayed>> branch is dead code. Variable is set by: ['H07_Jukebox']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H18_Look",
+        "variable": "has_placard",
+        "suggestion": "$has_placard is never set on any path reaching 'H18_Look'. This <<if $has_placard>> branch is dead code. Variable is set by: ['H17_Solved']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H18_Walk",
+        "variable": "lyleFree",
+        "suggestion": "$lyleFree is never set on any path reaching 'H18_Walk'. This <<if $lyleFree>> branch is dead code. Variable is set by: ['Lyle_Free']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H19_Window",
+        "variable": "lyleFree",
+        "suggestion": "$lyleFree is never set on any path reaching 'H19_Window'. This <<if $lyleFree>> branch is dead code. Variable is set by: ['Lyle_Free']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "H19_Window",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "H19_Putt_Centre",
+        "variable": "lyleFree",
+        "suggestion": "$lyleFree is never set on any path reaching 'H19_Putt_Centre'. This <<if $lyleFree>> branch is dead code. Variable is set by: ['Lyle_Free']"
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H02_1",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H02_2",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H02_3",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H05_1",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H05_2",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H05_3",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H06_3",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H07_1",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H07_2",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H07_3",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H10_3",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H14_1",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H14_2",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H14_3",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H15_1",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H15_2",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H15_3",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H16_1",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H16_2",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H16_3",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H17_1",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H17_2",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "UNDECLARED_VARIABLE_WARNING",
+        "node": "Hint_H17_3",
+        "variable": "not",
+        "suggestion": "Declare $not via declare_variable() tool."
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "End_Home",
+        "variable": "cellReturned",
+        "suggestion": "$cellReturned is never set on any path reaching 'End_Home'. This <<if $cellReturned>> branch is dead code. Variable is set by: ['H11_Return']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "End_Later",
+        "variable": "cellReturned",
+        "suggestion": "$cellReturned is never set on any path reaching 'End_Later'. This <<if $cellReturned>> branch is dead code. Variable is set by: ['H11_Return']"
+      },
+      {
+        "type": "DEAD_BRANCH_WARNING",
+        "node": "End_BothHome",
+        "variable": "cellReturned",
+        "suggestion": "$cellReturned is never set on any path reaching 'End_BothHome'. This <<if $cellReturned>> branch is dead code. Variable is set by: ['H11_Return']"
+      }
+    ],
+    "warnings_found": 102,
+    "nodes_audited": 242,
+    "character_coverage": {
+      "you": "safe (introduced_by: null)",
+      "projectionist": "2 warning(s)",
+      "family": "safe (introduced_by: null)",
+      "janitor": "safe",
+      "surveyors": "2 warning(s)"
+    },
+    "story_id": "out-of-bounds",
+    "scope": "full story"
+  },
+  "html_passages": 242,
+  "locations": {
+    "story_id": "out-of-bounds",
+    "location_count": 21,
+    "locations": [
+      {
+        "id": "route66_course",
+        "name": "The Putt-a-Saurus, Route 66",
+        "region": "route66",
+        "type": "exterior",
+        "connections": [
+          "through_the_exit_cave"
+        ],
+        "referencing_node_count": 7,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h01_belly",
+        "name": "Hole 1 - The Belly",
+        "region": "flats",
+        "type": "interior",
+        "connections": [
+          "out_the_tail"
+        ],
+        "referencing_node_count": 12,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h02_station",
+        "name": "Hole 2 - Comet Gasoline, Sliced",
+        "region": "flats",
+        "type": "exterior",
+        "connections": [
+          "south"
+        ],
+        "referencing_node_count": 12,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h03_bridge",
+        "name": "Hole 3 - The Buried Bridge",
+        "region": "flats",
+        "type": "exterior",
+        "connections": [
+          "from_northeast",
+          "up_the_span"
+        ],
+        "referencing_node_count": 14,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h04_motel",
+        "name": "Hole 4 - Vacancy Motor Court",
+        "region": "flats",
+        "type": "exterior",
+        "connections": [
+          "west",
+          "room_nine"
+        ],
+        "referencing_node_count": 12,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h05_drivein",
+        "name": "Hole 5 - The Starlite Drive-In",
+        "region": "flats",
+        "type": "exterior",
+        "connections": [
+          "from_out_the_tail",
+          "north",
+          "northeast",
+          "east",
+          "south",
+          "southwest",
+          "west",
+          "into_screen"
+        ],
+        "referencing_node_count": 18,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h06_boot",
+        "name": "Hole 6 - The Big Boot",
+        "region": "flats",
+        "type": "exterior",
+        "connections": [
+          "north",
+          "through_heel"
+        ],
+        "referencing_node_count": 8,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h07_diner",
+        "name": "Hole 7 - The Upside-Down Diner",
+        "region": "flats",
+        "type": "interior",
+        "connections": [
+          "from_southwest",
+          "kitchen_door_view"
+        ],
+        "referencing_node_count": 10,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h08_islands",
+        "name": "Hole 8 - The Sky Islands",
+        "region": "sky",
+        "type": "exterior",
+        "connections": [
+          "from_up_the_span"
+        ],
+        "referencing_node_count": 9,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h09_museum",
+        "name": "Hole 9 - The Museum Steps",
+        "region": "flats",
+        "type": "exterior",
+        "connections": [
+          "east",
+          "inside"
+        ],
+        "referencing_node_count": 8,
+        "has_base_prompt": false
+      },
+      {
+        "id": "museum_rotunda",
+        "name": "The Rotunda",
+        "region": "collection",
+        "type": "interior",
+        "connections": [
+          "outside",
+          "natural_history_wing",
+          "modern_wing",
+          "galleries",
+          "horology_wing",
+          "maritime_wing"
+        ],
+        "referencing_node_count": 2,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h10_chasm",
+        "name": "Hole 10 - The Chasm",
+        "region": "chasm",
+        "type": "exterior",
+        "connections": [
+          "across_bridge",
+          "from_natural_history_wing"
+        ],
+        "referencing_node_count": 9,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h11_saucer",
+        "name": "Hole 11 - The Saucer",
+        "region": "chasm",
+        "type": "interior",
+        "connections": [
+          "from_across_bridge"
+        ],
+        "referencing_node_count": 13,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h12_mall",
+        "name": "Hole 12 - The Long Corridor",
+        "region": "collection",
+        "type": "interior",
+        "connections": [
+          "from_modern_wing"
+        ],
+        "referencing_node_count": 13,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h13_galleries",
+        "name": "Hole 13 - The Galleries",
+        "region": "collection",
+        "type": "interior",
+        "connections": [
+          "from_galleries"
+        ],
+        "referencing_node_count": 11,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h14_clocks",
+        "name": "Hole 14 - The Clock Garden",
+        "region": "collection",
+        "type": "exterior",
+        "connections": [
+          "from_horology_wing"
+        ],
+        "referencing_node_count": 10,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h15_chess",
+        "name": "Hole 15 - The Endgame Plain",
+        "region": "collection",
+        "type": "exterior",
+        "connections": [
+          "from_into_screen"
+        ],
+        "referencing_node_count": 13,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h16_lighthouse",
+        "name": "Hole 16 - The Lighthouse in the Dust",
+        "region": "collection",
+        "type": "exterior",
+        "connections": [
+          "along_beam",
+          "from_maritime_wing"
+        ],
+        "referencing_node_count": 10,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h17_workshop",
+        "name": "Hole 17 - The Catalogue",
+        "region": "collection",
+        "type": "interior",
+        "connections": [
+          "from_room_nine"
+        ],
+        "referencing_node_count": 10,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h18_replica",
+        "name": "Hole 18 - The Putt-a-Saurus, Again",
+        "region": "nineteenth",
+        "type": "exterior",
+        "connections": [
+          "from_along_beam",
+          "into_the_exit_cave"
+        ],
+        "referencing_node_count": 11,
+        "has_base_prompt": false
+      },
+      {
+        "id": "h19_nineteenth",
+        "name": "The Nineteenth Hole - The Exit Cave",
+        "region": "nineteenth",
+        "type": "interior",
+        "connections": [
+          "from_into_the_exit_cave"
+        ],
+        "referencing_node_count": 13,
+        "has_base_prompt": false
+      }
+    ]
+  }
+}

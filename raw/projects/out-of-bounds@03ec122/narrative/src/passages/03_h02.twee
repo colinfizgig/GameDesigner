@@ -1,0 +1,87 @@
+:: H02_Arrive [hole-02]
+<<par 3>>
+
+''Comet Gasoline'' has been sliced into five pieces like a loaf of bread, and each slice has slid a little way down the slope from the one above. Through the cuts you can see the inside of the station in cross-section: a cash register cut in half, a calendar girl cut in half, a Coca-Cola cooler cut in half with the bottles still standing in it.
+
+The office is the top slice. On its wall is a wire rack of road maps.
+
+Two pumps stand on the forecourt slice, one red and one white. The white one has a grille marked ''INTERCOM''. A stack of whitewall tires leans against the wall, and the hole down its middle is perfectly black.
+
+In the spilled oil by the pumps there's a wet sheen in the shape of a long, curved stroke, like a mop's, drying as you watch.
+
+<<if $solved.includes(2) and not $has_fuel>>The white pump's dial reads ''EMPTY · NO POWER''.<</if>>
+
+* [[Study the slices->H02_Look]]
+* [[The tire stack->H02_Tires]]
+<<if $has_cell and not $has_fuel>>* [[Slot the saucer's power cell into the dead pump->H02_Pump]]<</if>>
+* [[Back to the drive-in->Flats_Hub]]
+
+:: H02_Look [hole-02]
+The slices are offset in height, each a little lower than the last, and the cuts between them are straight and true, as if made with a very large knife. If you stand at the bottom of the slope and crouch, the five doorways line up into one long, crooked corridor, like a stack of picture frames.
+
+The intercom crackles.
+
+@@.lyle;"Comet. Used to get my gas at a Comet. You want the maps? There's a road on one of those maps that goes places roads don't."@@
+
+* [[Putt straight up through all five slices->H02_Putt_Straight]]
+* [[Putt up through the cuts, banking off the cash register->H02_Putt_Register]]
+* [[Look at the tire stack instead->H02_Tires]]
+
+:: H02_Putt_Straight [hole-02]
+<<stroke>>You putt up the corridor of doorways. The ball crosses the first cut, then drops the six inches to the next slice with a clack, then the next, losing pace with each drop, until it stops dead in the third slice beside a half a Coca-Cola cooler.
+
+Uphill, the drops add up. You need the ball to //climb//, not fall.
+
+[[Fetch it and try again->H02_Look]]
+
+:: H02_Putt_Register [hole-02]
+<<stroke>>This time you start at the //top// of the slope instead. You climb to the office slice and putt //down// through the cuts, letting each drop carry the ball faster. Then, at the bottom, it banks off the steel flank of the half cash register, which rings ''NO SALE'', and comes back up the ramp of the forecourt with all that speed.
+
+It hops the cut, rolls through the office and stops neatly under the map rack.
+
+One map has fallen out. You pick it up.
+
+[[Unfold it->H02_Solved]]
+
+:: H02_Solved [hole-02 item]
+<<holed 2>><<set $has_roadmap to true>>\
+It's a Comet road map, //ROUTE 66 AND POINTS WEST//, except that it isn't. The roads join things that don't belong together: the giant boot to a canyon, a motel room to a museum, a tire stack to a mesa in the sky. Some roads are drawn in solid red. Others are dotted, and beside each dotted road someone has written in pencil: //ball only.//
+
+The boot's dotted road is circled twice. Beside it: //soft = river. firm = ?//
+
+The intercom clicks.
+
+@@.lyle;"Find it? Good. Those dotted ones, those are the dark holes. You can't see through 'em and you can't fit through 'em. The ball can. Something's at the other end of every one."@@
+
+[[Fold the map->H02_Arrive]]
+
+:: H02_Tires [hole-02 portal-dark]
+The hole down the middle of the tire stack isn't shadow. It's //black//, flat and absolute, like a hole in a photograph.
+
+You hold your ball over it, and the hum changes pitch as if the ball is listening.
+
+<<if $has_roadmap>>On the map, the tire stack's dotted road runs up into the sky, to one of the floating mesas. You'd want to be standing //there// to see where it comes out.<<else>>You've no idea where it goes.<</if>>
+
+* [[Drop the ball in and see->H02_TireDrop]]
+* [[Not yet->H02_Arrive]]
+
+:: H02_TireDrop [hole-02 portal-dark]
+<<stroke>>The ball drops into the black and is gone. There's no sound at all.
+
+You wait. You count to sixty. Then, from very high above, something small and green falls out of the sky, bounces once on the forecourt and rolls to your feet, cold as if it had come down from a long way up.
+
+@@.lyle;"Ha! Took a trip, did it? Up and back. That one comes out somewhere breezy."@@
+
+[[Pick up the ball->H02_Arrive]]
+
+:: H02_Pump [hole-02 item]
+The cell fits the pump's dead dial housing as if it was made for it, and maybe in the Margins it was. The numbers on the white pump spin, the bell dings, and the hose fills with a weight like something alive.
+
+What comes out of the nozzle isn't quite gasoline. It's golden and heavy and it smells of a July afternoon. You fill the red can that's standing by the pump, and Comet's star logo flickers on above you for the first time in what might be a very long time.
+
+@@.lyle;"Now //that// will burn. Light something with that and it'll stay lit."@@
+
+<<set $has_fuel to true>>\
+You give the cell a careful pat. The Surveyors will want it back.
+
+[[Take the can->H02_Arrive]]

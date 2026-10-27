@@ -1,0 +1,69 @@
+:: H16_Arrive [hole-16]
+<<par 3>>
+
+The Maritime wing ends in a ship's hatch, and through it is a seabed with no sea: a white plain of salt crust and dried kelp, with a rowboat on its side, and a lighthouse.
+
+It's a real lighthouse, whitewashed brick, standing in the dust. Its lamp is turning. But what turns at the top is a beam of //darkness//: a long black blade sweeping across the dry seabed, so dark it looks solid. Where it passes, the salt glitters and then goes dull.
+
+A foghorn sounds once. There's no fog.
+
+Beside the lighthouse door is a fuel tank with a gauge reading ''EMPTY'', and a filler cap.
+
+* [[Go into the lighthouse->H16_Inside]]
+<<if $has_fuel and not $beamLit>>* [[Fill the tank with the Comet gasoline->H16_Fill]]<</if>>
+* [[Back to the rotunda->Museum_Hub]]
+
+:: H16_Inside [hole-16 lore]
+The keeper's room at the foot of the tower has a cot, a stove, a calendar from 1994 and weather. It's raining in here. Only in here, a soft steady rain from the ceiling onto everything, though the ceiling is dry plaster and there's no water up there. The cot is soaked. A camcorder sits on the table in a plastic bag, beside a stack of tapes labelled in marker: ''DAY 1'', ''DAY 4'', ''DAY ?'', ''IMPORTANT''.
+
+The camcorder still works. Its little screen glows.
+
+* [[Watch the tape marked IMPORTANT->H16_Tape]]
+* [[Leave the tapes->H16_Arrive]]
+
+:: H16_Tape [hole-16 lore]
+<<if visited() is 1>><<drift>><</if>>You hold the camcorder in the rain and watch. Time in this room feels thick, like the rain is falling in slow motion, and you lose a while watching.
+
+A kid in a baseball cap and a huge T-shirt, about your age, talks into the lens in the keeper's room. The light behind him is the black beam, turning.
+
+//"Okay. Okay. If anybody finds this. Three things. One, it's the dark. The shadow can't go where it's light. Like, real light, painted light, I don't know. Two, this lighthouse is busted. The beam's backwards. If you fuel it up and light the lamp you get a real beam and it goes all the way across to the end. Where the cave is. I saw it once, I swear. Three…"//
+
+He looks off-camera. Keys are jingling somewhere on the tape.
+
+//"Three, the clocks. Set your watch in the garden. I didn't. I didn't, man, and it's been…"//
+
+The picture goes white and smooth, like a wiped slate. The rest of the tape is clean.
+
+Dad's watch is <<watch>>.
+
+[[Put the camera down->H16_Inside]]
+
+:: H16_Fill [hole-16]
+You pour the golden Comet gas into the filler. The gauge needle climbs to ''FULL'', and inside the tower something heavy starts to hum.
+
+The beam keeps turning, black.
+
+Up the spiral stairs, in the lamp room, the great lens turns around a brass lamp, unlit. In the centre of the lamp is an ignition cup, ball-sized and black.
+
+* [[Putt into the ignition cup->H16_Putt]]
+
+:: H16_Putt [hole-16 portal-dark]
+<<stroke>>The lamp room floor is a slow turntable: the lens and the lamp revolve together. You time it like jumping into a swinging rope, the cup coming round, //now//, and putt.
+
+The ball drops into the ignition cup.
+
+The lamp catches with a //whump//. The black beam blinks, and turns //inside out//: a blade of cream-coloured, painted, solid light swings out across the dry seabed and keeps going, past the edge of the seabed, past the museum, out across the Flats, farther than anything should reach. Where it falls, the dark peels back like a lid.
+
+Out at the very end of its sweep, small with distance, it lights something green: the long neck of a fiberglass brontosaurus.
+
+[[Take the ball back->H16_Solved]]
+
+:: H16_Solved [hole-16 bottleneck]
+<<holed 16>><<set $beamLit to true>>\
+The ball comes back down the lamp's chimney, warm. The beam goes round and round, painting a path of safe light out across the dark to the end of everything: to a course with a dinosaur, and beyond it the exit cave.
+
+The lighthouse is the only lit thing out there. Between its sweeps, the dark comes back.
+
+You'll have to cross between the sweeps.
+
+[[Back to the rotunda->Museum_Hub]]

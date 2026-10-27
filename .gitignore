@@ -1,0 +1,19 @@
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+# private-study copies of papers: not for redistribution
+raw/papers/
+raw/text/
+# web clippings: full-text copies of papers, private study only
+Clippings/
+
+# Blender backups and Python caches from the greybox build
+*.blend1
+__pycache__/
+
+# held-out pitches: sealed from every author seat; only their hashes are committed (authoring/skins/pitch-setter.md)
+held-out/
+
+# the wall hook's refusal log (tools/hooks/wall.py)
+tools/hooks/wall-log.jsonl
+.claude/scheduled_tasks.lock

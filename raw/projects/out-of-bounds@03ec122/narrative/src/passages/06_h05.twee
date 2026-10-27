@@ -1,0 +1,151 @@
+:: H05_Arrive [hole-05]
+<<par 2>>
+
+The ''Starlite Drive-In'': a gravel lot with no cars, rows of speaker posts, a box office like a tollbooth, and at the back a squat concrete projection booth with one small window and, under it, a narrow brass slot for passing film cans through.
+
+The window is dark glass. Behind it, maybe, a shape: a cardigan, a hand, the glow of a cigarette that's never quite lit.
+
+<<if $projectorFocused>>The beam from the booth is clean and sharp now, and the screen is a window.<<else>>The beam from the booth is a dusty cone of light, and on the screen it makes only blur: colours moving like something seen through a fever.<</if>>
+
+* [[Talk to the booth->H05_Booth]]
+<<if not $has_ticket>>* [[The box office->H05_BoxOffice]]<</if>>
+<<if $has_lens and not $projectorFocused>>* [[Pass the lens through the slot->H05_Focus]]<</if>>
+<<if $projectorFocused>>* [[Look at the screen->H05_Screen]]<</if>>
+* [[Back to the lot->Flats_Hub]]
+
+:: H05_Booth [hole-05]
+<<if $knowsLyle>>@@.lyle;"$playerName."@@ Lyle sounds pleased. He always sounds pleased. @@.lyle;"What do you need?"@@<<else>>@@.lyle;"There you are."@@ The voice comes from the speaker post beside you and also, faintly, from behind the glass. @@.lyle;"Welcome to the Starlite. Best seat in the house is any of 'em."@@<</if>>
+
+You ask what he's showing.
+
+@@.lyle;"Nothing. That's the trouble. Lens is gone. I've got a lamp and a motor and nothing to focus 'em with, so it's all just //light//."@@ A sigh like a hiss of static. @@.lyle;"You get a glimpse. Places. Sometimes a face. Then it slides away."@@
+
+* [[Ask about the cave->H05_AskCave]]
+<<if $trust lt 1>>* [[Ask how you can trust him->H05_Pay]]<</if>>
+* [[Back->H05_Arrive]]
+
+:: H05_AskCave [hole-05]
+@@.lyle;"The exit cave. It's out past the end of everything, where the course is. //Your// course. It keeps your scorecard and it keeps your ball, and if your clocks are right it lets you through."@@
+
+You ask whose clocks.
+
+@@.lyle;"Yours. Its. Everybody's. Time runs funny here, kid. Every place keeps its own. You keep an eye on that watch of your daddy's. When the second hand starts to stutter, that's the Margins getting into it."@@
+
+You ask why he hasn't gone home.
+
+A long pause. The speaker post hums.
+
+@@.lyle;"Didn't have a ball."@@
+
+[[Back->H05_Booth]]
+
+:: H05_Pay [hole-05 portal-dark]
+@@.lyle;"Trust me? Ha. Smart. Tell you what. Putt it through the slot."@@
+
+The film slot under the window is ball-high and black inside, like the tire stack.
+
+@@.lyle;"Go on. I'll pass it right back. Call it a toll."@@
+
+* [[Putt the ball through the slot->H05_PayPutt]]
+* [[Keep your ball->H05_Booth]]
+
+:: H05_PayPutt [hole-05 portal-dark]
+<<stroke>><<set $trust to 1>>You putt it straight through the brass slot. It goes into the dark with a soft //clunk//, and for a long, long moment nothing happens.
+
+Behind the glass, very quietly, someone breathes in. It's the sound of a person holding something they've wanted for a very long time.
+
+Then the ball rolls back out of the slot and stops against your sneaker.
+
+@@.lyle;"Toll paid."@@ His voice is rougher than before. @@.lyle;"See? Honest as the day is long. And the days are //long// here."@@
+
+[[Back->H05_Booth]]
+
+:: H05_BoxOffice [hole-05]
+The box office has a glass window, a roll of tickets on a spindle and a hand-lettered sign: ''ADMISSION · ONE FEATURE''.
+
+@@.lyle;"Want a ticket? Everybody needs a ticket. You'll want one for the museum. They're particular over there."@@
+
+You ask how much.
+
+@@.lyle;"Bring me a picture. A reel. Anything. I haven't had anything new to show in…"@@ The static swallows the number. @@.lyle;"A while."@@
+
+<<if $has_reel_wings>>[[Hand over WINGS OVER NOWHERE->H05_Ticket]]<<else>>You don't have a reel. Maybe something fell out of the sky with one.<</if>>
+
+[[Back->H05_Arrive]]
+
+:: H05_Ticket [hole-05 item]
+<<holed 5>><<set $has_ticket to true>><<set $has_reel_wings to false>>\
+You push the reel can through the brass slot. There's a clatter, the whirr of a projector being threaded, and the beam changes.
+
+On the screen, still blurred, something flies: a biplane, rolling through cloud, wing-walkers waving. It's beautiful even out of focus.
+
+@@.lyle;"Oh."@@ That's all he says for a while. Then: @@.lyle;"Oh, that's a good one."@@
+
+The ticket roll turns by itself. One ticket feeds out of the box office slot: ''ADMIT ONE''.
+
+[[Take it->H05_Arrive]]
+
+:: H05_Focus [hole-05 bottleneck]
+<<set $projectorFocused to true>><<set $knowsLyle to true>><<set $has_lens to false>>\
+You push the lens through the slot. Behind the glass there's a long silence, then careful sounds: a housing unscrewed, glass seated, a ring turned.
+
+The beam //sharpens//.
+
+The screen stops being a blur and becomes a window, as deep and clear as the sky islands' canvas. On it, before you can ask, runs a home movie, scratched and silent and sunlit:
+
+A miniature golf course with a forty-foot fiberglass brontosaurus, brand new and shining. Bunting. A crowd in 1930 hats. A grinning man in shirtsleeves cutting a ribbon. A boy of about twelve in knickers with a putter, waving at the camera, then running down the course toward the dinosaur's mouth after a ball that rolled away. Toward the exit cave.
+
+The film flaps off its reel.
+
+@@.lyle;"That's my dad,"@@ the voice says. @@.lyle;"He built it. Opening day. ''Lyle Doss'', age twelve, chasing a ball."@@ Static. @@.lyle;"I got all the way to the cave, $playerName. I had my ball in my hand. And then the keys came, and the mopping, and I dropped it, and it rolled into the dark, and I ran."@@
+
+He doesn't say anything else for a while.
+
+@@.lyle;"Those tall folks with the mirror faces, they've got it, I think. Number one in their collection."@@
+
+[[Look at the screen->H05_Screen]]
+
+:: H05_Screen [hole-05 portal-painted]
+The screen is a window now. It looks onto whatever the reel shows, and you could step up onto the low platform under it and walk in, the way you walked into the sky at the end of the bridge.
+
+<<if $has_reel_endgame>>@@.lyle;"Got something else for me? Let's see it."@@
+
+* [[Put ENDGAME through the slot->H05_Endgame]]<<elseif $solved.includes(15)>>ENDGAME is still threaded. The checkerboard plain stretches away, flickering at twenty-four frames a second.
+
+* [[Step into the screen->H15_Arrive]]<<else>>Right now it shows only the drive-in itself, from the booth: an empty lot, and you, very small, looking up.<</if>>
+
+* [[Back->H05_Arrive]]
+
+:: H05_Endgame [hole-05 portal-painted]
+<<set $has_reel_endgame to false>>\
+The screen fills with a checkerboard running to the horizon, black and cream marble, and giant chess pieces standing mid-game. The sky over it flickers.
+
+@@.lyle;"Huh. That's a strange picture. Somebody's game they never finished."@@ He hesitates. @@.lyle;"Kid, there's something on that board that isn't a piece. Watch your squares."@@
+
+* [[Step into the screen->H15_Arrive]]
+* [[Not yet->H05_Arrive]]
+
+:: Lyle_Bargain [hub]
+You walk to the booth. Lyle knows why before you say it.
+
+@@.lyle;"The cave."@@ The speaker post crackles. @@.lyle;"Listen. I'm going to ask you something and you can say no. I've been here since I was twelve. I don't know how old I am now. I don't know if Dad's alive. The cave takes a ball. You've got one."@@
+
+A long breath.
+
+@@.lyle;"You're young. You'd find another. I wouldn't ask if…"@@ He stops. @@.lyle;"No. I would. I'm asking."@@
+
+<<if $has_lyleball>>* [[Give him back his own ball, Specimen No. 1->Lyle_Free]]<</if>>
+* [[Give Lyle your ball->End_Voice]]
+* [[“Not yet.”->Flats_Hub]]
+
+:: Lyle_Free [hub]
+<<set $lyleFree to true>><<set $has_lyleball to false>>\
+You hold up the old ball from <<keepersP>> collection. It's yellowed and stitched, a 1930 ball, and when it comes near the booth it starts, faintly, to hum.
+
+You putt it through the slot.
+
+On the other side of the glass something falls over, a chair maybe, and then the booth door opens for the first time. A man steps out into the cream light. He's old, older than Dad and older than Grandpa, in a cardigan with the elbows gone. He's holding the ball in both hands and crying without making a sound.
+
+"I'll meet you at the cave," Lyle Doss says. It's the first time you've heard his voice without a speaker in it. It's smaller. "I'll keep the lights on till then."
+
+[[Back to the lot->Flats_Hub]]

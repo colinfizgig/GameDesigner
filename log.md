@@ -1,0 +1,24 @@
+---
+title: Log
+type: meta
+status: draft
+created: 2026-10-27
+updated: 2026-10-27
+---
+
+# Log
+
+Append-only, this month only. Earlier months: `log/YYYY-MM.md` (cold; read to check a point). Entries:
+`## [YYYY-MM-DD] <op> | <title>`. All of October 2026 before the split is in `log/2026-10.md`.
+
+## [2026-10-27] decision | The split: the Designer and its games
+Colin's rulings on [[outputs/vault-v2-proposal]]: "1. Yes ... 2. Yes a fresh start. ... 4. Go with the walled with a hook and named agents so we can test it. If it fails we can move to it's own repo later. 5. Before the runs." On builds: LFS, or untracked with a backup, whichever connects better (the Designer reaches a game by path either way).
+
+Done:
+- **Out of Bounds moved out** to `D:\Project_Vaults\Games\out-of-bounds` (its own private repo, with Git LFS for hand-made binaries; build outputs and the old renders untracked, with the old renders kept in the archive repo's history). `games.json` registers it.
+- **Research split by subject** (an agent's classification; the least-sure calls are listed in the game's decisions). 49 sources, their raw pointers, 3 syntheses and 3 world concepts went to the game's `research/` with `scope: project:out-of-bounds`. Kept here: `concepts/retro-futurism-and-atomic-age` (the handbook and design concepts draw on it) and `synthesis/desert-world-building-2026-10-20` (part design, part the game's tooling; split later).
+- **Links:** 2,072 in the game rewritten (local pages as wikilinks, the Designer as `designer:` text), and 1,316 checked here (game pages as `game:` text). Both repos lint clean.
+- **The walls, enforced:** `tools/hooks/wall.py` (PreToolUse) refuses every subagent except the named instrument-side agents (`.claude/agents/`: critic on Sonnet, playtest-analyst, pitch-setter, exploiter) access to `instruments/`, `outputs/instrument-candidates/` and `held-out/`. Unit test: 13 of 13. Live test: a Haiku subagent was refused the instruments and a root-level search, and allowed a concept page.
+- **Tools:** `vaultlib` takes `--root`, and `vault.json` configures a repo; `build_index` writes a one-screen map (198 KB to 3.5 KB) and catalogues in `index/`; `lint` gains stale compiles (13 compiled pages found older than their concepts, never flagged) and game-repo scoping; `find.py` (frontmatter queries); `retire.py` (archive with supersession at both ends); `author.py` resolves games through `games.json`, `new` makes a wired game repo, and `wire` rewrites the wiring; packets name Designer pages by absolute path.
+- **Schema:** `CLAUDE.md` v2 (157 lines: the map, the walls, scope and the membrane, conventions, memory and forgetting, operations as skills, working practices). The operations are skills in `.claude/skills/` (ingest, query, compile, fold, lint, audit, studio-sync, field-report, retire, new-game). The game template is `authoring/game-template/`. The log rotates monthly (`log/2026-10.md`).
+- **Fresh repos:** this one starts with an import commit; the history to 01748f7 is the archived `colinfizgig/GameDesign`.

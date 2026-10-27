@@ -1,0 +1,48 @@
+:: Start [start slip]
+@@.title;OUT OF BOUNDS@@
+
+//A putt-putt escape through the world between worlds.//
+
+<<if $past.length>>@@.par;You have been here before. <<print $past.length>> of 7 endings found. [[Endings found->Endings]]@@
+
+<</if>>July 1957. Route 66, somewhere east of Holbrook, Arizona. You are fifteen and you have been in the back of a station wagon for nine days.
+
+What do your parents call you?
+<<textbox "$playerName" "Robin" "Slip_Course" autofocus>>
+
+[[Robin->Slip_Course]]
+
+:: Slip_Course [slip]
+The **Putt-a-Saurus** has eighteen holes and a forty-foot fiberglass brontosaurus that you can see from the highway, painted the green of a hospital wall. Dad stopped because June shrieked. Dad stops for everything June shrieks at.
+
+It's a hundred and four degrees. The concrete greens are hot through your sneakers. A transistor radio on the ticket shack plays a saxophone song, and a sign series beside the path reads, one board at a time: //DON'T LOSE / YOUR HEAD / TO GAIN / A MINUTE / BURMA-SHAVE.//
+
+You have a rental putter with a red rubber grip and one lime-green ball. You also have Dad's wristwatch, which is too big and which he lent you so you'd "learn the value of time". It says ''3:31''.
+
+[[Play through to the last hole->Slip_Hole18]]
+
+:: Slip_Hole18 [slip]
+Hole 18 runs under the brontosaurus's belly and up to its open mouth. A painted sign says: ''LAST HOLE · BALLS ARE KEPT · THANK YOU FOR PLAYING''.
+
+June, eight years old and orange with Dreamsicle, sinks hers first and screams with joy. Mom claps. Dad photographs it with the Brownie.
+
+Your putt rolls up the jaw, rattles once against fiberglass teeth, and drops away down the throat with a hollow, diminishing sound, as if it's falling a lot farther than a dinosaur is tall.
+
+"That's it," Dad says. "Course keeps your ball. Exit's through the cave."
+
+[[Follow them to the exit cave->Slip_Cave]]
+
+:: Slip_Cave [slip]
+<<set $runs to recall("runs", 0) + 1>><<run memorize("runs", $runs)>>\
+The exit is a plaster grotto painted to look like rock, cool after the sun. The tunnel bends. Your family is ahead of you: June's voice, Mom's sandals slapping, Dad saying //"Ice cream, then Gallup."//
+
+You lag. You're fifteen, so you always lag.
+
+The tunnel bends again, and keeps bending longer than a tunnel should. The cool turns cold. The voices ahead are still there, but they sound like the radio now, flattened and far, the way a voice sounds through a speaker.
+
+<<if $past.includes("strandedTime") or $past.includes("later")>>This time you look at Dad's watch before anything else, the way you'd check a stove you once left on. <</if>>You look at Dad's watch. ''3:42.'' The second hand stops and then, after a moment, starts again.
+
+When you look up, the tunnel is very dark, and the light at the end of it is the wrong colour.
+
+<<set $ball to "gone - the dinosaur kept it">>\
+[[Walk toward the light->H01_Arrive]]

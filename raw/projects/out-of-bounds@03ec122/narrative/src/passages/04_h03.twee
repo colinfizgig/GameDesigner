@@ -1,0 +1,76 @@
+:: H03_Arrive [hole-03]
+<<par 5>>
+
+It was a suspension bridge once, the kind on postcards of San Francisco or New York. Something picked it up from over a bay and dropped it here, and it broke.
+
+Its roadway comes up out of the dirt, eight lanes wide, painted lines and all, climbing steeply into the air toward a tower the colour of rust. The tower is taller than anything you've ever stood under, and it //leans//, and halfway up it seems to wring itself, like a man twisting a hat in his hands. Its arches come to points, like a church's. Past the tower the road goes on into nothing and snaps off, its cables hanging. Far away on the horizon, the rest of it lies across the mountains.
+
+Two cables as thick as tree trunks come down from the top of the tower over your head and into two great blocks of concrete half sunk in the dirt.
+
+Between you and the buried end, pieces of the road broke off and never finished falling. They hang from the cables at different heights, each higher than the last, like a staircase a giant left half built, and somebody has laid green carpet on every one. One of them is //swinging//.
+
+<<if $solved.includes(3)>>On the highest piece stands a painted sky, and through it, the floating mesas.<</if>>
+
+* [[Look at the broken road->H03_Look]]
+* [[Back to the drive-in->Flats_Hub]]
+
+:: H03_Look [hole-03]
+The tee is on the lowest slab, and the green runs down it to a broken lip that's grown over with something bright green and wet-looking: lichen, or moss, or neither. It glistens. It looks like it would rather you didn't touch it.
+
+The next piece hangs above the lip, higher than your head, with a dip pressed into its middle like a thumbprint in dough. At its far end, a rusty drainpipe climbs up to the piece above that one, which drifts on its cables, a few inches one way, a few inches back, never still.
+
+Beyond that is a gap, and across the gap a loose piece of deck swings slowly from side to side on four long cables, like a playground swing big enough for a car. On the far side a wide slab, dished like a saucer, and at its far rim the road just //stops//: a crack a hand's width wide, and beyond it the last piece, its edge kicked up where it snapped. Down in the crack there's dirt and bent rebar.
+
+On the wide slab lies a loose plank, short and thick and bevelled at one end. At the rim, just short of the crack, somebody has chalked a rectangle exactly its size.
+
+* [[Putt up the pieces, gentle->H03_Putt_Soft]]
+* [[Putt up the pieces, hard, to jump the crack->H03_Putt_Hard]]
+* [[Pick up the loose plank->H03_Plank]]
+
+:: H03_Slime [game hole-03]
+The ball touches the green stuff on the lip and the green stuff //flinches//. It gives under the ball like a muscle, and then it throws it: straight up, higher than your head, spinning, out over the gap and down onto the hanging slab with a smack.
+
+The lichen settles back, glistening, as if nothing happened.
+
+:: H03_Pipe [game hole-03]
+The ball rolls into the drainpipe's mouth, and a moment later you hear it rattling //up// inside, against all good sense, and it drops out of the pipe's other end onto the piece above, rolling as if it had been putted there.
+
+:: H03_Putt_Soft [hole-03]
+<<stroke>>The ball rolls down the tee slab toward the lip, slower and slower, and reaches the lichen at a crawl. The lichen shrugs it off the edge. It drops into the gap below, bounces on the dirt and stops there, where the shadow should be and isn't.
+
+You climb down for it.
+
+[[Try again->H03_Look]]
+
+:: H03_Putt_Hard [hole-03]
+<<stroke>>You hit it hard. It goes up the pieces, one after another, and across, and on the wide slab it climbs out of the dish at speed and races for the crack, and at the crack it drops, just a little, the way anything does when the ground goes out from under it. It smacks into the far piece's kicked-up lip and bounces back into the crack.
+
+The crack needs a lip on //this// side, something to throw the ball //up// as it gets there.
+
+[[Climb down for the ball->H03_Look]]
+
+:: H03_Plank [hole-03 item]
+The plank comes up with a groan of old nails. It's short and thick and bevelled at one end, worn into a wedge by years of something. Laid in the chalked rectangle, its bevel tilts up like the lip of a ski jump.
+
+<<set $has_wedge to true>>\
+* [[Lay the wedge at the crack and putt->H03_Putt_Wedge]]
+
+:: H03_Putt_Wedge [hole-03]
+<<stroke>>You putt firmly up out of the dish. The ball meets the bevel of the wedge and leaves the road, sailing over the crack in a little arc and landing on the last piece with a sound like a coin on a counter. It rolls on, slower and slower, toward the foot of the great roadway, and stops against a canvas leaning there that you hadn't noticed.
+
+It's painted with sky. Not a picture of sky: sky. When you put your hand to it the paint is dry and slightly rough, and your hand goes in.
+
+[[Pick the wedge back up and look around->H03_Solved]]
+
+:: H03_Solved [hole-03 bottleneck portal-painted]
+<<holed 3>>\
+You climb the great roadway as far as the tower, on painted lines meant for cars, and from up there you can see all of it for the first time.
+
+The salt lake lies white down the middle of the valley, cracked like old paint, with the black dome out on it. The station slices, the motel half sunk in the salt, the diner and the boot are scattered round its shores like dropped toys, a trail running from one to the next like the walk between holes on a course. Farther out, everywhere, there are bare patches. Not empty desert, but //clean// patches, swept smooth and shining slightly, as if something had wiped the world there.
+
+You put the wedge under your arm. It might be useful again.
+
+Below, through the painted sky, are the floating mesas.
+
+* [[Step through the sky->H08_Arrive]]
+* [[Climb down to the drive-in->Flats_Hub]]

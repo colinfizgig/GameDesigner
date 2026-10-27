@@ -1,0 +1,70 @@
+:: H09_Arrive [hole-09]
+<<par 3>>
+
+A museum facade stands alone in the desert: six marble columns, a pediment carved with figures you can't quite make out, bronze doors, and a flight of steps much too steep for any human leg. There is nothing behind it. You walk round it to check, and from the back it's just the back of a facade, propped up with timber.
+
+But from the front, through the gap under the bronze doors, comes a soft, pulsing light, and a hum, like a refrigerator dreaming.
+
+On the top step, next to a donation box with a slot in it, stands a yellow sandwich board: ''CAUTION · WET FLOOR''. The step under it is wet. As you watch, it dries.
+
+At the foot of the steps there's a brass placard on a stand.
+
+* [[Read the placard->H09_Placard]]
+* [[Look at the steps->H09_Look]]
+* [[Back to the drive-in->Flats_Hub]]
+
+:: H09_Placard [hole-09]
+<<set $sawOwnPlacard to true>>\
+It's typed on a little white card in a brass frame, the way museums label things:
+
+<<placard "VISITOR WITH PUTTER<br>Human, juvenile. Arrived 1957.<br>Lime-green ball (real).<br>TO BE PRESERVED.">>
+
+The card is crisp and new. The ink is still slightly wet.
+
+Below it, someone has drawn a very small picture with a fine pen: a figure in a glass case, smiling, holding a putter. It is not unkind. That's the worst part.
+
+[[Step back->H09_Arrive]]
+
+:: H09_Look [hole-09]
+The steps are a cliff of marble, each one taller than your knee. A putt up them is hopeless. The ball would hit the first riser and come straight back.
+
+The donation box is on the top step, and its coin slot is a ball-sized black gap. If the ball could get in there, there's a latch somewhere on the other side of these doors.
+
+The doorway itself is dark. Not shadowy, but //dark//: real darkness, the kind that doesn't have a painted shadow in it. Looking at it makes the back of your neck prickle, and you're sure that if you walked in without a light, something would be standing just inside, holding a mop.
+
+<<set _need to []>>\
+<<if not $has_wedge>><<run _need.push("something to get the ball up the steps")>><</if>>\
+<<if not $has_lantern>><<run _need.push("a light you trust for that doorway")>><</if>>\
+<<if not $has_ticket>><<run _need.push("whatever the museum takes for admission")>><</if>>\
+<<if _need.length>>You'll need <<print _need.join(", and ")>>.
+
+[[Back->H09_Arrive]]<<else>>You have the wedge, the lantern and the ticket.
+
+[[Lay the wedge and putt for the donation slot->H09_Putt]]<</if>>
+
+:: H09_Putt [hole-09 portal-dark]
+<<stroke>>The ball can't climb the steps, but you can, if you haul yourself up them like a kid on a bunk ladder. On the top landing, the donation box stands on a little plinth, with its slot a hand's height off the marble.
+
+You lay the wedge against the plinth, bevel up, and back off across the landing. One firm, level putt: the ball runs the width of the landing, climbs the bevel, leaves it in a short hop, and drops into the donation slot.
+
+Inside the doors, something goes //chunk//.
+
+The bronze doors swing inward, into the dark.
+
+Admission is a slot beside the door, the same shape as your ticket. You feed it in.
+
+* [[Hold up the lantern and go in->H09_Solved]]
+
+:: H09_Solved [hole-09 bottleneck]
+<<holed 9>><<set $has_ticket to false>>\
+The painted flame lights a round of cream marble floor around your feet. Your shadow points the right way. Beyond the light the dark presses close, but it doesn't come in.
+
+You walk forward in your little circle of light, and the dark opens out into a rotunda, white and enormous, its walls breathing soft light, and the dark backs off into the corners.
+
+Your ball rolls back to you across the floor out of the donation box. Someone has polished it.
+
+Somewhere in the building, a typewriter types one line and stops.
+
+<<if visited() is 1>>@@.lyle;"You're in, huh?"@@ The museum has a PA speaker, of course, and of course it's him. @@.lyle;"Careful in there. They're nice folks. They're just //very// fond of keeping things."@@<</if>>
+
+[[Into the rotunda->Museum_Hub]]

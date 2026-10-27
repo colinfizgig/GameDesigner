@@ -1,0 +1,83 @@
+:: H19_Arrive [hole-19]
+The exit cave is exactly the plaster grotto you walked into at 3:42 on a July afternoon. It bends, and bends again. Partway along, set into the painted rock, is a brass sign:
+
+<<placard "THE NINETEENTH HOLE<br>ALL BALLS ARE KEPT<br>Please turn in your scorecard">>
+
+Under the sign is a slot in the rock for scorecards, and beside it a ball-return chute: a hole in the plaster, black, ball-sized.
+
+Beyond the chute the tunnel ends in a curtain of light, white and warm, through which you can just see daylight, a parking lot, the back of a two-tone station wagon, and three people walking. The curtain is closing, very slowly, from the edges in, like the iris of an old movie closing on the last shot.
+
+<<if $solved.length lt 18>>The scorecard slot rejects your card. It comes back out with a hole number circled. You haven't played them all.
+
+[[Go back out->Flats_Hub]]<<else>>[[Turn in your scorecard->H19_Window]]<</if>>
+
+:: H19_Window [hole-19]
+The scorecard slot takes your card with a soft //snick//.
+
+You look at Dad's watch. <<if $watchDrift lte 3>><<set $exitTimed to true>>Its second hand is <<watch>>, and the curtain of light is still open, closing, but open. You're in time. Just.<<else>>Its second hand is running backwards.<</if>>
+
+<<if not $exitTimed>>The curtain of light isn't closing, because it has already closed. You can still see daylight through it, very faintly, like a photograph of daylight. Your family is far ahead, almost to the car.
+
+Time ran out of the Margins without you while your watch wasn't looking.
+
+[[Put your hand on the light->End_StrandedTime]]<<elseif $ball neq "with you">>You reach for your ball, and your hand closes on nothing.
+
+[[…->End_LostBall]]<<else>>The ball-return chute is the price. The ball goes first. Then you.
+
+<<if $lyleFree>>[[Let Lyle go first->H19_Lyle]]<<else>>[[Line up the putt->H19_Putt]]<</if>><</if>>
+
+:: H19_Lyle [hole-19]
+Lyle steps up to the chute. He's shaking. He sets his 1930 ball down on the plaster floor with great care, like something that might break.
+
+"I never could putt," he says. "Dad was always on at me about my stroke."
+
+He looks at you.
+
+"Kid. Would you?"
+
+You take his putter grip in your hands with him, the way Dad taught June, and together you stroke the old ball dead centre, firm, into the black chute. It goes in with the sound of a coin into a jar.
+
+The curtain of light shivers. Lyle walks into it, a little stooped, and the light takes him the way water takes a swimmer: first his shape, then his colour, then him. For a moment, through the light, you see an old man walking toward a ticket shack where someone even older is getting up from a stool.
+
+Then it's your turn. The curtain is closing faster now.
+
+[[Line up the putt->H19_Putt]]
+
+:: H19_Putt [hole-19]
+One putt. The chute is at the far edge of the closing light, and the light is narrowing from the edges toward the centre like an iris.
+
+<<if $past.includes("lostBall")>>You've stood exactly here before. You remember which part of the light closed first.
+
+<</if>>The pilot missed it by a minute. The logbook, the kid on the tape, Lyle: everyone who failed here failed at the //edges//.
+
+* [[Putt for the edge of the chute, where there's more room right now->H19_Putt_Edge]]
+* [[Putt dead centre, firm, where the light will close last->H19_Putt_Centre]]
+* [[Putt gently, so it drops rather than bounces->H19_Putt_Soft]]
+
+:: H19_Putt_Edge [hole-19]
+<<set $ball to "lost in the light">>\
+You putt for the edge, where there's room. The ball runs across the plaster toward the chute, and the iris closes over that edge just as it gets there. The ball rolls into the light and doesn't go into the chute. It just goes //into the light//, into the white, and is gone.
+
+The light keeps closing. There's no ball in the chute. There's nothing to pay with.
+
+[[…->End_LostBall]]
+
+:: H19_Putt_Soft [hole-19]
+<<set $ball to "lost in the light">>\
+You stroke it gently so it'll drop and not bounce. It rolls toward the chute, slows, slows, and the closing light reaches it first. The ball stops at the lip of the chute, and the edge of the iris passes over it. When the light has passed, the ball isn't there any more.
+
+There's no ball in the chute. Nothing to pay with.
+
+[[…->End_LostBall]]
+
+:: H19_Putt_Centre [hole-19 portal-dark]
+<<set $ball to "kept">>\
+Dead centre. Firm. You've been doing this since hole 1.
+
+The ball runs straight down the middle of the closing light, the last place it will close, and drops into the ball-return chute with a sound like a coin into a jar.
+
+Somewhere deep in the rock, a bell rings, the kind they ring at a course when someone gets a hole in one.
+
+//The ball first, then you.//
+
+<<if $lyleFree>>[[Walk into the light->End_BothHome]]<<elseif $watchDrift lte 1>>[[Walk into the light->End_Home]]<<else>>[[Walk into the light->End_Later]]<</if>>

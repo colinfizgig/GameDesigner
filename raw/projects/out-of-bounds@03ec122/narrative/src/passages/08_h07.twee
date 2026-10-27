@@ -1,0 +1,75 @@
+:: H07_Arrive [hole-07]
+<<par 3>>
+
+A chrome railcar diner lies on its roof in the dust like a dropped toaster. The door is upside down, and so is the sign: ''DINER · EAT · OPEN 24 HRS''. Inside, the ceiling has become the floor. You walk on the checkerboard tiles of the ceiling, and the red vinyl stools hang from the real floor above you like bats.
+
+The fluorescent tubes still hum. In the corner a jukebox stands on its head, lit up like a cathedral, its records stacked upside down and not falling out.
+
+Behind the counter is the pass-through window to the kitchen, with an order bell on the ledge.
+
+* [[Look around->H07_Look]]
+<<if $has_coin and not $songPlayed>>* [[Put June's nickel in the jukebox->H07_Jukebox]]<</if>>
+* [[Back to the drive-in->Flats_Hub]]
+
+:: H07_Look [hole-07]
+<<if $songPlayed>>The jukebox is still playing B-7, and the stools sway very slightly in time.<</if>>
+
+The pie case is full of pies. They look perfect and they taste of nothing: you try one, cherry, and it's like chewing the //idea// of pie.
+
+The ticket spike by the register has one slip on it, in a cook's scrawl: //ORDER UP — ring the bell & the back door opens. DONT GO OUT IT.//
+
+The kitchen door is at the back, behind the pass-through. It's shut. The pass-through window is high now that everything's upside down. It's up near the floor-that's-the-ceiling, and the counter has become a long chrome ramp curving up to it.
+
+* [[Putt up the counter and through the pass-through->H07_Putt_Pass]]
+* [[Putt straight at the kitchen door->H07_Putt_Door]]
+
+:: H07_Putt_Door [hole-07]
+<<stroke>>The ball bounces off the kitchen door with a dull thud. It's a heavy door, and it doesn't care about balls.
+
+[[Try again->H07_Look]]
+
+:: H07_Putt_Pass [hole-07]
+<<stroke>>The counter is a curved chrome half-pipe now. You putt along it and the ball runs up the curve, around and up, like a marble in a bowl, and pops through the pass-through window onto the kitchen ledge, where it smacks the order bell.
+
+''DING.''
+
+Somewhere behind the wall, the kitchen door swings open on its own.
+
+[[Look through the kitchen door->H07_View]]
+
+:: H07_View [hole-07 portal-painted]
+You don't go out it. You look.
+
+The kitchen's back door doesn't open onto the Flats. It opens, like a picture, onto a canyon, seen from high above: a deep green chasm full of ferns as big as houses, steam and birdsong. Far below, something enormous turns its long neck in its sleep.
+
+On the far ledge of the canyon you can see a second fiberglass cowboy boot, the twin of the Big Boot. Beside it is a red lever.
+
+A rope bridge hangs drawn up against the far wall.
+
+Then a smaller dinosaur, the size of a car, stands up in the ferns, looks straight up at you through the door, and opens its mouth. The door slams itself shut.
+
+[[Find your ball on the kitchen ledge->H07_Solved]]
+
+:: H07_Solved [hole-07 item]
+<<holed 7>><<set $has_napkin to true>>\
+Your ball is on the kitchen ledge beside the bell. Next to it, folded, is a napkin with writing on it in the same cook's scrawl:
+
+//They sleep for music. B-7. Every speaker plays it if you play it here. Nickel only — the machine don't take nothing else.//
+
+You turn your pockets out. You have a stick of Juicy Fruit, a ticket stub from the Painted Desert Inn and no nickels.
+
+[[Back->H07_Arrive]]
+
+:: H07_Jukebox [hole-07 item]
+<<set $songPlayed to true>><<set $has_coin to false>>\
+June's nickel drops into the upside-down slot and rattles //up// into the machine. You press ''B-7''.
+
+The arm swings, the record drops (upward), and a slow saxophone fills the diner. It's the same song that was playing on the transistor radio at the ticket shack.
+
+And then it's playing everywhere. Through the diner windows you can hear it coming from every speaker post at the drive-in, from the Comet intercom and the motel's dead radio, rolling out across the Flats as soft and heavy as a blanket.
+
+@@.lyle;"Well, I'll be."@@ Lyle, from the jukebox's own speaker, under the music. @@.lyle;"Haven't heard a song in…"@@ He doesn't finish. @@.lyle;"Thanks, kid."@@
+
+Far away, under the song, something huge sighs and goes still.
+
+[[Back->H07_Arrive]]

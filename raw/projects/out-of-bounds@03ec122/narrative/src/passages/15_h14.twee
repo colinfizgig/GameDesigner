@@ -1,0 +1,67 @@
+:: H14_Arrive [hole-14]
+<<par 3>>
+
+A gate of giant clock hands, crossed like swords, opens onto a garden.
+
+The trees are dead and bone-white, and from every branch hang clocks. Pocket watches, kitchen clocks, station clocks, wristwatches by the hundred, and every one of them is //soft//. They droop over the branches like pancakes, like wet laundry, and drip slowly onto the ground. A sun stuck at four o'clock lays honey light across everything. The air smells of warm wax and ticks with a thousand clocks out of step.
+
+In the middle stands the great clock, a tower clock face as big as a barn door, draped over a dead oak like a tablecloth. Its lower edge has melted into a long, curving ramp that runs down to the grass. Above the numeral twelve there's a winding hole, black and ball-sized.
+
+<<if visited() is 1>><<drift>>Dad's watch stutters. When you look away and back, the minute hand has jumped.<</if>>
+
+* [[Look at the great clock->H14_Look]]
+* [[Back to the rotunda->Museum_Hub]]
+
+:: H14_Look [hole-14]
+<<if $hourSet>>The great clock's hands point to the hour you set. Every clock in the garden has quietly agreed with it.
+
+<<if not $watchSet>>[[Set Dad's watch by the great clock->H14_SetWatch]]<</if>>
+[[Back->H14_Arrive]]<<else>>The great clock has no hands. Its winding hole is high up, above the twelve. The melted lower edge of the face makes a long soft ramp up toward it, but the clock's enamel is too soft at the top: a ball would sink into it like butter.
+
+<<if not $has_windkey>>Even if you got the ball into the winding hole, you'd need a key to wind it. There's a key-shaped hollow in the gate, empty.
+
+[[Back->H14_Arrive]]<<else>>You fit the winding key from the chessboard into the gate's hollow, and it turns by itself. The great clock's face firms up, stiffening like toffee in cold water, and two great iron hands rise from the centre.
+
+* [[Putt up the melted ramp, hard->H14_Putt_Hard]]
+* [[Putt up the ramp, gentle, letting it curl with the droop->H14_Putt_Curl]]<</if>><</if>>
+
+:: H14_Putt_Hard [hole-14]
+<<stroke>>The ball rockets up the ramp, overshoots the winding hole, sails off the top of the clock and lands in a hanging wristwatch, which swallows it with a soft //blup//, like dropping a stone in pudding, and spits it out again a minute later.
+
+Too fast for soft ground.
+
+[[Try again->H14_Look]]
+
+:: H14_Putt_Curl [hole-14 portal-dark]
+<<stroke>>You stroke it gently. The ramp is shaped like a drip, so the ball curls the way the enamel ran, sweeping up and round the face past the numerals, //VI, V, IV, III//, losing speed at exactly the right rate, and it drops into the winding hole with a tick that goes through the whole garden.
+
+The hands sweep round. Every clock in the garden swings with them, a thousand faces turning, and stop together.
+
+They all show the same hour now, the hour the clock over the motel's Room 9 was missing.
+
+[[Look at the clocks->H14_Solved]]
+
+:: H14_Solved [hole-14]
+<<holed 14>><<set $hourSet to true>>\
+For the first time since the exit cave, everything is ticking in step. The silence between ticks is huge.
+
+Somewhere across the Flats, faintly, a door unlocks.
+
+The pilot's log said there was a garden //where the clocks are honest if you make them be//. They're honest now.
+
+Dad's watch is still wrong. Its second hand is <<watch>>.<<if $past.includes("strandedTime") or $past.includes("later")>>
+
+You know what happens if you leave it wrong. You've been on the far side of that.<</if>>
+
+* [[Set Dad's watch by the great clock->H14_SetWatch]]
+* [[Leave it->H14_Arrive]]
+
+:: H14_SetWatch [hole-14]
+<<set $watchSet to true>><<set $watchDrift to 0>>\
+You pull out the crown of Dad's watch and turn the hands until they match the great clock. When you push the crown back in, the watch ticks once, loud and clean, //tock//, and the second hand sweeps on, steady as a heartbeat.
+
+Under it, so faint you could have imagined it, you hear the transistor radio from the ticket shack, and Dad laughing.
+
+You're on home time again. Whatever happens next, you'll know //when// you are.
+
+[[Back->H14_Arrive]]

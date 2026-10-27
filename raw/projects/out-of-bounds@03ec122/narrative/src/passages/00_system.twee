@@ -1,0 +1,150 @@
+:: StoryInit
+<<set $playerName to "Robin">>
+<<set $ball to "with you">>
+<<set $strokes to 0>>
+<<set $watchDrift to 0>>
+<<set $janitorNear to 0>>
+<<set $trust to 0>>
+<<set $knowsLyle to false>>
+<<set $janitorSeen to false>>
+<<set $metSurveyors to false>>
+<<set $sawOwnPlacard to false>>
+<<set $knowsBootTwin to false>>
+<<set $sawLever to false>>
+<<set $has_scorecard to false>>
+<<set $has_roadmap to false>>
+<<set $has_wedge to false>>
+<<set $has_lantern to false>>
+<<set $has_ticket to false>>
+<<set $has_napkin to false>>
+<<set $has_reel_wings to false>>
+<<set $has_coin to false>>
+<<set $has_reel_endgame to false>>
+<<set $has_lens to false>>
+<<set $has_cell to false>>
+<<set $has_fuel to false>>
+<<set $has_windkey to false>>
+<<set $has_lyleball to false>>
+<<set $has_placard to false>>
+<<set $songPlayed to false>>
+<<set $bridgeDown to false>>
+<<set $projectorFocused to false>>
+<<set $hourSet to false>>
+<<set $beamLit to false>>
+<<set $watchSet to false>>
+<<set $exitTimed to false>>
+<<set $lyleFree to false>>
+<<set $cellReturned to false>>
+<<set $solved to []>>
+<<set $past to recall("endings", [])>>
+<<set $runs to recall("runs", 0)>>
+
+:: StoryCaption
+<<if $has_scorecard>>''Scorecard'' <<print $solved.length>>/18<br><</if>>\
+''Watch'' <<watch>><br>\
+''Ball'' $ball<br>\
+<<if $janitorNear gt 0>>''Keys'' <<print ["", "somewhere behind you", "close", "right here"][$janitorNear]>><br><</if>>\
+<<set _bag to []>>\
+<<if $has_roadmap>><<run _bag.push("road map")>><</if>>\
+<<if $has_wedge>><<run _bag.push("wedge")>><</if>>\
+<<if $has_lantern>><<run _bag.push("painted lantern")>><</if>>\
+<<if $has_ticket>><<run _bag.push("ADMIT ONE")>><</if>>\
+<<if $has_napkin>><<run _bag.push("napkin: B-7")>><</if>>\
+<<if $has_reel_wings>><<run _bag.push("reel: WINGS")>><</if>>\
+<<if $has_coin>><<run _bag.push("June's nickel")>><</if>>\
+<<if $has_reel_endgame>><<run _bag.push("reel: ENDGAME")>><</if>>\
+<<if $has_lens>><<run _bag.push("projector lens")>><</if>>\
+<<if $has_cell>><<run _bag.push("power cell")>><</if>>\
+<<if $has_fuel>><<run _bag.push("can of Comet gas")>><</if>>\
+<<if $has_windkey>><<run _bag.push("winding key")>><</if>>\
+<<if $has_lyleball>><<run _bag.push("Specimen No. 1")>><</if>>\
+<<if $has_placard>><<run _bag.push("your catalogue card")>><</if>>\
+<<if _bag.length>>''Carrying'' <<print _bag.join(", ")>><</if>>
+
+:: Widgets [widget]
+<<widget "holed">><<run $solved.pushUnique(_args[0])>><<set $strokes to 0>><</widget>>
+<<widget "stroke">><<set $strokes++>><</widget>>
+<<widget "drift">><<set $watchDrift += 1>><</widget>>
+<<widget "near">><<set $janitorNear++>><<if $janitorNear gte 3>><<goto "End_Swept">><</if>><</widget>>
+<<widget "par">>@@.par;Par _args[0] · stroke <<print $strokes>>@@<</widget>>
+<<widget "watch">><<if $watchDrift lte 1>>3:42, second hand steady<<elseif $watchDrift lte 3>>the second hand stutters<<else>>the second hand runs backwards<</if>><</widget>>
+<<widget "keepers">><<if $metSurveyors>>the Surveyors<<else>>the museum's keepers<</if>><</widget>>
+<<widget "Keepers">><<if $metSurveyors>>The Surveyors<<else>>The museum's keepers<</if>><</widget>>
+<<widget "keepersP">><<if $metSurveyors>>the Surveyors'<<else>>the keepers'<</if>><</widget>>
+<<widget "ending">><<set _e to recall("endings", [])>><<run _e.pushUnique(_args[0])>><<run memorize("endings", _e)>><<set $past to _e>><</widget>>
+<<widget "placard">>@@.placard;_args[0]@@<</widget>>
+
+:: Flats_Hub [hub]
+<<if $songPlayed>>B-7 is still playing from every speaker post on the lot, a slow saxophone that makes the dust settle.<<else>>The speaker posts of the Starlite Drive-In stand in rows to the horizon, every one of them hissing softly.<</if>> The screen glows <<if $projectorFocused>>sharp and deep as a window<<else>>with a blur of moving light that never resolves<</if>>. The lot is the middle of the Flats. Everything else is a short walk across the dust.
+
+<<if $janitorSeen>>You keep to the light now.<<else>>Your shadow points toward the screen. The sun is behind the screen.<</if>>
+
+* [[The booth and the box office->H05_Arrive]] <<if $solved.includes(5)>>✓<</if>>
+* [[North, to the sliced gas station->H02_Arrive]] <<if $solved.includes(2)>>✓<</if>>
+* [[Northeast, to the bridge diving into the ground->H03_Arrive]] <<if $solved.includes(3)>>✓<</if>>
+* [[East, to the Vacancy motor court->H04_Arrive]] <<if $solved.includes(4)>>✓<</if>>
+* [[South, to the giant boot->H06_Arrive]] <<if $solved.includes(6)>>✓<</if>>
+* [[Southwest, to the diner on its roof->H07_Arrive]] <<if $solved.includes(7)>>✓<</if>>
+* [[West, to the museum steps->H09_Arrive]] <<if $solved.includes(9)>>✓<</if>>
+<<if $solved.includes(3)>>* [[Up the bridge, to the sky islands->H08_Arrive]] <<if $solved.includes(8)>>✓<</if>><</if>>
+<<if $solved.includes(9)>>* [[Into the museum->Museum_Hub]]<</if>>
+<<if $beamLit>>* [[Follow the lighthouse beam across the dark->H18_Arrive]] <<if $solved.includes(18)>>✓<</if>><</if>>
+<<if $knowsLyle and not $lyleFree>>* [[Talk to Lyle about the cave->Lyle_Bargain]]<</if>>
+
+[[Look at the scorecard->Scorecard]]
+
+:: Museum_Hub [hub]
+The rotunda is round, white and much too tall, and its dome is painted with a sky that has more stars than yours. Pale light pulses slowly in the walls, like breathing. Every wing opens onto somewhere that is not inside a building.
+
+<<if $janitorNear gt 0>>Somewhere a mop bucket's wheel squeaks once and stops.<<else>>The floor shines, freshly mopped. You don't like that it's wet.<</if>>
+
+* [[Natural History: a diorama of a canyon, with a real wind coming out of it->H10_Arrive]] <<if $solved.includes(10)>>✓<</if>>
+* [[Modern: a mall, through a revolving door->H12_Arrive]] <<if $solved.includes(12)>>✓<</if>>
+* [[The Galleries->H13_Arrive]] <<if $solved.includes(13)>>✓<</if>>
+* [[Horology: a gate of clock hands->H14_Arrive]] <<if $solved.includes(14)>>✓<</if>>
+* [[Maritime: a dry seabed and a lighthouse->H16_Arrive]] <<if $solved.includes(16)>>✓<</if>>
+<<if $bridgeDown>>* [[Across the chasm, to the saucer->H11_Arrive]] <<if $solved.includes(11)>>✓<</if>><</if>>
+
+[[Back out to the drive-in->Flats_Hub]]
+
+:: Scorecard
+<<placard "PUTT-A-SAURUS · THE MARGINS · PAR 60">>
+
+<<set _names to ["", "The Belly", "Comet, Sliced", "The Buried Bridge", "Vacancy", "The Starlite", "The Big Boot", "Upside-Down Diner", "Sky Islands", "Museum Steps", "The Chasm", "The Saucer", "The Long Corridor", "The Galleries", "The Clock Garden", "Endgame", "The Lighthouse", "The Catalogue", "Again"]>>\
+<<for _i to 1; _i lte 18; _i++>><<print _i>>. <<print _names[_i]>> <<if $solved.includes(_i)>>✓<</if>><br><</for>>
+19. Pay here. Exit cave closes at <<if $watchDrift lte 1>>a time your watch agrees with<<elseif $watchDrift lte 3>>a time that keeps sliding as you read it<<else>>a time that has already happened<</if>>.
+
+The handwriting is careful and old-fashioned. It isn't yours. Under hole 1, very small: //the ball first, then you.//
+
+<<return "Put it away">>
+
+:: StoryMenu
+[[Endings found->Endings]]
+
+:: Endings
+<<set _found to recall("endings", [])>>\
+<<set _all to [
+  ["home", "Home, the same afternoon", "Eleven minutes."],
+  ["later", "Home, years later", "Home is a place //and// a time."],
+  ["bothHome", "Both home", "Somebody has been waiting even longer than you."],
+  ["voice", "The voice in the speakers", "Every booth needs a projectionist."],
+  ["strandedTime", "Stranded, for now", "The clocks didn't agree."],
+  ["lostBall", "Lost ball", "The edges close first."],
+  ["swept", "Swept", "Painted light is the only safe kind."]
+]>>\
+@@.title;Endings found <<print _found.length>>/<<print _all.length>>@@
+
+<<for _row range _all>>\
+<<if _found.includes(_row[0])>>✓ ''<<print _row[1]>>''<<else>>· <<print "? ? ?">> — //<<print _row[2]>>//<</if>><br>
+<</for>>
+<<if recall("runs", 0) gt 1>>
+You have walked into the exit cave <<print recall("runs", 0)>> times.<</if>>
+
+<<return "Back">>
+
+:: Museum_Course [game hub]
+The rotunda is round, white and much too tall, and its dome is painted with a sky that has more stars than yours. Pale light pulses slowly in the walls, like breathing.
+
+Nine doorways stand round the wall. Over the one you came through, a brass plaque says ''OUT''. Over the others the plaques are numbered, ''10'' to ''17'', like the back nine of a course. Only door 10 stands open, with a real wind coming out of it. The rest are dark, as if they're waiting for you to get there the long way first.
+
+<<if $janitorNear gt 0>>Somewhere a mop bucket's wheel squeaks once and stops.<<else>>The floor shines, freshly mopped. You don't like that it's wet.<</if>>

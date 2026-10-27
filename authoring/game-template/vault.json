@@ -1,0 +1,82 @@
+{
+  "kind": "game",
+  "slug": "<project-slug>",
+  "designer": "<designer-path>",
+  "root_pages": true,
+  "wiki_dirs": [
+    "design",
+    "research",
+    "lessons",
+    "playtests",
+    "rethink",
+    "runs",
+    "takes",
+    "packets",
+    "handoff",
+    "conceptions",
+    "workshop",
+    "reference",
+    "drafts",
+    "index"
+  ],
+  "skip_dirs": [
+    "drafts/greybox/vendor",
+    "drafts/greybox/land/out",
+    "node_modules",
+    "research/raw"
+  ],
+  "sections": [
+    [
+      "research/sources",
+      "Research: sources (this game's world)"
+    ],
+    [
+      "research/synthesis",
+      "Research: synthesis"
+    ],
+    [
+      "research",
+      "Research"
+    ],
+    [
+      "lessons",
+      "Lessons (outbound to the Designer)"
+    ],
+    [
+      "design",
+      "Design documents"
+    ],
+    [
+      "rethink",
+      "Rethink"
+    ],
+    [
+      "runs",
+      "Runs"
+    ],
+    [
+      "playtests",
+      "Playtests"
+    ],
+    [
+      "handoff",
+      "Hand-offs"
+    ],
+    [
+      "conceptions",
+      "Conceptions"
+    ],
+    [
+      "workshop",
+      "Workshop"
+    ],
+    [
+      "takes",
+      "Takes"
+    ]
+  ],
+  "lint_dirs": [
+    "research",
+    "lessons"
+  ]
+}

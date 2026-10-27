@@ -1,0 +1,1441 @@
+{
+  "story": {
+    "title": "Out of Bounds",
+    "target_format": "twee",
+    "twee_format": "SugarCube",
+    "author": "Colin",
+    "genre": "surreal liminal horror adventure",
+    "tone": "uncanny, wry, dreadful, tender"
+  },
+  "world_bible": {
+    "genre": "surreal liminal horror adventure; putt-putt escape",
+    "tone": "uncanny, wry, dreadful, tender - a dream you can't wake from, told by someone who is trying to be brave",
+    "pov": "second person present",
+    "era": "1957 Route 66, and the Margins - a place outside time where lost things land",
+    "style_guide": {
+      "art_direction": "Surrealist wasteland as if Dali, Man Ray and Duchamp built a world inside a German expressionist film set: raked impossible perspectives, painted shadows that fall the wrong way, flats of flat colour, readymade objects at monumental scale, roadside Americana half-swallowed by desert",
+      "color_palette": [
+        "#e8dcc0",
+        "#c2593a",
+        "#1f2a2e",
+        "#8fb3a8",
+        "#f2c14e",
+        "#3b2f4a"
+      ],
+      "style_suffix": "Style: surrealist expressionist film still, hard painted shadows, raked perspective, desert dust haze, 1950s roadside Americana, Dali and Man Ray mood.",
+      "camera_default": "low wide angle, tilted horizon, long shadows"
+    },
+    "lighting_system": {
+      "afternoon": "painted noon: flat cream light with shadows painted on the ground in the wrong direction; safe light",
+      "evening": "dust dusk: rust and violet, shadows stretching toward the viewer, sodium neon flickering on",
+      "night": "real night: true darkness that swallows the painted shadows; the Curator walks here"
+    },
+    "narrative_rules": [
+      "Second person, present tense, always.",
+      "The player only acts on the world through the ball and the putter; describe every putt as a line, a bank, a ramp or a hole.",
+      "Paintings and framed openings show where they lead and a person can step through. Dark holes in objects are blind both ways and only the ball fits.",
+      "Painted light is safe. Real darkness is the Janitor's body.",
+      "Never explain the Margins outright. Let objects, notes, placards and wet-floor signs do it.",
+      "The Projectionist is warm, funny and lonely; never let him seem simply sinister or simply kind.",
+      "The Janitor is never seen whole: only its shadow moving on its own, a wet sheen drying on the dust, a mop bucket squeak, keys, an old song hummed off-key. Its shadow arrives before it does.",
+      "The Surveyors speak only in light and pictograms. They are frightened, meticulous and kind in a way that would put you in a glass case.",
+      "Keep 1957 textures honest: station wagons, transistor radios, S&H stamps, Burma-Shave signs.",
+      "Each hole names its par. Strokes are a soft budget, never a fail state.",
+      "Humour is allowed; cruelty is not."
+    ],
+    "characters": {
+      "you": {
+        "name": "You",
+        "visual_dna": "fifteen, sunburned neck, rolled jeans, a too-big wristwatch borrowed from Dad, a rental putter with a red rubber grip, one lime-green ball",
+        "role": "protagonist",
+        "motivation": "get home to the family you were bored of an hour ago",
+        "introduced_by": null
+      },
+      "projectionist": {
+        "name": "Lyle Doss",
+        "visual_dna": "never fully seen: a silhouette behind the booth glass, a cardigan, the glow of a cigarette that is never lit; his voice is a crackle in any loudspeaker",
+        "role": "ambiguous guide",
+        "motivation": "go home - he slipped from the Putt-a-Saurus on its opening day in 1930 and the Curator took his ball",
+        "introduced_by": "knowsLyle",
+        "fallback_description": "the voice in the speakers",
+        "name_known_by": "knowsLyle"
+      },
+      "family": {
+        "name": "the Hale family",
+        "visual_dna": "Dad in a short-sleeved shirt and a Kodak Brownie, Mom in cat-eye sunglasses, little sister June with a melting Dreamsicle, a two-tone '54 Ford Country Squire",
+        "role": "the world you left",
+        "motivation": "find you",
+        "introduced_by": null
+      },
+      "janitor": {
+        "name": "the Janitor",
+        "visual_dna": "never seen whole - a long stooped shadow with a push broom that moves across painted ground on its own; where the dark is real it is the dark; a ring of keys glinting at hip height; yellow CAUTION WET FLOOR signs left behind",
+        "role": "the Hunter",
+        "motivation": "to clean up whatever does not belong in the Margins - and you do not belong",
+        "introduced_by": "janitorSeen",
+        "fallback_description": "whatever leaves the wet-floor signs"
+      },
+      "surveyors": {
+        "name": "the Surveyors",
+        "visual_dna": "three tall, slender figures in pale pressure suits with smooth mirrored faces, like a 1950s B-movie poster gone quiet; they move in unison and glow faintly when afraid",
+        "role": "frightened archivists, wary allies",
+        "motivation": "to catalogue and preserve everything that falls into the Margins before the Janitor sweeps it away - and to get their damaged saucer home",
+        "introduced_by": "metSurveyors",
+        "fallback_description": "the tall figures with mirror faces"
+      }
+    },
+    "knowledge_items": {
+      "lyle_ball": {
+        "label": "Lyle's 1930 ball",
+        "known_by": "knowsLyle",
+        "fallback": "Exhibit No. 1, a golf ball"
+      },
+      "your_placard": {
+        "label": "your catalogue card",
+        "known_by": "sawOwnPlacard",
+        "fallback": null
+      }
+    }
+  },
+  "characters": [
+    {
+      "id": "projectionist",
+      "name": "Lyle Doss",
+      "description": "The voice in the speakers; runs the drive-in.",
+      "color": "#f2c14e"
+    },
+    {
+      "id": "janitor",
+      "name": "The Janitor",
+      "description": "An eldritch shadow that cleans up what doesn't belong. Never speaks.",
+      "color": "#1f2a2e"
+    },
+    {
+      "id": "surveyors",
+      "name": "The Surveyors",
+      "description": "Stranded aliens who archive the Margins to save it from the Janitor.",
+      "color": "#8fb3a8"
+    },
+    {
+      "id": "june",
+      "name": "June Hale",
+      "description": "Your little sister, on the other side.",
+      "color": "#c2593a"
+    }
+  ],
+  "variables": [
+    {
+      "name": "playerName",
+      "type": "string",
+      "default": "Robin",
+      "description": "What the player is called"
+    },
+    {
+      "name": "ball",
+      "type": "string",
+      "default": "with you",
+      "description": "Where the ball is: with you / sent / lost / given"
+    },
+    {
+      "name": "shadowHole",
+      "type": "string",
+      "default": "",
+      "description": "The hole whose lie your shadow is keeping (the shadow rule: a ball lifted mid-hole leaves your shadow on its lie); empty when it's at your heels"
+    },
+    {
+      "name": "strokes",
+      "type": "number",
+      "default": 0,
+      "description": "Strokes on the current hole"
+    },
+    {
+      "name": "watchDrift",
+      "type": "number",
+      "default": 0,
+      "description": "How far your watch has slipped from home time; decides WHEN you get home"
+    },
+    {
+      "name": "trust",
+      "type": "number",
+      "default": 0,
+      "description": "How much you trust the Projectionist and he you"
+    },
+    {
+      "name": "knowsLyle",
+      "type": "bool",
+      "default": false,
+      "description": "Player knows the Projectionist's name and story",
+      "set_by": [
+        "H05_Focus"
+      ]
+    },
+    {
+      "name": "sawOwnPlacard",
+      "type": "bool",
+      "default": false,
+      "description": "Player has seen the Surveyors' placard with their own name",
+      "set_by": [
+        "H09_Placard"
+      ]
+    },
+    {
+      "name": "knowsBootTwin",
+      "type": "bool",
+      "default": false,
+      "description": "Player knows the boot is a dark door to a twin boot at the chasm",
+      "set_by": [
+        "H06_Solved"
+      ]
+    },
+    {
+      "name": "has_scorecard",
+      "type": "bool",
+      "default": false,
+      "description": "Scorecard listing the 18 holes of the Margins",
+      "set_by": [
+        "H01_Solved"
+      ]
+    },
+    {
+      "name": "has_roadmap",
+      "type": "bool",
+      "default": false,
+      "description": "Road map whose roads pair the dark holes",
+      "set_by": [
+        "H02_Solved"
+      ]
+    },
+    {
+      "name": "has_wedge",
+      "type": "bool",
+      "default": false,
+      "description": "A loose bridge plank, a portable ramp",
+      "set_by": [
+        "H03_Solved"
+      ]
+    },
+    {
+      "name": "has_lantern",
+      "type": "bool",
+      "default": false,
+      "description": "The Okie family's lantern with a painted flame - safe light",
+      "set_by": [
+        "H04_Solved"
+      ]
+    },
+    {
+      "name": "has_ticket",
+      "type": "bool",
+      "default": false,
+      "description": "ADMIT ONE from the drive-in box office",
+      "set_by": [
+        "H05_Ticket"
+      ]
+    },
+    {
+      "name": "has_napkin",
+      "type": "bool",
+      "default": false,
+      "description": "Diner napkin: 'B-7 puts them to sleep'",
+      "set_by": [
+        "H07_Solved"
+      ]
+    },
+    {
+      "name": "has_reel_wings",
+      "type": "bool",
+      "default": false,
+      "description": "Film reel WINGS OVER NOWHERE from the biplane",
+      "set_by": [
+        "H08_Solved"
+      ]
+    },
+    {
+      "name": "has_coin",
+      "type": "bool",
+      "default": false,
+      "description": "A wishing-fountain nickel with June's wish scratched on it",
+      "set_by": [
+        "H12_Solved"
+      ]
+    },
+    {
+      "name": "has_reel_endgame",
+      "type": "bool",
+      "default": false,
+      "description": "Film reel ENDGAME from the mall's dead cinema",
+      "set_by": [
+        "H12_Cinema"
+      ]
+    },
+    {
+      "name": "has_lens",
+      "type": "bool",
+      "default": false,
+      "description": "The projector lens, Exhibit 212",
+      "set_by": [
+        "H13_Solved"
+      ]
+    },
+    {
+      "name": "has_cell",
+      "type": "bool",
+      "default": false,
+      "description": "The saucer's spare power cell, lent by the Surveyors",
+      "set_by": [
+        "H11_Solved"
+      ]
+    },
+    {
+      "name": "has_fuel",
+      "type": "bool",
+      "default": false,
+      "description": "A can of Comet gasoline from the powered pump",
+      "set_by": [
+        "H02_Pump"
+      ]
+    },
+    {
+      "name": "has_windkey",
+      "type": "bool",
+      "default": false,
+      "description": "A clock winding key from the chessboard",
+      "set_by": [
+        "H15_Solved"
+      ]
+    },
+    {
+      "name": "has_lyleball",
+      "type": "bool",
+      "default": false,
+      "description": "Lyle's 1930 ball, Specimen No. 1 - the Surveyors saved it from the Janitor",
+      "set_by": [
+        "H17_Exhibit1"
+      ]
+    },
+    {
+      "name": "has_placard",
+      "type": "bool",
+      "default": false,
+      "description": "Your catalogue card, pulled from the Surveyors' files so the Janitor can't find you by it",
+      "set_by": [
+        "H17_Solved"
+      ]
+    },
+    {
+      "name": "songPlayed",
+      "type": "bool",
+      "default": false,
+      "description": "B-7 is playing on every speaker in the Margins",
+      "set_by": [
+        "H07_Jukebox"
+      ]
+    },
+    {
+      "name": "bridgeDown",
+      "type": "bool",
+      "default": false,
+      "description": "The chasm rope bridge is lowered",
+      "set_by": [
+        "H10_Lever"
+      ]
+    },
+    {
+      "name": "projectorFocused",
+      "type": "bool",
+      "default": false,
+      "description": "The drive-in screen is sharp enough to walk into",
+      "set_by": [
+        "H05_Focus"
+      ]
+    },
+    {
+      "name": "hourSet",
+      "type": "bool",
+      "default": false,
+      "description": "The garden clocks are set to the hour Room 9 opens",
+      "set_by": [
+        "H14_Solved"
+      ]
+    },
+    {
+      "name": "beamLit",
+      "type": "bool",
+      "default": false,
+      "description": "The lighthouse throws painted light across the dark flats",
+      "set_by": [
+        "H16_Solved"
+      ]
+    },
+    {
+      "name": "watchSet",
+      "type": "bool",
+      "default": false,
+      "description": "You re-set your watch to home time in the clock garden",
+      "set_by": [
+        "H14_SetWatch"
+      ]
+    },
+    {
+      "name": "solved",
+      "type": "list",
+      "default": [],
+      "description": "Hole numbers completed - the scorecard"
+    },
+    {
+      "name": "janitorNear",
+      "type": "number",
+      "default": 0,
+      "description": "0-3; how close the Janitor is during a hunt; at 3 you are swept away"
+    },
+    {
+      "name": "janitorSeen",
+      "type": "bool",
+      "default": false,
+      "description": "Player has seen the Janitor's shadow move on its own",
+      "set_by": [
+        "H13_Arrive"
+      ]
+    },
+    {
+      "name": "metSurveyors",
+      "type": "bool",
+      "default": false,
+      "description": "Player has met the Surveyors face to mirror",
+      "set_by": [
+        "H11_Arrive"
+      ]
+    },
+    {
+      "name": "exitTimed",
+      "type": "bool",
+      "default": false,
+      "description": "You reached the exit cave inside its window (watch drift low enough)",
+      "set_by": [
+        "H19_Window"
+      ]
+    },
+    {
+      "name": "sawLever",
+      "type": "bool",
+      "default": false,
+      "description": "Player has seen the lever and the twin boot from the chasm rim",
+      "set_by": [
+        "H10_Arrive"
+      ]
+    },
+    {
+      "name": "lyleFree",
+      "type": "bool",
+      "default": false,
+      "description": "Lyle has his own 1930 ball back and will meet you at the cave",
+      "set_by": [
+        "Lyle_Free"
+      ]
+    },
+    {
+      "name": "cellReturned",
+      "type": "bool",
+      "default": false,
+      "description": "You gave the Surveyors their power cell back; they can go home",
+      "set_by": [
+        "H11_Return"
+      ]
+    },
+    {
+      "name": "past",
+      "type": "list",
+      "default": [],
+      "description": "Endings found on earlier playthroughs (persisted with memorize/recall)"
+    },
+    {
+      "name": "runs",
+      "type": "number",
+      "default": 0,
+      "description": "How many times you have walked into the exit cave (persisted)"
+    }
+  ],
+  "regions": [
+    {
+      "region_id": "route66",
+      "name": "Route 66, 1957",
+      "ambient_tags": [
+        "heat",
+        "radio",
+        "real_world"
+      ],
+      "description": "The world you left: the Putt-a-Saurus roadside course in the Arizona painted desert."
+    },
+    {
+      "region_id": "flats",
+      "name": "The Flats",
+      "ambient_tags": [
+        "dust",
+        "flotsam",
+        "painted_light"
+      ],
+      "description": "A dry lakebed strewn with roadside wreckage from other realities. The front nine."
+    },
+    {
+      "region_id": "sky",
+      "name": "The Sky Islands",
+      "parent": "flats",
+      "ambient_tags": [
+        "wind",
+        "vertigo"
+      ],
+      "description": "Chunks of land that fell up instead of down."
+    },
+    {
+      "region_id": "collection",
+      "name": "The Collection",
+      "ambient_tags": [
+        "museum_hush",
+        "real_dark",
+        "typewriter"
+      ],
+      "description": "The museum and the places its wings open onto. The back nine."
+    },
+    {
+      "region_id": "chasm",
+      "name": "The Chasm",
+      "parent": "collection",
+      "ambient_tags": [
+        "breathing",
+        "ferns",
+        "heat_haze"
+      ],
+      "description": "A canyon that should not fit under the Flats, with things living in it."
+    },
+    {
+      "region_id": "nineteenth",
+      "name": "The Nineteenth",
+      "ambient_tags": [
+        "static",
+        "home"
+      ],
+      "description": "The way out, and the price."
+    }
+  ],
+  "locations": [
+    {
+      "location_id": "route66_course",
+      "name": "The Putt-a-Saurus, Route 66",
+      "region": "route66",
+      "type": "exterior",
+      "spatial": {
+        "scale": "eighteen-hole roadside course",
+        "key_features": [
+          "a forty-foot fiberglass brontosaurus over hole 18",
+          "the exit cave: a plaster grotto tunnel out to the parking lot",
+          "a Burma-Shave sign series",
+          "a ticket shack with a Coca-Cola cooler"
+        ],
+        "materials": [
+          "sun-bleached fiberglass",
+          "green-painted concrete",
+          "chicken wire"
+        ]
+      },
+      "lighting": {
+        "primary_source": "July sun",
+        "quality": "white, overexposed",
+        "temperature": "hot"
+      },
+      "atmosphere": {
+        "mood": "boredom turning to unease",
+        "air_quality": "dry, smelling of tar and Coppertone",
+        "sound": "cicadas, a transistor radio, trucks on 66"
+      }
+    },
+    {
+      "location_id": "h01_belly",
+      "name": "Hole 1 - The Belly",
+      "region": "flats",
+      "type": "interior",
+      "spatial": {
+        "scale": "the hollow inside of a toppled fiberglass dinosaur",
+        "key_features": [
+          "fiberglass ribs",
+          "a hatch seam glowing at the edges",
+          "the tail narrowing to a dark tube"
+        ],
+        "materials": [
+          "fiberglass",
+          "chicken-wire armature",
+          "drifted sand"
+        ]
+      },
+      "lighting": {
+        "primary_source": "sun through pinholes",
+        "quality": "spotted, planetarium-like",
+        "temperature": "warm"
+      },
+      "atmosphere": {
+        "mood": "claustrophobic, womb-like",
+        "air_quality": "hot resin",
+        "sound": "your family's voices fading into a speaker hum"
+      }
+    },
+    {
+      "location_id": "h02_station",
+      "name": "Hole 2 - Comet Gasoline, Sliced",
+      "region": "flats",
+      "type": "exterior",
+      "spatial": {
+        "scale": "a filling station cut into five slabs like a loaf",
+        "key_features": [
+          "slabs offset up a slope",
+          "two pumps, one with an intercom grille",
+          "a tire stack",
+          "a map rack in the office slice"
+        ],
+        "materials": [
+          "white enamel panels",
+          "red Comet star logo",
+          "oil-black concrete"
+        ]
+      },
+      "lighting": {
+        "primary_source": "painted noon",
+        "quality": "flat, theatrical",
+        "temperature": "neutral"
+      },
+      "atmosphere": {
+        "mood": "everyday object made wrong",
+        "air_quality": "gasoline and dust",
+        "sound": "a bell hose dinging by itself"
+      }
+    },
+    {
+      "location_id": "h03_bridge",
+      "name": "Hole 3 - The Buried Bridge",
+      "region": "flats",
+      "type": "exterior",
+      "spatial": {
+        "scale": "a steel truss bridge diving into the ground at forty degrees",
+        "key_features": [
+          "the upper end ending in open sky",
+          "a loose deck plank",
+          "rivets like teeth"
+        ],
+        "materials": [
+          "riveted steel",
+          "creosote planks",
+          "rust"
+        ]
+      },
+      "lighting": {
+        "primary_source": "painted noon",
+        "quality": "hard, striped by the truss",
+        "temperature": "hot"
+      },
+      "atmosphere": {
+        "mood": "monumental, vertiginous",
+        "air_quality": "rust and wind",
+        "sound": "the bridge creaking like a ship"
+      }
+    },
+    {
+      "location_id": "h04_motel",
+      "name": "Hole 4 - Vacancy Motor Court",
+      "region": "flats",
+      "type": "exterior",
+      "spatial": {
+        "scale": "a horseshoe of nine motel rooms",
+        "key_features": [
+          "a neon VACANCY sign missing letters",
+          "doors that open on other places",
+          "Room 9's clock over the door",
+          "an Okie family's camp in Room 4"
+        ],
+        "materials": [
+          "pink stucco",
+          "jalousie windows",
+          "a dry kidney pool"
+        ]
+      },
+      "lighting": {
+        "primary_source": "neon and painted noon",
+        "quality": "buzzing pink",
+        "temperature": "warm"
+      },
+      "atmosphere": {
+        "mood": "a holiday after the end of the world",
+        "air_quality": "chlorine ghosts",
+        "sound": "an ice machine that never stops"
+      }
+    },
+    {
+      "location_id": "h05_drivein",
+      "name": "Hole 5 - The Starlite Drive-In",
+      "region": "flats",
+      "type": "exterior",
+      "spatial": {
+        "scale": "a drive-in lot with no cars",
+        "key_features": [
+          "the giant screen showing blurred light",
+          "rows of speaker posts",
+          "the projection booth with a film slot",
+          "the box office"
+        ],
+        "materials": [
+          "whitewashed plywood screen",
+          "chrome speakers",
+          "gravel"
+        ]
+      },
+      "lighting": {
+        "primary_source": "projector beam",
+        "quality": "dusty cone of moving light",
+        "temperature": "cool"
+      },
+      "atmosphere": {
+        "mood": "the hub, almost cosy, almost watched",
+        "air_quality": "popcorn that isn't there",
+        "sound": "the Projectionist in every speaker"
+      }
+    },
+    {
+      "location_id": "h06_boot",
+      "name": "Hole 6 - The Big Boot",
+      "region": "flats",
+      "type": "exterior",
+      "spatial": {
+        "scale": "a two-storey fiberglass cowboy boot, a shoe-repair stand",
+        "key_features": [
+          "a dark hole worn through the heel",
+          "a spur like a ferris wheel",
+          "a dry riverbed chute below"
+        ],
+        "materials": [
+          "tooled fiberglass leather",
+          "chrome spur",
+          "cracked mud"
+        ]
+      },
+      "lighting": {
+        "primary_source": "painted noon",
+        "quality": "flat",
+        "temperature": "hot"
+      },
+      "atmosphere": {
+        "mood": "absurd, then not",
+        "air_quality": "leather and dust",
+        "sound": "keys jangling, far off, and a mop bucket's squeak"
+      }
+    },
+    {
+      "location_id": "h07_diner",
+      "name": "Hole 7 - The Upside-Down Diner",
+      "region": "flats",
+      "type": "interior",
+      "spatial": {
+        "scale": "a chrome railcar diner resting on its roof",
+        "key_features": [
+          "stools hanging from the floor overhead",
+          "a pass-through window to the kitchen",
+          "a jukebox upside down and still lit",
+          "a pie case"
+        ],
+        "materials": [
+          "chrome",
+          "red vinyl",
+          "checkerboard tile on the ceiling"
+        ]
+      },
+      "lighting": {
+        "primary_source": "jukebox glow and fluorescent tubes",
+        "quality": "humming",
+        "temperature": "cool"
+      },
+      "atmosphere": {
+        "mood": "homesick",
+        "air_quality": "burnt coffee",
+        "sound": "a bell that rings when nothing passes"
+      }
+    },
+    {
+      "location_id": "h08_islands",
+      "name": "Hole 8 - The Sky Islands",
+      "region": "sky",
+      "type": "exterior",
+      "spatial": {
+        "scale": "a scatter of floating mesas",
+        "key_features": [
+          "a barnstormer biplane wrapped round a rock",
+          "sky canvases hung on nothing",
+          "a speaker post on the highest island"
+        ],
+        "materials": [
+          "red sandstone",
+          "doped canvas wings",
+          "guy wires"
+        ]
+      },
+      "lighting": {
+        "primary_source": "open sky",
+        "quality": "too bright, no horizon",
+        "temperature": "cold"
+      },
+      "atmosphere": {
+        "mood": "exhilarating, fragile",
+        "air_quality": "thin and windy",
+        "sound": "wing fabric drumming"
+      }
+    },
+    {
+      "location_id": "h09_museum",
+      "name": "Hole 9 - The Museum Steps",
+      "region": "flats",
+      "type": "exterior",
+      "spatial": {
+        "scale": "a classical museum facade standing alone in the desert",
+        "key_features": [
+          "steps too steep to putt",
+          "a donation box slot",
+          "doors locked from inside",
+          "a placard on a stand",
+          "a yellow CAUTION WET FLOOR sign on the top step"
+        ],
+        "materials": [
+          "marble",
+          "bronze",
+          "velvet rope"
+        ]
+      },
+      "lighting": {
+        "primary_source": "painted noon outside, real dark within",
+        "quality": "a line of shadow across the threshold",
+        "temperature": "cold"
+      },
+      "atmosphere": {
+        "mood": "the end of the front nine; a held breath",
+        "air_quality": "cold stone",
+        "sound": "a soft pulse of light and a hum, inside; outside, someone sweeping"
+      }
+    },
+    {
+      "location_id": "museum_rotunda",
+      "name": "The Rotunda",
+      "region": "collection",
+      "type": "interior",
+      "spatial": {
+        "scale": "a round white hall much too tall for the facade outside",
+        "key_features": [
+          "a dome painted with too many stars",
+          "walls that pulse with pale light",
+          "wing doorways that open onto outdoor places",
+          "a floor that is always freshly mopped"
+        ],
+        "materials": [
+          "white marble",
+          "brass",
+          "breathing light"
+        ]
+      },
+      "lighting": {
+        "primary_source": "light pulsing in the walls",
+        "quality": "soft, like breathing",
+        "temperature": "cool"
+      },
+      "atmosphere": {
+        "mood": "the back nine's hub; hushed, watched",
+        "air_quality": "floor wax and pine cleaner",
+        "sound": "a far-off mop bucket wheel"
+      }
+    },
+    {
+      "location_id": "h10_chasm",
+      "name": "Hole 10 - The Chasm",
+      "region": "chasm",
+      "type": "exterior",
+      "spatial": {
+        "scale": "a canyon a mile deep under the Flats",
+        "key_features": [
+          "a rope bridge drawn up on the far side",
+          "the twin boot on the far ledge",
+          "a lever",
+          "sleeping dinosaurs in the ferns"
+        ],
+        "materials": [
+          "basalt",
+          "hemp rope",
+          "giant ferns"
+        ]
+      },
+      "lighting": {
+        "primary_source": "a sun that isn't the Flats' sun",
+        "quality": "green and humid",
+        "temperature": "tropical"
+      },
+      "atmosphere": {
+        "mood": "primeval, enormous",
+        "air_quality": "wet, fern-sweet",
+        "sound": "something breathing in its sleep"
+      }
+    },
+    {
+      "location_id": "h11_saucer",
+      "name": "Hole 11 - The Saucer",
+      "region": "chasm",
+      "type": "interior",
+      "spatial": {
+        "scale": "a flying saucer half buried at an angle",
+        "key_features": [
+          "gyroscope rings",
+          "three Surveyors hiding in their seats",
+          "a glowing spare power cell",
+          "pictogram logs of the Janitor's rounds"
+        ],
+        "materials": [
+          "seamless silver",
+          "glass",
+          "light that behaves like liquid"
+        ]
+      },
+      "lighting": {
+        "primary_source": "the power cell",
+        "quality": "pulsing aquamarine",
+        "temperature": "cold"
+      },
+      "atmosphere": {
+        "mood": "someone else's lost trip, and they are afraid",
+        "air_quality": "ozone",
+        "sound": "a theremin hum"
+      }
+    },
+    {
+      "location_id": "h12_mall",
+      "name": "Hole 12 - The Long Corridor",
+      "region": "collection",
+      "type": "interior",
+      "spatial": {
+        "scale": "a mall corridor that is longer than it is",
+        "key_features": [
+          "a wishing fountain",
+          "a dead cinema",
+          "a security desk with a patrol log",
+          "storefronts with nothing for sale"
+        ],
+        "materials": [
+          "terrazzo",
+          "skylights",
+          "brass planters"
+        ]
+      },
+      "lighting": {
+        "primary_source": "skylights showing no sky",
+        "quality": "white, shadowless",
+        "temperature": "neutral"
+      },
+      "atmosphere": {
+        "mood": "after closing, forever",
+        "air_quality": "carpet and chlorine",
+        "sound": "muzak a half-step flat"
+      }
+    },
+    {
+      "location_id": "h13_galleries",
+      "name": "Hole 13 - The Galleries",
+      "region": "collection",
+      "type": "interior",
+      "spatial": {
+        "scale": "long galleries of vitrines",
+        "key_features": [
+          "earlier slippers preserved as tableaux, alive and asleep",
+          "Specimen 212: a projector lens",
+          "pools of painted light",
+          "bare clean patches where exhibits used to be"
+        ],
+        "materials": [
+          "glass",
+          "mahogany",
+          "typed placards"
+        ]
+      },
+      "lighting": {
+        "primary_source": "spotlights on exhibits",
+        "quality": "islands of light in real dark",
+        "temperature": "cold"
+      },
+      "atmosphere": {
+        "mood": "dread, reverence",
+        "air_quality": "formaldehyde and floor wax",
+        "sound": "keys, a push broom, an old song hummed off-key, closer"
+      }
+    },
+    {
+      "location_id": "h14_clocks",
+      "name": "Hole 14 - The Clock Garden",
+      "region": "collection",
+      "type": "exterior",
+      "spatial": {
+        "scale": "a garden of dead trees hung with melting clocks",
+        "key_features": [
+          "clock faces drooping into ramps",
+          "a winding hole in the great clock",
+          "every clock a different hour"
+        ],
+        "materials": [
+          "soft enamel",
+          "brass hands",
+          "bone-white branches"
+        ]
+      },
+      "lighting": {
+        "primary_source": "a sun stuck at four o'clock",
+        "quality": "honey, slow",
+        "temperature": "warm"
+      },
+      "atmosphere": {
+        "mood": "drowsy, wrong",
+        "air_quality": "warm wax",
+        "sound": "a thousand ticks out of step"
+      }
+    },
+    {
+      "location_id": "h15_chess",
+      "name": "Hole 15 - The Endgame Plain",
+      "region": "collection",
+      "type": "exterior",
+      "spatial": {
+        "scale": "a checkerboard plain to the horizon",
+        "key_features": [
+          "giant chess pieces mid-game",
+          "a board that tilts as pieces fall",
+          "a white king holding a key"
+        ],
+        "materials": [
+          "black and cream marble",
+          "lacquered wood pieces"
+        ]
+      },
+      "lighting": {
+        "primary_source": "a projected sky",
+        "quality": "flickering at 24 frames",
+        "temperature": "cool"
+      },
+      "atmosphere": {
+        "mood": "a game you didn't agree to",
+        "air_quality": "still",
+        "sound": "a chess clock"
+      }
+    },
+    {
+      "location_id": "h16_lighthouse",
+      "name": "Hole 16 - The Lighthouse in the Dust",
+      "region": "collection",
+      "type": "exterior",
+      "spatial": {
+        "scale": "a lighthouse on a dried seabed",
+        "key_features": [
+          "a beam of darkness",
+          "a keeper's room where it rains",
+          "a fuel tank"
+        ],
+        "materials": [
+          "whitewashed brick",
+          "fresnel glass",
+          "salt crust"
+        ]
+      },
+      "lighting": {
+        "primary_source": "a beam of dark",
+        "quality": "inverted",
+        "temperature": "cold"
+      },
+      "atmosphere": {
+        "mood": "lonely, vigilant",
+        "air_quality": "salt, rain on dust",
+        "sound": "a foghorn with no fog"
+      }
+    },
+    {
+      "location_id": "h17_workshop",
+      "name": "Hole 17 - The Catalogue",
+      "region": "collection",
+      "type": "interior",
+      "spatial": {
+        "scale": "the Surveyors' archive office behind the galleries",
+        "key_features": [
+          "a card catalogue the size of a cliff",
+          "your card in drawer H",
+          "Specimen No. 1 on a velvet stand",
+          "a mop bucket in the doorway"
+        ],
+        "materials": [
+          "oak drawers",
+          "brass card pulls",
+          "glass"
+        ]
+      },
+      "lighting": {
+        "primary_source": "one bare bulb",
+        "quality": "harsh, swinging",
+        "temperature": "cold"
+      },
+      "atmosphere": {
+        "mood": "the heart of the hunt",
+        "air_quality": "old paper and floor cleaner",
+        "sound": "drawers sliding shut by themselves"
+      }
+    },
+    {
+      "location_id": "h18_replica",
+      "name": "Hole 18 - The Putt-a-Saurus, Again",
+      "region": "nineteenth",
+      "type": "exterior",
+      "spatial": {
+        "scale": "the course you left, rebuilt from memory and wrong",
+        "key_features": [
+          "the brontosaurus over hole 18",
+          "your family's Country Squire, empty, engine ticking",
+          "Burma-Shave signs that say things only you know",
+          "the exit cave at the far end, breathing"
+        ],
+        "materials": [
+          "fiberglass",
+          "concrete",
+          "your memory"
+        ]
+      },
+      "lighting": {
+        "primary_source": "the lighthouse beam",
+        "quality": "a moving cone of painted light in real night",
+        "temperature": "cold"
+      },
+      "atmosphere": {
+        "mood": "almost home",
+        "air_quality": "tar and Coppertone",
+        "sound": "the transistor radio from the start, playing B-7"
+      }
+    },
+    {
+      "location_id": "h19_nineteenth",
+      "name": "The Nineteenth Hole - The Exit Cave",
+      "region": "nineteenth",
+      "type": "interior",
+      "spatial": {
+        "scale": "the course's plaster grotto exit tunnel",
+        "key_features": [
+          "a ball-return slot under a brass sign: ALL BALLS ARE KEPT",
+          "a curtain of light that closes like an iris",
+          "your family's footprints in the sand ahead of you"
+        ],
+        "materials": [
+          "painted plaster rock",
+          "brass",
+          "daylight"
+        ]
+      },
+      "lighting": {
+        "primary_source": "daylight from 1957",
+        "quality": "white, warm",
+        "temperature": "hot"
+      },
+      "atmosphere": {
+        "mood": "the price",
+        "air_quality": "hot resin",
+        "sound": "June calling your name, a little ahead"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "route66_course",
+      "through_the_exit_cave",
+      "h01_belly",
+      false
+    ],
+    [
+      "h01_belly",
+      "out_the_tail",
+      "h05_drivein",
+      true
+    ],
+    [
+      "h05_drivein",
+      "north",
+      "h02_station",
+      true
+    ],
+    [
+      "h05_drivein",
+      "northeast",
+      "h03_bridge",
+      true
+    ],
+    [
+      "h05_drivein",
+      "east",
+      "h04_motel",
+      true
+    ],
+    [
+      "h05_drivein",
+      "south",
+      "h06_boot",
+      true
+    ],
+    [
+      "h05_drivein",
+      "southwest",
+      "h07_diner",
+      true
+    ],
+    [
+      "h03_bridge",
+      "up_the_span",
+      "h08_islands",
+      true
+    ],
+    [
+      "h05_drivein",
+      "west",
+      "h09_museum",
+      true
+    ],
+    [
+      "h06_boot",
+      "through_heel",
+      "h10_chasm",
+      false
+    ],
+    [
+      "h07_diner",
+      "kitchen_door_view",
+      "h10_chasm",
+      false
+    ],
+    [
+      "h10_chasm",
+      "across_bridge",
+      "h11_saucer",
+      true
+    ],
+    [
+      "h05_drivein",
+      "into_screen",
+      "h15_chess",
+      true
+    ],
+    [
+      "h04_motel",
+      "room_nine",
+      "h17_workshop",
+      true
+    ],
+    [
+      "h16_lighthouse",
+      "along_beam",
+      "h18_replica",
+      true
+    ],
+    [
+      "h18_replica",
+      "into_the_exit_cave",
+      "h19_nineteenth",
+      true
+    ],
+    [
+      "h09_museum",
+      "inside",
+      "museum_rotunda",
+      true
+    ],
+    [
+      "museum_rotunda",
+      "natural_history_wing",
+      "h10_chasm",
+      true
+    ],
+    [
+      "museum_rotunda",
+      "modern_wing",
+      "h12_mall",
+      true
+    ],
+    [
+      "museum_rotunda",
+      "galleries",
+      "h13_galleries",
+      true
+    ],
+    [
+      "museum_rotunda",
+      "horology_wing",
+      "h14_clocks",
+      true
+    ],
+    [
+      "museum_rotunda",
+      "maritime_wing",
+      "h16_lighthouse",
+      true
+    ]
+  ],
+  "acts": [
+    {
+      "act_id": "act1",
+      "title": "The Slip",
+      "description": "Route 66, 1957. The last hole keeps your ball; your family walks out through the exit cave and you follow a little behind - and come out somewhere else. Hole 1 teaches the rules: the ball scouts, you follow. Ends when the voice in the speakers first speaks."
+    },
+    {
+      "act_id": "act2",
+      "title": "The Flats",
+      "description": "The front nine, open around the drive-in. Every hole solvable with what the Flats hold; four of them leave something unfinished that only the back nine can supply. The Janitor is evidence only: wet sheen drying on the dust, keys, a mop bucket, CAUTION WET FLOOR signs, bare clean patches where things were. Ends when the museum doors open."
+    },
+    {
+      "act_id": "act3",
+      "title": "The Collection",
+      "description": "The back nine, through the museum's wings - the Surveyors' archive. Items flow back to the Flats (coin to jukebox, cell to pump, lens to projector, hour to Room 9). Four holes are Janitor hunts; the Surveyors are frightened allies who would rather keep you safe in glass. Ends at the exit cave: a window on your watch and one putt."
+    }
+  ],
+  "scenes": [
+    {
+      "act_id": "act1",
+      "scene_id": "slip",
+      "title": "The Putt-a-Saurus",
+      "location": "route66_course"
+    },
+    {
+      "act_id": "act1",
+      "scene_id": "h01",
+      "title": "Hole 1 - The Belly",
+      "location": "h01_belly"
+    },
+    {
+      "act_id": "act2",
+      "scene_id": "h02",
+      "title": "Hole 2 - Comet Gasoline, Sliced",
+      "location": "h02_station"
+    },
+    {
+      "act_id": "act2",
+      "scene_id": "h03",
+      "title": "Hole 3 - The Buried Bridge",
+      "location": "h03_bridge"
+    },
+    {
+      "act_id": "act2",
+      "scene_id": "h04",
+      "title": "Hole 4 - Vacancy Motor Court",
+      "location": "h04_motel"
+    },
+    {
+      "act_id": "act2",
+      "scene_id": "h05",
+      "title": "Hole 5 - The Starlite Drive-In",
+      "location": "h05_drivein"
+    },
+    {
+      "act_id": "act2",
+      "scene_id": "h06",
+      "title": "Hole 6 - The Big Boot",
+      "location": "h06_boot"
+    },
+    {
+      "act_id": "act2",
+      "scene_id": "h07",
+      "title": "Hole 7 - The Upside-Down Diner",
+      "location": "h07_diner"
+    },
+    {
+      "act_id": "act2",
+      "scene_id": "h08",
+      "title": "Hole 8 - The Sky Islands",
+      "location": "h08_islands"
+    },
+    {
+      "act_id": "act2",
+      "scene_id": "h09",
+      "title": "Hole 9 - The Museum Steps",
+      "location": "h09_museum"
+    },
+    {
+      "act_id": "act3",
+      "scene_id": "h10",
+      "title": "Hole 10 - The Chasm",
+      "location": "h10_chasm"
+    },
+    {
+      "act_id": "act3",
+      "scene_id": "h11",
+      "title": "Hole 11 - The Saucer",
+      "location": "h11_saucer"
+    },
+    {
+      "act_id": "act3",
+      "scene_id": "h12",
+      "title": "Hole 12 - The Long Corridor",
+      "location": "h12_mall"
+    },
+    {
+      "act_id": "act3",
+      "scene_id": "h13",
+      "title": "Hole 13 - The Galleries",
+      "location": "h13_galleries"
+    },
+    {
+      "act_id": "act3",
+      "scene_id": "h14",
+      "title": "Hole 14 - The Clock Garden",
+      "location": "h14_clocks"
+    },
+    {
+      "act_id": "act3",
+      "scene_id": "h15",
+      "title": "Hole 15 - The Endgame Plain",
+      "location": "h15_chess"
+    },
+    {
+      "act_id": "act3",
+      "scene_id": "h16",
+      "title": "Hole 16 - The Lighthouse in the Dust",
+      "location": "h16_lighthouse"
+    },
+    {
+      "act_id": "act3",
+      "scene_id": "h17",
+      "title": "Hole 17 - The Catalogue",
+      "location": "h17_workshop"
+    },
+    {
+      "act_id": "act3",
+      "scene_id": "h18",
+      "title": "Hole 18 - The Putt-a-Saurus, Again",
+      "location": "h18_replica"
+    },
+    {
+      "act_id": "act3",
+      "scene_id": "h19",
+      "title": "The Nineteenth Hole - The Exit Cave",
+      "location": "h19_nineteenth"
+    },
+    {
+      "act_id": "act3",
+      "scene_id": "rotunda",
+      "title": "The Rotunda",
+      "location": "museum_rotunda"
+    }
+  ],
+  "extra_grounding": {
+    "Flats_Hub": "h05_drivein",
+    "Lyle_Bargain": "h05_drivein",
+    "Lyle_Free": "h05_drivein",
+    "Scorecard": "h01_belly",
+    "Museum_Hub": "museum_rotunda",
+    "Museum_Course": "museum_rotunda",
+    "CUP_Arrive": "h03_bridge",
+    "Clue_H03_Cupboard": "h03_bridge",
+    "End_Home": "route66_course",
+    "End_Later": "route66_course",
+    "End_BothHome": "route66_course",
+    "End_Voice": "h05_drivein",
+    "End_Swept": "h13_galleries",
+    "End_StrandedTime": "h19_nineteenth",
+    "End_LostBall": "h19_nineteenth",
+    "Endings": "h19_nineteenth"
+  }
+}

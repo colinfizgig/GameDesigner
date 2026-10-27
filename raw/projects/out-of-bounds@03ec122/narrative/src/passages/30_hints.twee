@@ -1,0 +1,170 @@
+:: Hint_H01_1 [game hint hole-01]
+Through the fiberglass, faint, a man's voice from a speaker somewhere outside: @@.lyle;"The tail's where it goes, kid. But you can't see its mouth from the tee, can you? Something's in the way."@@
+
+:: Hint_H01_2 [game hint hole-01]
+@@.lyle;"Straight at it, you'll hit that long rib. Ribs are bumpers. Use one."@@
+
+:: Hint_H01_3 [game hint hole-01]
+@@.lyle;"Aim a little right of straight, at the second rib on the right, and putt firm. It comes off heading left, past the long rib, and runs up the tail."@@
+
+:: Hint_H02_1 [game hint hole-02]
+<<if not $solved.includes(2)>>@@.lyle;"That map rack's through the office door, and the door's off to one side. Look at the cash register."@@<<else>>@@.lyle;"The pump wants power, kid. Not gasoline. Power. Something that hums."@@<</if>>
+
+:: Hint_H02_2 [game hint hole-02]
+<<if not $solved.includes(2)>>@@.lyle;"Half a register, standing at an angle. That's not a bumper, that's a mirror."@@<<else>>@@.lyle;"There's a saucer in the museum's canyon that runs on a cell. Hole eleven."@@<</if>>
+
+:: Hint_H02_3 [game hint hole-02]
+<<if not $solved.includes(2)>>@@.lyle;"Aim right, at the register's angled flank, and putt firm. It kicks left, through the office door, into the rack."@@<<else>>@@.lyle;"Bring the power cell from the saucer and click the white pump. Then you'll have fuel."@@<</if>>
+
+:: Hint_H03_1 [game hint hole-03]
+@@.lyle;"That green stuff on the lip ain't moss, kid. Roll onto it with some pace and it'll throw you up a floor. Too slow and it just drops you in the dirt."@@
+
+:: Hint_H03_2 [game hint hole-03]
+@@.lyle;"Out of the dish and into the drainpipe, nice and gentle. Then watch that swinging deck: putt when it comes in under you, and let it carry the ball across."@@
+
+:: Hint_H03_3 [game hint hole-03]
+@@.lyle;"The crack at the top wants a lip. Click the orange plank to take it, click the chalk marks at the rim to lay it, then putt firm out of the dish: hold Space about a second and a half."@@
+
+:: Hint_H04_1 [game hint hole-04]
+@@.lyle;"Every door in this place opens somewhere it shouldn't. Try Room 2."@@
+
+:: Hint_H04_2 [game hint hole-04]
+@@.lyle;"Room 2's a bowling lane. Whatever goes down that tub's drain comes out of a ceiling somewhere. Room 4's, I'd bet."@@
+
+:: Hint_H04_3 [game hint hole-04]
+@@.lyle;"Walk through Room 2's door, putt straight down the lane into the tub. The ball drops out of Room 4's ceiling into the coffee pot. Then Room 4 opens. Take the lantern."@@
+
+:: Hint_H05_1 [game hint hole-05]
+<<if not $has_ticket and not $solved.includes(5)>>@@.lyle;"The box office doesn't take money here. It takes film."@@<<elseif not $projectorFocused>>@@.lyle;"My projector's lost its lens, kid. The keepers keep lenses in cases. In the museum."@@<<elseif not $endgameShown>>@@.lyle;"A focused projector with nothing to show. There was a cinema in that mall of theirs."@@<<else>>@@.lyle;"Nothing more to do here, kid. Except me, maybe. Some day."@@<</if>>
+
+:: Hint_H05_2 [game hint hole-05]
+<<if not $has_ticket and not $solved.includes(5)>>@@.lyle;"There's a reel of film in a crashed biplane, out on the sky islands. Hole eight."@@<<elseif not $projectorFocused>>@@.lyle;"The lens is at the far end of the galleries. Hole thirteen. Mind the dark."@@<<elseif not $endgameShown>>@@.lyle;"The long corridor, hole twelve. Once its fountain stops the loop, check the vent by the cinema doors."@@<<else>>@@.lyle;"The board's set out now. Through my screen, or the museum's painting, either way."@@<</if>>
+
+:: Hint_H05_3 [game hint hole-05]
+<<if not $has_ticket and not $solved.includes(5)>>@@.lyle;"Get the wings reel from the biplane's hatch on hole eight, then click the box office. That's your ticket."@@<<elseif not $projectorFocused>>@@.lyle;"Putt into the keyhole at the foot of the lens case on thirteen, bring me the lens, and click the booth."@@<<elseif not $endgameShown>>@@.lyle;"Putt into the vent beside the dead cinema on twelve, bring the ENDGAME reel, and click the booth."@@<<else>>@@.lyle;"Go and play it, kid."@@<</if>>
+
+:: Hint_H06_1 [game hint hole-06]
+@@.lyle;"Black holes in things go through to other black holes. That heel's one."@@
+
+:: Hint_H06_2 [game hint hole-06]
+@@.lyle;"Whatever goes in that heel comes out of a boot's toe somewhere a long way off. If it doesn't get anywhere, it washes back down the riverbed."@@
+
+:: Hint_H06_3 [game hint hole-06]
+<<if not $songPlayed>>@@.lyle;"Putt it into the heel: that's this hole done. The twin boot's across the chasm on hole ten, pointing at a lever. But the lever won't move till something soothes what's lying on it."@@<<else>>@@.lyle;"The song's playing now. Putt the heel again, firm. It comes out of the twin at the lever, and the bridge on ten comes down."@@<</if>>
+
+:: Hint_H07_1 [game hint hole-07]
+<<if not $solved.includes(7)>>@@.lyle;"Ring for service, kid. The bell's up on the pass-through."@@<<else>>@@.lyle;"The jukebox still works. It just wants a coin."@@<</if>>
+
+:: Hint_H07_2 [game hint hole-07]
+<<if not $solved.includes(7)>>@@.lyle;"Upside down, the counter's a ramp. Ride it."@@<<else>>@@.lyle;"Folks throw coins in fountains. There's one in that mall, hole twelve."@@<</if>>
+
+:: Hint_H07_3 [game hint hole-07]
+<<if not $solved.includes(7)>>@@.lyle;"Putt along the counter's half-pipe, firm, so it climbs to the ledge and rings the bell. Then take the napkin."@@<<else>>@@.lyle;"Bring the coin from the mall's fountain and click the jukebox. B-7."@@<</if>>
+
+:: Hint_H08_1 [game hint hole-08]
+@@.lyle;"The hatch is under the lip. You can't putt into it from up here. Not straight."@@
+
+:: Hint_H08_2 [game hint hole-08]
+@@.lyle;"Those little canvases go places. One of them hangs right over the plane."@@
+
+:: Hint_H08_3 [game hint hole-08]
+@@.lyle;"Putt gently into the small canvas by the tee. The ball falls out over the wing, slides into the split, and drops in the hatch."@@
+
+:: Hint_H09_1 [game hint hole-09]
+@@.lyle;"The box takes a donation, and the donation's a ticket. And the keepers won't let anyone in without a light."@@
+
+:: Hint_H09_2 [game hint hole-09]
+@@.lyle;"The ticket's at my box office. The light's in the motel, Room 4. And you'll want a wedge to get a putt up onto that plinth. The plank from the bridge would do."@@
+
+:: Hint_H09_3 [game hint hole-09]
+@@.lyle;"Carrying the ticket and the lantern, click the chalk by the box to lay the plank, then putt from the landing up the plank into the slot."@@
+
+:: Hint_H10_1 [game hint hole-10]
+@@.lyle;"You can't putt across that. Only a ball coming from the far side can reach the lever. From the twin boot's toe."@@
+
+:: Hint_H10_2 [game hint hole-10]
+@@.lyle;"The twin's other end is the Big Boot's heel, back on the Flats, hole six. And the mother's tail holds the lever down till she's soothed. She likes a song."@@
+
+:: Hint_H10_3 [game hint hole-10]
+<<if not $bridgeDown>>@@.lyle;"Play B-7 on the diner's jukebox, hole seven, with the mall's coin. Then putt firm into the Big Boot's heel on six. The bridge drops. Come back and walk across."@@<<else>>@@.lyle;"The bridge is down. Walk across, kid. Mind her eyelid."@@<</if>>
+
+:: Hint_H11_1 [game hint hole-11]
+@@.lyle;"Three rings, three blockers. Turn them till there's a straight way through."@@
+
+:: Hint_H11_2 [game hint hole-11]
+@@.lyle;"Each click turns a ring a quarter. Somebody before you worked out the turns. Look at the deck in a better light."@@
+
+:: Hint_H11_3 [game hint hole-11]
+@@.lyle;"Click the outer ring twice, the middle one once, the inner one three times. Then putt straight down the green into the socket."@@
+
+:: Hint_H12_1 [game hint hole-12]
+@@.lyle;"Corridors like that loop because nobody ever gets anywhere in them. Make a wish."@@
+
+:: Hint_H12_2 [game hint hole-12]
+@@.lyle;"Put the ball in the fountain's drain. The dish funnels it if it's slow. Then the corridor ends."@@
+
+:: Hint_H12_3 [game hint hole-12]
+@@.lyle;"Putt gently up the strip into the fountain and down the drain. Take the coin off the rim, then putt into the vent by the cinema doors for the reel."@@
+
+:: Hint_H13_1 [game hint hole-13]
+@@.lyle;"Stay in the light, kid. It doesn't go in the light."@@
+
+:: Hint_H13_2 [game hint hole-13]
+@@.lyle;"Pool to pool. Never leave the ball resting in the dark between them, and don't stand in it either."@@
+
+:: Hint_H13_3 [game hint hole-13]
+@@.lyle;"Short putts, from one spotlight pool to the next, five of them. From the last, putt into the keyhole at the bottom of the lens case."@@
+
+:: Hint_H14_1 [game hint hole-14]
+<<if not $gateWound and not $has_windkey>>@@.lyle;"That gate's lock is shaped for a key you wind."@@<<elseif not $gateWound>>@@.lyle;"You've got the key. Use it on the gate."@@<<elseif not $solved.includes(14)>>@@.lyle;"The big clock's firm now. Its edge goes all the way round to the winding hole."@@<<else>>@@.lyle;"Set your watch, kid. Now. Every minute you've lost out here."@@<</if>>
+
+:: Hint_H14_2 [game hint hole-14]
+<<if not $gateWound and not $has_windkey>>@@.lyle;"The white king on the chessboard holds a winding key. Hole fifteen."@@<<elseif not $solved.includes(14)>>@@.lyle;"Putt along the melted edge. Not hard: the curl does the work."@@<<else>>@@.lyle;"The brass post by the green. That's where you set it."@@<</if>>
+
+:: Hint_H14_3 [game hint hole-14]
+<<if not $gateWound>>@@.lyle;"Bring the king's key from fifteen and click the lock on the gate's east post. Then the ramp's firm enough to putt."@@<<elseif not $solved.includes(14)>>@@.lyle;"Putt moderate into the curl. It goes round past VI, swings up by III and comes back along the face into the winding hole."@@<<else>>@@.lyle;"Click the brass post. That's the hour. Keep it."@@<</if>>
+
+:: Hint_H15_1 [game hint hole-15]
+<<if not $endgameShown>>@@.lyle;"Nothing on the board yet. My reel puts the pieces out. The ENDGAME reel."@@<<else>>@@.lyle;"That leaning rook's the only bridge across the dark."@@<</if>>
+
+:: Hint_H15_2 [game hint hole-15]
+<<if not $endgameShown>>@@.lyle;"Bring me a lens and that reel and I'll show it. Then come back."@@<<else>>@@.lyle;"Knock the rook over. Putt into its base: it falls toward the king."@@<</if>>
+
+:: Hint_H15_3 [game hint hole-15]
+<<if not $endgameShown>>@@.lyle;"Lens from thirteen, reel from twelve, both to my booth on five. Then the board's set."@@<<else>>@@.lyle;"Putt into the rook's base. Then putt up the fallen rook, the railed ramp, firm, to the king's hand for the key. Keep the ball off the black squares."@@<</if>>
+
+:: Hint_H16_1 [game hint hole-16]
+<<if not $tankFull>>@@.lyle;"The lamp's dry. A lighthouse runs on fuel, same as a car."@@<<else>>@@.lyle;"The cup goes round and round with the lamp. Patience."@@<</if>>
+
+:: Hint_H16_2 [game hint hole-16]
+<<if not $tankFull>>@@.lyle;"Fuel from the Comet pump, hole two. Once the pump's got power."@@<<else>>@@.lyle;"Wait till the cup's coming round to face you."@@<</if>>
+
+:: Hint_H16_3 [game hint hole-16]
+<<if not $tankFull>>@@.lyle;"Click the tank with the fuel. Then take the stairs up to the lamp room."@@<<else>>@@.lyle;"Up in the lamp room, putt just as the ignition cup turns to face the tee. Not hard."@@<</if>>
+
+:: Hint_H17_1 [game hint hole-17]
+<<if not $hourSet>>@@.lyle;"Drawer H is time-locked. Somebody has to set the hour. In a garden of clocks."@@<<else>>@@.lyle;"The light swings. The thing in the dark doesn't like the light."@@<</if>>
+
+:: Hint_H17_2 [game hint hole-17]
+<<if not $hourSet>>@@.lyle;"Hole fourteen. Putt into the great clock's winding hole and the hour's set everywhere."@@<<else>>@@.lyle;"The ball has to arrive while the drawer is lit. Time it from the swing."@@<</if>>
+
+:: Hint_H17_3 [game hint hole-17]
+<<if not $hourSet>>@@.lyle;"Set the hour on fourteen, then come back. The bar comes off drawer H."@@<<else>>@@.lyle;"Watch the bulb. The moment it starts back toward the drawer, putt firm up the gutter into drawer H."@@<</if>>
+
+:: Hint_H18_1 [game hint hole-18]
+@@.lyle;"The beam goes round. You and your ball want to be in it."@@
+
+:: Hint_H18_2 [game hint hole-18]
+@@.lyle;"Only putt when the light's on the green, and let the ball stop where it's lit."@@
+
+:: Hint_H18_3 [game hint hole-18]
+@@.lyle;"Wait for the beam to reach the tee, then putt firm enough to make the cave mouth before it sweeps away."@@
+
+:: Hint_H19_1 [game hint hole-19]
+@@.lyle;"Pay the exit, kid. Your scorecard goes in the slot."@@
+
+:: Hint_H19_2 [game hint hole-19]
+@@.lyle;"When the light starts closing, you've about twenty seconds. Centre of the chute."@@
+
+:: Hint_H19_3 [game hint hole-19]
+@@.lyle;"Click the scorecard slot with all eighteen holed, then putt straight into the chute before the iris shuts. If your watch has drifted too far, the clock garden can set it."@@

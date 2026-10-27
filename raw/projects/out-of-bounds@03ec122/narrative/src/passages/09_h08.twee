@@ -1,0 +1,63 @@
+:: H08_Arrive [hole-08 portal-painted]
+<<par 4>>
+
+You step through the painted sky, and the air on the other side is cold and thin and roaring with wind.
+
+The sky islands are mesas of red sandstone, flat-topped, floating in a sky that has no horizon. It just goes on being sky downward too. They're linked by canvases hung on nothing: framed paintings floating in the air, each showing another island. Walk into one and you come out on the island it shows.
+
+On the highest mesa a biplane has wrapped itself round a rock spire, wings crumpled like a dropped kite. Its cargo hatch hangs open, just below the lip of the mesa.
+
+On a ledge nearby, a whitewall tire lies on its side, its hole black. So that's where the tire stack goes.
+
+<<if $songPlayed>>B-7 drifts up even here, from a speaker post someone has bolted to the highest rock.<</if>>
+
+* [[Cross the islands->H08_Look]]
+* [[Back down the bridge->H03_Arrive]]
+
+:: H08_Look [hole-08]
+You cross by canvas, island to island. Once you look down and wish you hadn't.
+
+At the plane, the cargo hatch is on the //underside// of the fuselage, which is hanging over the edge of the mesa, open to the sky. You can't reach it. Above it, the lower wing sticks out level, a long canvas-covered plank.
+
+There's a canvas hung in the air above the plane, showing the plane from directly above.
+
+* [[Putt across the wing toward the hatch->H08_Putt_Wing]]
+* [[Go through the canvas above, and drop the ball from there->H08_Putt_Drop]]
+
+:: H08_Putt_Wing [hole-08]
+<<stroke>>You putt along the lower wing. The doped canvas drums under the ball, which rolls off the wing tip and falls into the sky.
+
+It falls for a long time. You watch it shrink to nothing.
+
+Then it comes up out of the tire on the ledge beside you, cold as frost.
+
+The Margins don't let things fall forever. They put them back somewhere.
+
+[[Pick it up->H08_Look]]
+
+:: H08_Putt_Drop [hole-08 portal-painted]
+<<stroke>>You step into the canvas above the plane and find yourself standing on nothing, high over the wreck, with the plane laid out below you like a diagram. The hatch is a dark rectangle on the underside. But from up here you can also see the gap //behind// the wing root, where the fuselage is split.
+
+You let the ball drop. It falls, hits the upper wing, rolls down its slope, drops through the split at the wing root and clatters into the fuselage.
+
+Back on the mesa, you find it in the open cargo hatch, sitting on a film can.
+
+[[Open the cargo hatch->H08_Solved]]
+
+:: H08_Solved [hole-08 item lore]
+<<holed 8>><<set $has_reel_wings to true>>\
+The film can is labelled ''WINGS OVER NOWHERE — AERIAL ACROBATICS — 1928''. Under it is a logbook, its pages stiff with old weather. The last entries are in a scrawl that gets worse as it goes:
+
+//Came through a cloud bank over Kansas and out into this. No fuel gauge works. Plane won't fly, won't fall. Have found a ball. A golf ball, would you believe it, rolling across the clouds.//
+
+//The radio man says there's a cave and it takes a ball. Went. Missed it by a MINUTE. Watch was wrong. EVERY clock here is wrong. Set your watch, whoever reads this. There's a garden where the clocks are honest if you make them be.//
+
+//Kept the ball. It won't let me keep it long. I can hear sweeping.//<<if $past.includes("strandedTime")>>
+
+The words //Set your watch// have been underlined since you last read this. Twice. In pencil, in a hand that looks a little like yours.<</if>>
+
+The rest of the pages are clean. Not blank: //cleaned//, as if wiped.
+
+<<if visited() is 1>><<drift>><</if>>Up here the wind feels like it's blowing time past you. When you check Dad's watch, the second hand hesitates before every tick.
+
+[[Take the reel and the warning back down->H03_Arrive]]

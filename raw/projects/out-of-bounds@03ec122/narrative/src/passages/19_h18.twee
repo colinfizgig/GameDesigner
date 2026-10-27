@@ -1,0 +1,81 @@
+:: H18_Arrive [hole-18 hunter]
+<<par 5>>
+
+You walk out across the dark Flats along the lighthouse beam, from one sweep of light to the next, and when it swings away you stand very still in the dark, holding the lantern high, until it comes round again.
+
+At the end of the beam is the Putt-a-Saurus.
+
+It's your course, but rebuilt from memory and wrong: the greens are the right shape and the wrong colour, and the Burma-Shave signs along the path are in the right font but they say:
+
+//YOUR FATHER / LENT YOU / HIS WATCH / TO LEARN / WHAT TIME IS FOR.//
+
+The brontosaurus stands over hole 18 with its mouth open.
+
+And in the gravel lot beside the course, two-tone and dusty, sits a 1954 Ford Country Squire with Illinois plates. Your family's car. The engine is ticking as it cools. The doors are open. There's nobody in it. June's Dreamsicle stick lies on the back seat.
+
+Beyond the dinosaur, at the far end of the course, is the exit cave, plaster rock painted like real rock. Its mouth is //breathing//: a faint light inside it brightening and dimming, brightening and dimming.
+
+<<if $songPlayed>>From the car's radio, very softly, B-7.<</if>>
+
+[[Play the last hole->H18_Look]]
+
+:: H18_Look [hole-18 hunter]
+Hole 18 runs under the dinosaur's belly and up toward the exit cave. On your real course, the mouth kept your ball. Here the hole doesn't end at the mouth. It runs on, past the dinosaur, down a long concrete green to the cave.
+
+The lighthouse beam sweeps the course every few seconds, painting it safe and then leaving it dark.
+
+In the dark between sweeps, under the dinosaur's belly, a stooped shadow is sweeping. It's been waiting here, at the very end.
+
+<<if $has_placard>>It doesn't turn toward you. It's lost your file. But it's sweeping the path to the cave, and the path is the only way.<<else>>It turns toward you.<</if>>
+
+* [[Putt during the sweep of light->H18_Sweep]]
+* [[Putt in the dark, while the shadow faces away->H18_Dark]]
+
+:: H18_Dark [hole-18 hunter]
+<<stroke>><<near>>You putt in the dark. The ball rolls under the dinosaur's belly, into the real dark, and stops.
+
+When the beam comes round, you see your ball sitting in a //wet// patch, a perfect circle of freshly mopped concrete. The shadow is standing right over it. Its broom is lifted.
+
+You run in with the beam and snatch the ball as the light passes. Something cold closes around your wrist, just for an instant, like a wet rag wrung tight, then lets go as the light hits.
+
+[[Back->H18_Look]]
+
+:: H18_Sweep [hole-18 hunter]
+<<stroke>>You wait for the beam. It comes round, cream and flat and painted, and for three seconds the whole course is lit and safe and the shadow shrinks back under the belly like a stain.
+
+You putt in the light. The ball runs under the dinosaur, up the slope of hole 18, past the mouth, and on down the long concrete green toward the cave, until it stops right at the cave mouth, in the breathing light.
+
+The beam swings away. Dark floods the course.
+
+Between you and your ball there's now a long stretch of dark green, and the shadow is in it.
+
+* [[Walk with the next sweep->H18_Walk]]
+* [[Run now, in the dark->H18_Run]]
+
+:: H18_Run [hole-18 hunter]
+<<near>>You run. The dark is cold and wet underfoot and you're splashing, the green is //flooded// with mop water, and the keys are right beside your ear, and the humming, off-key B-7, is so close you can feel it in your teeth.
+
+You throw yourself flat. The beam comes round. You're in the light, lying on wet concrete, halfway down the green. The shadow is a stain shrinking under the dinosaur's belly.
+
+[[Get up and wait for the light->H18_Walk]]
+
+:: H18_Walk [hole-18 hunter]
+You wait in the last of the light. You count the beam's sweeps: one, and dark; two, and dark. On three you walk, then run, as fast as you can within the painted light as it slides along the green, and you get there with it, to the cave mouth and your ball, as the beam swings away.
+
+You're standing at the mouth of the exit cave. The breathing light inside is warm. It smells of resin and Coppertone. From deep inside, a long way off and getting farther, comes a voice:
+
+//"$playerName? $playerName! Come ON, slowpoke!"//
+
+June.
+
+<<if $lyleFree>>And beside the cave mouth, holding his old ball in both hands, an old man in a cardigan is waiting. "Lights stayed on," Lyle says. "Told you."<</if>>
+
+[[Into the cave->H18_Solved]]
+
+:: H18_Solved [hole-18 bottleneck]
+<<holed 18>>\
+Behind you, the course goes dark between sweeps, then lit, then dark. The shadow stays under the dinosaur. It doesn't follow you here.
+
+This is the end of the course. Ahead is the Nineteenth.
+
+[[Pay here->H19_Arrive]]

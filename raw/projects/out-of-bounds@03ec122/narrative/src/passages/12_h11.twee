@@ -1,0 +1,98 @@
+:: H11_Arrive [hole-11]
+<<if $solved.includes(11)>><<goto "H11_Again">><</if>><<par 3>>\
+<<set $metSurveyors to true>>
+
+The saucer is the size of a house, seamless and silver, half buried in the canyon slope. Its hatch hangs open like a dropped jaw. Inside, everything is curved and lit from within by a pulsing aquamarine light, and it smells of thunderstorms.
+
+Three tall seats face a window. In them, very still, sit three tall figures in pale pressure suits. Their faces are smooth mirrors, and in each one you see yourself, small and sunburned, holding a putter.
+
+They don't move. But they're //glowing//, faintly, pale blue, and the glow flickers in a way that you understand at once. You've seen June do it with her whole body when there's thunder. They're frightened.
+
+Afterwards you'll always think of them as //the Surveyors//. Everything about them is for measuring, even the way their mirror faces take you in: your height, your ball, the hum.
+
+* [[Stay very still->H11_Talk]]
+* [[Back down the canyon->H10_Solved]]
+
+:: H11_Talk [hole-11 lore]
+After a long time the nearest figure raises one long hand. On its mirror face a picture forms, drawn in lines of light: a figure with a putter, then a ball, then a question mark.
+
+You nod. You hold up the ball.
+
+All three faces change at once. They show pictures, quick and urgent, like a comic strip:
+
+* A tall stooped //shadow// with a broom, moving across the ground with nobody casting it.
+* Things in its path, a tree, a car, a person, and then nothing, just a clean bare patch.
+* The three tall figures carrying things into a building with columns and setting them carefully inside glass. //Saved.//
+* The saucer, broken. A glowing cylinder. The saucer flying home.
+
+Then the pictures stop and the three mirror faces show you, in a glass case, safe and smiling.
+
+<<placard "TO BE PRESERVED.">>
+
+You shake your head very hard. The glow flickers, hurt.
+
+* [[Point at the glowing cylinder->H11_Look]]
+
+:: H11_Look [hole-11]
+The figure that drew first looks at the others. Then it shows you the saucer's guts: three huge rings, one inside another, like a gyroscope, set in the floor of the saucer behind a railing. In the middle of the innermost ring there's a socket, and in the socket a cylinder of light, the spare power cell. It's stuck. The rings are frozen at angles, jammed by the crash.
+
+The figure draws: //ball → rings → spin.// The ball has to go through all three rings and strike the socket's release from //below//, but the rings are tilted wrong. The ball's path depends on which way each ring is turned, and you can turn them, one at a time, by hand.
+
+* [[Spin the outer ring first, then putt->H11_Putt_Outer]]
+* [[Spin the inner ring first, then putt->H11_Putt_Inner]]
+* [[Spin all three until they line up like a tunnel, then putt->H11_Putt_Tunnel]]
+
+:: H11_Putt_Outer [hole-11]
+<<stroke>>The outer ring swings round. The ball runs up its curve like a wall-of-death rider, hits the middle ring broadside and drops out under the railing.
+
+The figures' glow flickers: //no.//
+
+[[Try again->H11_Look]]
+
+:: H11_Putt_Inner [hole-11]
+<<stroke>>The inner ring turns, but the outer two are still tilted against it. The ball loops the outer ring twice, gets dizzy (you'd swear it gets dizzy) and rolls out.
+
+[[Try again->H11_Look]]
+
+:: H11_Putt_Tunnel [hole-11]
+<<stroke>>You crouch and sight through the rings, turning each one a little at a time, until the three openings line up into a single round tunnel spiralling down toward the socket. Like the Comet slices. Like a stack of picture frames.
+
+You putt. The ball corkscrews down the tunnel, ring after ring, the aquamarine light rising behind it, and taps the socket's release from below.
+
+The cell pops up, glowing.
+
+[[Take it->H11_Solved]]
+
+:: H11_Solved [hole-11 item]
+<<holed 11>><<set $has_cell to true>>\
+The tall figure reaches out and stops your hand. For a second you think it'll take the cell back.
+
+Then on its mirror face: the cell, then a pump with a star on it, then the cell coming //back// to the saucer. //Borrow. Return.//
+
+Then: a long stooped shadow with keys. The cell glowing. The shadow //backing away// from the glow.
+
+<<placard "Light it holds off. Dark it walks in.">>
+
+It touches your forehead with one long cold finger, very gently, as if pressing a label on.
+
+You climb out of the saucer with the cell humming in your arms like a jar of fireflies.
+
+[[Back down the canyon->H10_Solved]]
+
+:: H11_Again [hole-11]
+The saucer hums in the canyon slope. Inside, the three Surveyors turn their mirror faces to you all at once, and you see yourself three times, smaller each time.
+
+<<if $cellReturned>>The saucer's lights are steady now, warm aquamarine. The rings turn slowly on their own, like a top that will never fall over. They're getting ready to leave.<<elseif $has_fuel and $has_cell>>They look at the cell in your arms, then at the can of Comet gas, and their glow flickers, hopeful.<<else>>Their glow flickers when they see the cell. //Borrow. Return.//<</if>>
+
+<<if $has_fuel and $has_cell>>* [[Give the cell back->H11_Return]]<</if>>
+* [[Back down the canyon->H10_Solved]]
+
+:: H11_Return [hole-11]
+<<set $has_cell to false>><<set $cellReturned to true>>\
+You set the cell back in its socket at the heart of the rings. The light goes up through the saucer like a held breath let out. The rings begin to turn, slowly at first, then smooth as a gyroscope, and the whole craft shifts in the slope, shrugging off a century of dirt.
+
+On all three mirror faces at once: the saucer, rising. Stars. A small round planet that isn't yours. Then, very carefully, a picture of you, not in a case this time, but standing at the mouth of a cave with daylight in it.
+
+The tallest one touches your forehead again, the same gentle press. This time it feels less like a label and more like a hand on your head.
+
+[[Back down the canyon->H10_Solved]]

@@ -1,0 +1,105 @@
+:: H12_Arrive [hole-12]
+<<par 4>>
+
+The Modern wing's revolving door turns you out into a shopping mall after closing.
+
+Terrazzo floors. Brass planters with plastic ferns. Skylights full of white light with no sky in them. Storefronts with their grilles half down: a shoe store with no shoes, a record store with no records, a hi-fi shop with one radio playing music a half-step flat. The corridor runs straight ahead, very long, to a fountain in the distance.
+
+You saw a picture of one in LIFE last fall: an indoor shopping center in Minnesota, the first of its kind, all glass and promise. This one is that, grown old. Its stores are for things that don't exist yet, and it has been closed for longer than it was ever open. Your body knows the feeling before you do: it's the end of something.
+
+There's a security desk by the door with nobody at it, and a logbook open on top.
+
+* [[Read the log->H12_Log]]
+* [[Walk to the fountain->H12_Look]]
+* [[Back to the rotunda->Museum_Hub]]
+
+:: H12_Log [hole-12 lore]
+The log is a ruled ledger, the handwriting going from neat to frantic over many pages:
+
+//11/09/1987. 22:00. Closed up. Lights out in Wing C. Wing C is longer than it was.//
+
+//Day ??. The fountain is the only way through. The corridor bends back on itself. If you walk you come back to the desk. If you throw something it comes back from behind you.//
+
+//Mopping starts at closing. Closing is always. Don't be on the wet floor when the keys come.//
+
+//Found the projection room behind the vent at the cinema. The reel was still on. A chess thing. Couldn't stand to watch it. It had something on the board that wasn't a piece.//
+
+The last entry is just a time. Under it, the page is clean and slightly damp.
+
+[[Back->H12_Arrive]]
+
+:: H12_Look [hole-12]
+You walk toward the fountain. And walk. Past the shoe store, the record store, the hi-fi shop with its flat music, the shoe store. The //same// shoe store. The same scuff on the terrazzo. The fountain doesn't get any closer.
+
+You turn round. The security desk is ten steps behind you.
+
+* [[Putt the ball down the corridor toward the fountain->H12_Putt_Loop]]
+* [[Keep walking->H12_Walk]]
+
+:: H12_Walk [hole-12]
+<<if visited() is 1>><<drift>><</if>>You walk for a long time. You pass the shoe store twelve times. The music in the hi-fi shop gets slower and slower, and when you look at Dad's watch the second hand is ticking //backwards//, then forwards, then thinking about it.
+
+You're back at the desk.
+
+Time is passing somewhere, even if it isn't here. You should stop walking.
+
+[[Stop->H12_Look]]
+
+:: H12_Putt_Loop [hole-12]
+<<stroke>>You putt hard down the corridor. The ball runs away from you, dwindles, disappears into the distance toward the fountain…
+
+…and rolls up behind you, from the //desk// end, and taps your heel.
+
+The corridor loops. The log said it: anything thrown comes back from behind you. But this time, as the ball came round, you saw it pass //close// to the fountain, and then curve away, as if the fountain were the one place the loop was thin.
+
+* [[Putt again, curving it toward the fountain's rim->H12_Putt_Fountain]]
+
+:: H12_Putt_Fountain [hole-12 portal-dark]
+<<stroke>>You aim off-line, at the planters on the left, so that the loop's long curve brings the ball back toward the fountain. It goes away, round, and comes back the long way, and as it passes the fountain it clips the rim, hops in and sinks.
+
+There's no splash. The water is a picture of water. Under it, in the middle of the basin, there's a drain, perfectly black. The ball goes down it.
+
+The corridor //snaps// like a rubber band let go. The fountain is suddenly right in front of you, near and real, splashing. The far end of the mall has a far end now, with a cinema with dead marquee letters, and a vent at floor level beside its doors.
+
+In the fountain basin there are hundreds of coins. Wishes.
+
+* [[Look at the coins->H12_Coins]]
+* [[The cinema vent->H12_Cinema]]
+
+:: H12_Coins [hole-12]
+Most are pennies. Some are coins you don't know, with strange heads on them and dates after //yours//: 1979, 1993, 2004. You put those back quickly.
+
+And then, right at the edge, where you'd toss one if you were eight and short: a nickel. A 1957 Jefferson nickel. Scratched into the face, in an unsteady hand:
+
+//I WISH $playerName COMES BACK — JUNE//
+
+You hold it for a long time.
+
+It's your sister's handwriting. She can only just write. She was standing at a fountain somewhere, wishing, while you were here. //Is// she standing there? How long has it been for her?
+
+[[Keep it->H12_Solved]]
+
+:: H12_Solved [hole-12 item]
+<<holed 12>><<set $has_coin to true>>\
+You put June's nickel in your shirt pocket and button it.
+
+The drain gives your ball back: it's sitting on the fountain rim, dry, humming.
+
+<<if not $has_reel_endgame and not $solved.includes(15)>>The cinema's vent is still there by the dead marquee.
+
+* [[The cinema vent->H12_Cinema]]<</if>>
+* [[Back to the rotunda->Museum_Hub]]
+
+:: H12_Cinema [hole-12 portal-dark]
+<<if $has_reel_endgame or $solved.includes(15)>>The projection room behind the vent is empty now.
+
+[[Back->H12_Solved]]<<else>><<stroke>>The vent is ball-sized and black. You putt into it, and from somewhere above and behind the cinema doors you hear the ball drop onto metal, then a //clack// and a whirr: a projector starting.
+
+The marquee letters flicker on: ''NOW SHOWING · ENDGAME''.
+
+The cinema doors open by themselves. Up in the projection room, a reel has finished threading and run off its spool. It sits in a can on the floor beside your ball. The label, in a careful hand that isn't the guard's: ''ENDGAME — a game left unfinished''.
+
+<<set $has_reel_endgame to true>>\
+The screen downstairs shows the first frame for a second: a checkerboard running to the horizon. On it, among the pieces, a long stooped shadow that isn't a piece is sweeping slowly across the squares. Then the screen goes dark.
+
+[[Take the reel and your ball->H12_Solved]]<</if>>

@@ -1,0 +1,38 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "twine-paper-day",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8765",
+        "--directory",
+        "D:/Project_Vaults/Games/out-of-bounds/drafts/twine"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "greybox",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8766",
+        "--directory",
+        "D:/Project_Vaults/Games/out-of-bounds/drafts"
+      ],
+      "port": 8766
+    },
+    {
+      "name": "greybox-s2",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "D:/Project_Vaults/Games/out-of-bounds/drafts/greybox/tools/serve.js",
+        "8767"
+      ],
+      "port": 8767
+    }
+  ]
+}

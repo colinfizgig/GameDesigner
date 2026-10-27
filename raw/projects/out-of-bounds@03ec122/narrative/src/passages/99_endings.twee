@@ -1,0 +1,149 @@
+:: End_Home [ending]
+<<ending "home">>\
+You walk into the light, and the light opens. It's July.
+
+Heat hits you like a door opening on an oven. Gravel, tar, Coppertone, the transistor radio on the ticket shack still playing the saxophone song, //B-7// you think, and then you think, //how do I know that?//
+
+You're coming out of the exit cave of the Putt-a-Saurus a few steps behind your family. Mom's sandals. Dad saying, "Ice cream, then Gallup." June turns round, orange with Dreamsicle, and looks at you as if you're the most tiresome person alive.
+
+"Where's your //ball//?" she says.
+
+"Course keeps it," you say. Your voice comes out strange.
+
+You look at Dad's watch. ''3:43.'' One minute. The second hand sweeps on, steady.
+
+At the ice cream stand you buy June a second Dreamsicle without being asked, and she's so suspicious she doesn't eat it for nearly a minute. In the car, all the way to Gallup, you watch the desert go by for bare clean patches, and there aren't any.
+
+<<if $cellReturned>>Once, on the highway out of town, something silver crosses the sun, too high and too fast and too quiet to be a plane. Nobody else in the car looks up.<</if>>
+
+You never tell anyone. But for the rest of your life you keep a nickel in your pocket, and every time you pass a fountain you stop and look in.
+
+@@.title;THE END · Home, the same afternoon@@
+
+<<link "Play again">><<run Engine.restart()>><</link>> · [[Endings found->Endings]]
+
+:: End_Later [ending]
+<<ending "later">>\
+You walk into the light, and the light opens. It's July. You can tell from the heat.
+
+But the gravel lot is weeds. The ticket shack is boarded up, its Coca-Cola cooler rusted through. The brontosaurus has faded to the pink of an old Band-Aid, and its tail has fallen off. The highway out front is quiet, too quiet. Most of the traffic, you'll learn, goes by on a new road now, a mile north, that doesn't stop anywhere.
+
+Dad's watch says ''3:43''. It's lying.
+
+Taped to the plaster inside the exit cave, in a plastic sleeve gone cloudy with sun, is an envelope with your name on it in your mother's handwriting. The letter inside is dated ''July 1983''. It's the twenty-sixth one. The others are in a shoebox at a house in Joliet you've never seen. You'll read them all.
+
+The last line of this one is in a different hand, grown up, an adult's careful cursive:
+
+//I still have your putter. I still wish. — June//
+
+You walk out to the highway with the nickel in your fist and start toward the new road.
+
+<<if $cellReturned>>Once, on the walk to the new road, something silver crosses the sun, too high and too fast and too quiet to be a plane.<</if>>
+
+@@.title;THE END · Home, years later@@
+
+<<link "Play again">><<run Engine.restart()>><</link>> · [[Endings found->Endings]]
+
+:: End_BothHome [ending]
+<<ending "bothHome">>\
+You walk into the light, and the light opens. It's July.
+
+Ahead of you, by the ticket shack, an old man in a cardigan with the elbows gone has stopped walking. Another man, older still, bald and brown-spotted, has got up from a folding stool beside the Coca-Cola cooler. He's holding the door frame. He's staring.
+
+You don't watch the rest. It isn't yours to watch. But you hear the older man say a name, //Lyle//, in a voice that cracks in the middle like a boy's.
+
+Your family is a few steps ahead. June turns round, sticky with Dreamsicle. "Where's your //ball//?"
+
+"Course keeps it," you say.
+
+<<if $watchDrift lte 1>>Dad's watch says ''3:43''. The second hand sweeps, steady.<<else>>Dad's watch says ''3:43'', and for one strange second the car in the lot looks newer than it should and the dinosaur looks freshly painted, as if someone has fixed the time for you. Maybe someone has. Lyle always did keep the lights on.<</if>>
+
+At the ice cream stand the owner, the old, old man, comes out from behind the shack with tears running into his collar and insists on giving every child on the lot a free cone. Nobody knows why. June has three.
+
+<<if $cellReturned>>Once, on the highway out of town, something silver crosses the sun, too high and too fast and too quiet to be a plane. Nobody else in the car looks up.<</if>>
+
+@@.title;THE END · Both home@@
+
+<<link "Play again">><<run Engine.restart()>><</link>> · [[Endings found->Endings]]
+
+:: End_Voice [ending]
+<<ending "voice">>\
+<<set $ball to "given to Lyle">>\nYou putt your ball through the brass slot.
+
+There's a long silence on the other side. Then the booth door opens for the first time, and an old man in a cardigan steps out into the cream light, holding your lime-green ball in both hands like a baby bird.
+
+"I'm sorry," Lyle says, in a voice with no speaker in it. "I'm sorry. I'm sorry. Thank you."
+
+He walks away across the Flats toward the end of everything, and you watch him go until he's gone.
+
+The booth is warm inside. There's a stool, a projector, a lamp, a can of reels and a microphone wired to every speaker post on the lot. You sit down. You find you know how to work it all.
+
+Time passes. It's hard to say how much. Dad's watch stopped a long time ago.
+
+One day a speaker post far out on the Flats crackles, the one by the fallen dinosaur, and you hear a hatch crack open, and a kid's voice, a girl's, small and frightened, saying //"Hello?"//
+
+You lean in to the microphone.
+
+@@.lyle;"Well, would you look at that,"@@ you hear yourself say. @@.lyle;"A live one. And you brought your own ball."@@
+
+A pause.
+
+@@.lyle;"Mind the shadows that come first."@@
+
+@@.title;THE END · The voice in the speakers@@
+
+<<link "Play again">><<run Engine.restart()>><</link>> · [[Endings found->Endings]]
+
+:: End_StrandedTime [ending]
+<<ending "strandedTime">>\
+You put your hand on the light. It's cool and flat and hard, like the glass over a photograph.
+
+June's voice, very far off, stops in the middle of your name.
+
+It's just plaster now. Painted rock. The end of the tunnel is the end of the tunnel.
+
+You stand there a long time, looking at Dad's watch. The second hand runs backwards, then forwards, then thinks about it. //Learn the value of time//, he said, handing it to you at a Texaco in Amarillo, and you rolled your eyes.
+
+Behind you, back along the bending cave, very patiently, keys begin to jingle.
+
+Somewhere far off across the Flats a speaker post crackles. @@.lyle;"Kid? You still there? …Okay. Okay. It's not shut for good. The cave opens whenever the clocks line up, //yours// and its. Your watch is out of true, that's all. That pilot wrote about it, remember? A garden where the clocks are honest if you make 'em be."@@ A pause. @@.lyle;"Come on back. We'll keep the lights on."@@
+
+@@.title;STRANDED · For now@@
+
+You still have your ball.
+
+* [[Walk back out toward the Starlite->Flats_Hub]]
+* <<link "Start over from the Putt-a-Saurus">><<run Engine.restart()>><</link>>
+* [[Endings found->Endings]]
+
+:: End_LostBall [ending]
+<<ending "lostBall">>\
+The curtain of light closes like an iris, from the edges in, until it's a pinpoint, and then not even that.
+
+Your ball went into the light without you. The chute is empty. ALL BALLS ARE KEPT, the sign says, and it kept yours, and it didn't keep its side of the bargain because you didn't keep yours.
+
+June's voice stops in the middle of your name.
+
+You stand in the dark with a putter and nothing to putt. Behind you, back along the bending cave, very patiently, keys begin to jingle. A mop bucket's wheel squeaks once. With no ball humming in your hand, the dark doesn't feel so far away any more.
+
+Somewhere a speaker post crackles. Lyle doesn't say anything. You can hear him not saying it.
+
+@@.title;THE END · Lost ball@@
+
+<<link "Play again">><<run Engine.restart()>><</link>> · [[Endings found->Endings]]
+
+:: End_Swept [ending]
+<<ending "swept">>\
+The light goes out.
+
+It isn't the lantern. The lantern is still lit; you can see its painted flame. It's just that the dark has come //inside// the light, the way water comes in under a door, and the floor is wet, and very cold, and you can hear the keys right beside you, and the humming, B-7, off-key and tender, like a lullaby.
+
+The mop touches you once, gently, almost kindly.
+
+<<placard "Gallery 3. A bare plinth. A clean, pale square in the dust.<br>A yellow sign: CAUTION · WET FLOOR.">>
+
+In the morning, if there are mornings, <<keepers>> find the clean place and stand round it for a long time, glowing a faint unhappy blue. One of them types a card anyway and sets it on the bare plinth, because that's what they do. They keep things, even when there's nothing left to keep.
+
+@@.title;THE END · Swept@@
+
+<<link "Play again">><<run Engine.restart()>><</link>> · [[Endings found->Endings]]

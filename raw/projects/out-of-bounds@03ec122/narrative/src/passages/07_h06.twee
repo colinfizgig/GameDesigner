@@ -1,0 +1,54 @@
+:: H06_Arrive [hole-06]
+<<par 2>>
+
+A cowboy boot two storeys tall, made of fiberglass tooled to look like leather, with a sign on its side: ''BIG BOOT SHOE REPAIR · WHILE-U-WAIT''. Its spur is a chrome rowel as big as a Ferris wheel. Years of something have worn a hole clean through the heel, ball-sized and perfectly black.
+
+Behind the boot a dry riverbed winds away downhill and disappears into a crack in the Flats.
+
+Far off, from no direction in particular, comes the jingle of a ring of keys, and the squeak of a mop bucket's wheel.
+
+* [[Look at the heel->H06_Look]]
+* [[Back to the drive-in->Flats_Hub]]
+
+:: H06_Look [hole-06 portal-dark]
+The heel hole is like the tire stack and the slot at the booth: not dark but //black//. Your ball hums when you bring it close.
+
+<<if $has_roadmap>>On the Comet map, the boot's dotted road runs down into the crack in the Flats and comes out at a second boot drawn on the lip of a canyon. Beside it, in pencil: //soft = river. firm = ?//<</if>>
+
+<<if $sawLever and $songPlayed and not $bridgeDown>>You know what's at the far end now: the twin boot on the far ledge, its toe aimed at the red lever, and the mother dinosaur rolled over asleep, off the handle.<</if>>
+
+* [[Putt it in softly->H06_Putt_Soft]]
+<<if $solved.includes(6)>>* [[Putt it in hard->H06_Putt_Firm]]<</if>>
+* [[Back->H06_Arrive]]
+
+:: H06_Putt_Soft [hole-06 portal-dark]
+<<stroke>>You tap it in. The ball rolls into the black heel and is gone.
+
+You wait. Keys jingle somewhere, then stop. A minute passes. Two.
+
+Then, down the dry riverbed, something comes rolling toward you, bouncing over the cracked mud: your ball. It's warm and damp and smells of ferns, like a greenhouse. There's a fleck of moss on it.
+
+Moss. There's no moss anywhere on the Flats.
+
+[[Pick it up->H06_Solved]]
+
+:: H06_Solved [hole-06]
+<<holed 6>><<set $knowsBootTwin to true>>\
+The boot is a door, and the ball goes somewhere wet and green and alive, and then comes back down the river to you.
+
+//Dark holes have twins.// Somewhere there's another boot, and the ball comes out of it.
+
+<<if $has_roadmap>>The map says that somewhere is a canyon.<<else>>You'd like to know where.<</if>>
+
+[[Back->H06_Arrive]]
+
+:: H06_Putt_Firm [hole-06 portal-dark]
+<<stroke>>You hit it hard, straight into the heel.
+
+<<if $sawLever and $songPlayed>><<goto "H10_Lever">><<else>>The ball vanishes. Far, far off you hear a faint //clang//, like a hammer on iron, and then, much later, the ball comes bouncing back down the riverbed with a scuff of red paint on it.
+
+Red paint. Something at the other end is painted red, and the ball hit it.
+
+<<if $sawLever>>Something stopped it from moving. Probably the dinosaur sitting on it.<</if>>
+
+[[Pick it up->H06_Arrive]]<</if>>

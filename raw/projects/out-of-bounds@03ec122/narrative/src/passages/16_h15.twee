@@ -1,0 +1,89 @@
+:: H15_Arrive [hole-15 hunter portal-painted]
+<<par 5>>
+
+You come out onto a platform under the back of a drive-in screen as big as a building, and the picture is all round you.
+
+<<if $endgameShown>>A checkerboard plain runs to every horizon, black marble and cream marble squares, each as big as a living room. Chess pieces stand on it mid-game, carved and lacquered, as tall as houses: a black rook leaning slightly, a white bishop with a crack down its mitre, pawns everywhere. The sky flickers at twenty-four frames a second. Somewhere a chess clock ticks, //tock-tock, tock-tock.//
+
+Far across the board stands the white king, and in his raised hand, instead of a sceptre, is a big brass winding key.<<else>>A checkerboard plain runs to every horizon, black marble and cream marble squares, each as big as a living room, and there is nothing on it. No pieces. The sky is the grey of a screen with no film in the projector, and it flickers anyway. Somewhere a chess clock is stopped.
+
+It's a board waiting for a game. Somebody has to put the pieces out.<</if>>
+
+<<if visited() is 1>><<drift>><</if>>
+
+You notice that the cream squares are lit, flat and painted, the way the Flats are lit. The black squares are //dark//, real dark, as if they go down forever.
+
+<<if $endgameShown>>And across the far ranks, one rank at a time, a long stooped shadow with a broom is sweeping toward you. Every time the chess clock ticks, it moves.<</if>>
+
+[[Make your first move->H15_Move1]]
+
+:: H15_Move1 [hole-15 hunter]
+The rule is clear without anyone saying it. Every putt is a move. The shadow sweeps one rank closer each time you putt. Cream squares are safe; you mustn't let the ball stop on black, or stand on black when the shadow reaches your rank.
+
+Between you and the king is a black pawn, right in your line.
+
+* [[Putt diagonally, cream square to cream square, like a bishop->H15_Bishop]]
+* [[Putt straight, through the pawn's square->H15_Straight]]
+
+:: H15_Straight [hole-15 hunter]
+<<stroke>><<near>>The ball runs straight ahead, clips the black pawn's base and stops dead in the middle of a //black// square.
+
+You have to go and get it. You step onto the black. It's like stepping into a cellar in the dark: the square is cold and the marble is wet.
+
+//Tock.// The shadow sweeps a rank closer. Its broom passes just over the toe of your sneaker, cold as January. You snatch the ball and jump back onto cream.
+
+[[Think again->H15_Move1]]
+
+:: H15_Bishop [hole-15 hunter]
+<<stroke>>The ball runs on the diagonal, cream to cream, the colour never changing under it, like a bishop. It stops on a cream square beside a white knight.
+
+//Tock.// The shadow sweeps a rank closer. It's three ranks away now. You can hear the keys, and something else: humming. A tune, off-key. B-7, played back wrong.
+
+The white king stands two ranks ahead, behind a black rook leaning at a tilt. If the rook fell, it would fall across the ranks like a bridge, a long lacquered ramp.
+
+* [[Putt at the leaning rook's base to topple it->H15_Rook]]
+* [[Putt round the rook the long way->H15_Long]]
+
+:: H15_Long [hole-15 hunter]
+<<stroke>><<near>>You go the long way round, cream square to cream square. It takes three putts. //Tock. Tock. Tock.//
+
+On the third tock the shadow reaches your rank. For one second the whole cream square you're on goes dim, as if a cloud had passed. Then something cold and wet slaps the marble right beside you, and your ball, mid-roll, is //pulled// sideways toward the black. You lunge and stop it with your putter blade.
+
+The board is still between you and the king. You've wasted the moves.
+
+[[Back->H15_Bishop]]
+
+:: H15_Rook [hole-15 hunter]
+<<stroke>>The ball smacks the rook's base. Slowly, with enormous dignity, the black rook tips and topples, and lands across four ranks with a boom that makes the sky skip a frame. It lies there like a lacquered log, one end at your feet and the other at the white king's.
+
+//Tock.// The shadow is two ranks away now. The broom's bristles hiss on the marble.
+
+* [[Putt up the fallen rook to the king->H15_Climb]]
+
+:: H15_Climb [hole-15 hunter]
+<<stroke>>The rook is a ramp, polished and dark but //lacquered//, painted, and so it's safe. You putt up it and the ball runs the length of the fallen piece, climbs the white king's robe like a ball up a loop and taps the hand.
+
+The brass key drops. It rings on the marble.
+
+//Tock.// The shadow is on your rank.
+
+[[Grab the key and run for the screen->H15_Solved]]
+
+:: H15_Solved [hole-15 item]
+<<holed 15>><<set $has_windkey to true>>\
+You grab the key and run along the fallen rook, the only bridge of safe paint across the dark squares, toward the flicker of the screen's edge. Behind you, keys. The humming stops.
+
+You fall out of the drive-in screen onto the gravel lot of the Starlite, key in one hand, ball in the other, and lie there in the cream light breathing.
+
+@@.lyle;"Saw that,"@@ Lyle says from the nearest speaker post. He doesn't sound pleased this time. @@.lyle;"Kid. I saw that. That thing was //in my picture//."@@
+
+On the screen behind you the checkerboard plain flickers, empty, a single rook lying across it. Then the reel runs out.
+
+[[Get up->Flats_Hub]]
+
+:: H15_Won [game hole-15 item]
+You grab the key and run back along the fallen rook, the only bridge of safe paint across the dark squares, toward the platform under the screen. Behind you, keys. The humming stops.
+
+When you look back, the checkerboard plain flickers, empty, a single rook lying across it. Then the reel runs out, and the pieces go with it.
+
+Somewhere on the Flats, from a speaker post, very faint: @@.lyle;"Kid. I saw that. That thing was //in my picture//."@@

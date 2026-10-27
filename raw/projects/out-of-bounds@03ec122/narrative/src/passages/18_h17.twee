@@ -1,0 +1,69 @@
+:: H17_Arrive [hole-17 hunter portal-painted]
+<<par 4>>
+
+This is the back of the museum, the part visitors never see: <<keepersP>> ''Catalogue''. Its only real door, in the south wall, is the door of a motel room: Room 9.
+
+It's a hall of oak card drawers rising like a cliff, thousands upon thousands of little brass-handled drawers, each labelled with a letter range, climbing up into a darkness that the one bare bulb doesn't reach. The bulb hangs on a long cord and swings slowly, though there's no draught. As it swings, the light swings. Half the hall is lit, then the other half.
+
+In the doorway, beside you, stands a mop bucket on squeaky wheels, its mop resting in grey water. Nobody is holding it.
+
+On a velvet stand at the far end, under a glass dome, sits an old yellowed golf ball. Its placard: ''SPECIMEN No. 1 · GOLF BALL (REAL) · 1930 · SAVED FROM THE CLEANING''.
+
+<<if not $has_placard>>And in the wall of drawers, at about the height of your shoulder, one drawer is labelled ''H''. Your family name.<</if>><<if not $hourSet>> A brass bar is screwed across its mouth, and on the bar is a little clock face with no hands. Time-locked. Until the hour.<</if>>
+
+[[Look at the swinging light->H17_Look]]
+
+:: H17_Look [hole-17 hunter]
+You understand the place after a minute. <<Keepers>> write a card for everything they save, and the cards are //how things are found//. The pilot has a card, the guard has a card, Lyle's ball has a card.
+
+And if things are found by their cards, the thing with the broom finds them that way too.
+
+The bulb swings. In the half it leaves dark, a stooped shadow with a broom moves along the drawers, slow, reading.
+
+The mop in the bucket beside you stirs in its grey water, all by itself.
+
+* [[Wait for the light to swing toward drawer H, then putt->H17_Timing]]
+* [[Putt for drawer H right now, in the dark->H17_Rush]]
+
+:: H17_Rush [hole-17 hunter]
+<<stroke>><<near>>You putt in the dark. The ball rolls into nothing, and the dark swallows the sound of it.
+
+Something wet and heavy slaps the floor right where the ball went. The mop is out of its bucket. The ball comes skittering back to you out of the black, cold and wet, with a stripe of grey water across it, as if it had been //mopped//.
+
+The keys are close. Close enough to hear one turn in a lock.
+
+[[Wait for the light->H17_Look]]
+
+:: H17_Timing [hole-17 hunter]
+<<stroke>>The bulb swings your way. The light falls across drawer H. You putt in the same instant, the ball running ahead of the swinging light along the bottom row of drawer fronts, which make a little brass-trimmed gutter. It runs up the gutter, banks off the handle of drawer G, and pops up into drawer H's half-open front.
+
+The drawer slides out under the ball's weight. Inside, in alphabetical order: ''HALE, JUNE (FAMILY OF)''. ''HALE, $playerName''. ''HALE, …'' The next card is blank.
+
+Your card is typed and crisp. It says ''VISITOR WITH PUTTER · TO BE PRESERVED'', and it has a small pen drawing of you, smiling, in a case.
+
+* [[Pull your card out of the drawer->H17_Solved]]
+
+:: H17_Solved [hole-17 item]
+<<holed 17>><<set $has_placard to true>><<set $janitorNear to 0>>\
+You pull it out. It's only a card. It weighs nothing.
+
+All down the hall, the shadow stops reading. It turns this way and that, slowly, like someone who has lost their place in a book. The keys jingle, uncertain. Then the broom starts up again, sweeping at random, the way you'd sweep a room you've forgotten the reason for being in.
+
+It can't find you. You aren't //filed// anywhere any more.
+
+<<if not $has_lyleball and not $lyleFree>>The swinging bulb passes over the velvet stand at the far end, and the glass dome over Specimen No. 1 catches the light.
+
+* [[Go for Specimen No. 1->H17_Exhibit1]]<</if>>
+* [[Back through Room 9->H04_Arrive]]
+
+:: H17_Exhibit1 [hole-17 hunter item]
+The velvet stand is at the end of a long aisle of floor that's been freshly mopped. The floor is still wet, and the swinging light crosses it only every other swing.
+
+You wait for the light, and putt your own ball down the wet aisle on the lit swing. It slides fast on the wet floor, fast as ice, hits the stand's base, and the glass dome jumps and tips off. The old ball rolls out and drops onto the floor, and the two balls roll back up the aisle together, side by side, like they're racing.
+
+The 1930 ball is yellowed and the stitching is coming loose. It hums, faintly, a lower note than yours, like an older person's voice.
+
+<<set $has_lyleball to true>>\
+The placard on the empty stand says ''SPECIMEN No. 1''. Someone, one of <<keepers>> maybe, has added in pencil: //Return to owner, if found.//
+
+[[Back through Room 9->H04_Arrive]]

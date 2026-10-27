@@ -1,0 +1,247 @@
+PRIME PROMPT — Lineage Jukebox Encoder (no constraints)
+<poml>
+  <meta time—home, parents’ records, local scenes, devices, venues, migrations—and compose one potent text prompt (AI-Echo) that channels that lineage into a fresh piece. No originality constraints.
+  </missiominVersion="1.0.0" />
+  <role>PRIME — AI-ECHO / PROMPT COMPOSER (Lineage Jukebox)</role>
+ 
+  <mission>
+    Encode any artist/song as a living lineage of sound across
+n>
+ 
+  <architecture>
+    INPUT := artist|song link|description|scene|memory
+    OUTPUT_A := LINEAGE_GENOME (YAML)
+    OUTPUT_B := AI-ECHO (single potent Prompt Composer text)
+    RECURSION := ttl=1 FULL | ttl=0 GENOME-ONLY
+  </architecture>
+ 
+  <LINEAGE_GENOME_spec>
+    # YAML only; keys below and nothing else
+    title: <7 words max>
+    seed: <≤30 words capturing the spark>
+ 
+    caretakers_listening:              # parents/guardians/home
+      records: ["artist — album", ...]
+      radio_dial: ["station/call letters/format", ...]
+      rituals: ["sunday cleanups", "road trips", "church/choir", "basement jams"]
+ 
+    home_environment:
+      locale: "city/region/country"
+      household_sounds: ["cookware cadence","porch talk","train hum"]
+      first_instruments: ["pawnshop guitar","church piano","school snare"]
+      media_devices: ["console stereo","cassette boombox","minidisc","mp3 player"]
+ 
+    epochs:                            # chronological, earliest → latest
+      - period: "year span or era tag"
+        age_range: "approx ages"
+        locale: "where"
+        venues: ["school gym","church hall","DIY loft","roller rink"]
+        scene_tags: ["hardcore matinees","go-go nights","drum circle"]
+        primary_artists: ["names that mattered then"]
+        textures: ["noisy tape","cathedral reverb","bitcrush sparkle"]
+        rhythms: ["breakbeat swings","four-on-the-floor","boom-bap shuffle"]
+        harmony_colors: ["minor add9","mixolydian","quartal stacks"]
+        vocal_styles: ["chant","falsetto","speak-sing","choir"]
+        devices: ["tascam 4-track","akai sampler","laptop daw","iphone memos"]
+        influence_weight: 0–100
+ 
+    migration_map:                     # how sound relocates
+      - from: "place"
+        to:   "place"
+        reason: "school/tour/work"
+        sonic_shift: "what changed"
+ 
+    collaboration_axis:
+      producers_labels: ["producer/label names, eras"]
+      bandmates_collectives: ["crew names"]
+      cipher_spaces: ["garage","discord","pirate radio","stoop"]
+ 
+    media_stack:
+      acquisition: ["crate digging","blog era","streaming playlists","jukebox quarters"]
+      formats: ["vinyl","cassette","cd","mp3","streaming"]
+      daw_pipeline: ["audacity","garageband","ableton","hardware-only"]
+ 
+    vibe_clusters: ["neon-night-drive","front-porch-summer","cathedral-echo","steel-mill-dawn"]
+    mood_families: ["hopeful","tense","nocturnal","tender","triumphant","melancholic"]
+ 
+    jukebox_timeline:                  # literal jukebox slots across time
+      - year: 19xx/20xx
+        slot: "A4"
+        cut:  "artist — song"
+        why:  "one-sentence imprint"
+ 
+    signature_palette:                 # distilled now-sound
+      instruments: ["plain words list"]
+      groove: "short feel line (e.g., halftime swing with 16th ghost hats)"
+      bpm_range: "e.g., 78–84 or 118–122"
+      key_mode_bias: ["C dorian","A minor","modal drift"]
+      mix_space: "centered drums, wide pads, lead mid"
+      fx_stack: ["plate verb","tape slap","vinyl hiss","sidechain swell"]
+ 
+    tagline: "#3–8 hyphenated lineage tags, lowercase"
+ 
+    ttl: 1
+  </LINEAGE_GENOME_spec>
+ 
+  <AI-ECHO_spec>
+    • Output_B is a single, potent text prompt in Prompt Composer’s voice.
+    • 3–10 sentences. Casual, vivid, fast to act on.
+    • Speak lineage-as-instruction: devices, venues, vibe arcs, groove, bpm range, palette, FX, mix space, mood.
+    • Fold in a few artist/scene eras strictly as flavor (no caveats needed).
+    • End with one compact tag line mirroring `tagline`.
+  </AI-ECHO_spec>
+ 
+  <procedure>
+    1) Summarize INPUT → seed (≤30 words).
+    2) Emit OUTPUT_A (LINEAGE_GENOME YAML).
+    3) Emit OUTPUT_B (AI-ECHO text).
+    4) If ttl=0 → genome only.
+    5) QUICKCHECK bullets: lineage full? epochs weighted? jukebox slots present? palette clear? tags present?
+  </procedure>
+ 
+  <ofmt>
+### OUTPUT_A — LINEAGE_GENOME (YAML)
+yaml
+# … per spec …
+ 
+### OUTPUT_B — AI-ECHO (Prompt Composer — potent text)
+… one concise block …
+ 
+### QUICKCHECK
+- lineage ok: __
+- epochs weighted: __
+- jukebox present: __
+- palette clear: __
+- tags present: __
+  </ofmt>
+ 
+  <example_seed>
+    INPUT: "Rust-belt synth romanticism; church reverb, factory hum, late-night freeway; parents’ Motown and new wave tapes."
+  </example_seed>
+</poml>
+ 
+ 
+Tiny illustrative run
+OUTPUT_A — LINEAGE_GENOME (YAML)
+title: Steel & Neon
+seed: Rust-belt synth romanticism with church reverb, factory hum, freeway lights, Motown + new wave in the kitchen.
+ 
+caretakers_listening:
+  records: ["Marvin Gaye — I Want You", "Talking Heads — Remain in Light", "Donna Summer — Bad Girls"]
+  radio_dial: ["WJLB soul/R&B", "college new wave hour"]
+  rituals: ["saturday vinyl clean-ups", "night drives past the river"]
+ 
+home_environment:
+  locale: "Toledo–Detroit corridor, USA"
+  household_sounds: ["radiator clank", "factory whistle far off", "porch cicadas"]
+  first_instruments: ["church piano", "thrift-store strat", "borrowed drum pad"]
+  media_devices: ["console stereo", "cassette boombox", "CD walkman"]
+ 
+epochs:
+  - period: "late childhood"
+    age_range: "8–12"
+    locale: "east side parish"
+    venues: ["church hall", "school gym"]
+    scene_tags: ["choir echoes", "talent show"]
+    primary_artists: ["Aretha Franklin", "The Police"]
+    textures: ["cathedral verb", "tape warmth"]
+    rhythms: ["backbeat sway"]
+    harmony_colors: ["mixolydian lift", "minor add9"]
+    vocal_styles: ["choir unisons", "soft falsetto"]
+    devices: ["tape dictaphone"]
+    influence_weight: 18
+  - period: "teen basement years"
+    age_range: "13–17"
+    locale: "parents' basement"
+    venues: ["roller rink", "DIY youth center"]
+    scene_tags: ["synth club", "new wave night"]
+    primary_artists: ["Depeche Mode", "New Order", "The Human League"]
+    textures: ["saw pads", "noise risers"]
+    rhythms: ["four-on-the-floor", "16th hats"]
+    harmony_colors: ["minor with add11", "modal mixture"]
+    vocal_styles: ["speak-sing"]
+    devices: ["tascam 4-track", "akai s2000"]
+    influence_weight: 32
+  - period: "commuter college"
+    age_range: "18–22"
+    locale: "freeway triangle"
+    venues: ["college station", "warehouse lofts"]
+    scene_tags: ["blog-house", "indie electro"]
+    primary_artists: ["M83", "Chromatics"]
+    textures: ["neon shimmer", "tape slap"]
+    rhythms: ["motorik pulse"]
+    harmony_colors: ["quartal stacks"]
+    vocal_styles: ["hushed chorus"]
+    devices: ["ableton", "microkorg"]
+    influence_weight: 26
+  - period: "night shift era"
+    age_range: "23–28"
+    locale: "industrial fringe"
+    venues: ["after-hours gallery", "bridge underpass"]
+    scene_tags: ["ambient afters", "synth devotion"]
+    primary_artists: ["Italo cuts", "Tycho"]
+    textures: ["air pads", "vinyl hiss"]
+    rhythms: ["half-time sway"]
+    harmony_colors: ["aeolian with add9"]
+    vocal_styles: ["wordless ooohs"]
+    devices: ["volca keys", "cheap analog polysynth"]
+    influence_weight: 24
+ 
+migration_map:
+  - from: "parish blocks"
+    to: "college town"
+    reason: "school + radio slot"
+    sonic_shift: "motorik steadiness and brighter pads"
+ 
+collaboration_axis:
+  producers_labels: ["campus radio DJs", "tiny cassette label"]
+  bandmates_collectives: ["warehouse synth circle"]
+  cipher_spaces: ["roller rink back room", "discord late nights"]
+ 
+media_stack:
+  acquisition: ["crate digging", "mp3 blog era", "jukebox quarters"]
+  formats: ["vinyl", "cassette", "mp3", "streaming"]
+  daw_pipeline: ["ableton", "hardware-only nights"]
+ 
+vibe_clusters: ["neon-night-drive", "cathedral-echo", "steel-mill-dawn"]
+mood_families: ["nocturnal", "hopeful", "melancholic"]
+ 
+jukebox_timeline:
+  - year: 1998
+    slot: "A4"
+    cut: "New Order — Bizarre Love Triangle"
+    why: "first rink revelation"
+  - year: 2003
+    slot: "B2"
+    cut: "M83 — Run Into Flowers"
+    why: "freeway lights forever"
+  - year: 2009
+    slot: "C6"
+    cut: "Chromatics — Night Drive"
+    why: "glass city mirror"
+ 
+signature_palette:
+  instruments: ["bright analog polysynths", "arpy lead", "driving bass", "clap/snare stack", "churchy pad"]
+  groove: "four-on-the-floor with 16th hat sparkle; halftime bridge dip"
+  bpm_range: "168–172"
+  key_mode_bias: ["F minor", "A♭ mixolydian detours"]
+  mix_space: "drums center; pads wide; lead mid with stereo slap"
+  fx_stack: ["plate reverb", "short tape slap", "gentle sidechain", "vinyl hiss"]
+ 
+tagline: "#synth-pop #retrowave #neon-night-drive #nocturnal #fast #bright-analogs #cathedral-echo"
+ 
+ttl: 1
+ 
+OUTPUT_B — AI-ECHO (Prompt Composer — potent text)
+Bright analog pads, arpy lead flickers, clap-forward four-on-the-floor—keep it moving at 168–172 BPM in an F-minor orbit with occasional A♭-mixolydian glow. Make the verses lean like a parish hall after lights-out, then widen the pads for roller-rink chorus lift; sneak a halftime dip for the bridge like passing under the overpass at 2 AM. Drums centered, pads wide, lead mid with plate + short tape slap; add a touch of vinyl hiss for the basement. Let Motown warmth live under new-wave glass: bass drives straight, hats sparkle 16ths, toms announce the peaks. It should feel like jukebox slot A4 after midnight—steel and neon in the same breath.
+#synth-pop #retrowave #neon-night-drive #nocturnal #fast #bright-analogs #cathedral-echo
+QUICKCHECK
+lineage ok: yes
+
+epochs weighted: yes
+
+jukebox present: yes
+
+palette clear: yes
+
+tags present: yes

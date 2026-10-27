@@ -1,0 +1,68 @@
+:: Shadow_Tee [game lore shadow]
+You take the ball out of your pocket and set it on the rubber tee.
+
+It hums as soon as it touches down: a low, pleased note, like a fridge in an empty kitchen. Out in the Margins, a long way off, something lifts its head.
+
+:: Shadow_Holds [game lore shadow]
+You crouch to pick up the ball, and it won't come.
+
+It isn't stuck. It just won't come, the way your own foot won't come off the ground while you're standing on it. Your shadow is lying across the green from your sneakers to the ball, painted on, and the paint is holding both ends.
+
+A ball in play stays where it lies. Your shadow sees to that. It only lets go at the edge of a hole, or in real dark, or when something comes close enough to frighten it.
+
+:: Shadow_Rule [game lore shadow]
+The ball comes up into your hand, warm, still humming.
+
+Your shadow doesn't come with it. It stays where it was, lying flat on the green with its feet on the exact spot where the ball sat, keeping the place. You lift your heel and nothing lifts with it. You wave, and the ground doesn't wave back.
+
+You feel lighter, and not in a good way. You have one shadow. Until you go back for it, it's holding this hole open for you, and it's holding it alone.
+
+:: Shadow_Back [game lore shadow]
+You crouch over your shadow and set the ball down where its feet are. It settles into the same tiny dent in the turf it left.
+
+Your shadow gets up off the green, the way a cat gets up, all at once and not at all, and it's at your heels again, pointing the wrong way, toward the sun.
+
+:: Shadow_Elsewhere [game lore shadow]
+You go to set the ball down, and stop. You haven't got a shadow to hold it. Yours is still lying on <<if $shadowHole>><<print $shadowHole>><<else>>another green<</if>>, keeping a lie for you.
+
+You could whistle for it. It would come home, but the lie it's keeping would be gone, and that hole would start again from its tee.
+
+:: Shadow_Whistle [game lore shadow]
+You put two fingers in your mouth and whistle, the way your dad does for taxis.
+
+A long way off, something flat and dark gets up off the ground and comes running across the land toward you, over the salt and up the trail, low and quick. It's at your heels before you've finished being surprised. The hole it was keeping will have to be played again from the tee.
+
+:: Shadow_Stray [game lore shadow]
+At the edge of what you can see, a shadow is trotting across the dust with nothing to cast it: four legs, a narrow head, a tail held low. A dog's shadow with no dog.
+
+It goes round the hole in a wide circle, nose to the ground, following the humming of your ball.
+
+:: Shadow_Nudge [game lore shadow]
+While your back was turned, the stray came in. It put its flat black nose to your ball and pushed, the way a dog pushes a food bowl it doesn't like, and it ran off with its tail down when the ball rolled.
+
+Your ball isn't where you left it.
+
+:: Shadow_Sniff [game lore shadow]
+The stray has found your shadow.
+
+It circles it, nose down, the way a dog circles a place where something was buried. It sniffs at your shadow's feet, where the ball was. Then it scratches at the ground there, and you feel it in the backs of your knees, three thin cold lines.
+
+If you go to it, it'll run. If you don't, it'll come back. They always come back, and they bring something.
+
+:: Shadow_Swept [game lore shadow]
+Keys, very faint, a long way off.
+
+By the time you get there, it's done. The green has been swept, neatly, with long even strokes, and there's a wet sheen drying on it in the shape of a broom. Your shadow is at your heels again, as if it never left, but it's thin and it's shaking.
+
+The lie is gone. The hole will have to be played again from the tee.
+
+:: Clue_Shadow_Log [game lore shadow]
+A page torn from a night guard's logbook and wedged under a stone, the handwriting careful and getting less careful:
+
+//Rule one. Never leave it on the green unless you leave your shadow with it. Rule two. Never leave your shadow anywhere the dogs can get at it. Rule three. If you hear keys, you already broke rule two.//
+
+:: Hint_Shadow_1 [game hint shadow]
+@@.lyle;"Can't pick it up? No, you can't, not out in the light. Your shadow's got hold of it. Walk off the hole and it'll come, or find yourself some proper dark."@@
+
+:: Hint_Shadow_2 [game hint shadow]
+@@.lyle;"Those dogs scratch at what you leave behind, kid. Three times and the fella with the broom comes and tidies up. You want your lie, you go back for it. They don't like you close."@@

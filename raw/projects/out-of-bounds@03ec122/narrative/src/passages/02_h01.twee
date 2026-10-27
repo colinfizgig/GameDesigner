@@ -1,0 +1,93 @@
+:: H01_Arrive [hole-01]
+You walk into the light and the light closes behind you.
+
+You are inside something hollow and hot. Ribs of fiberglass curve over you, with chicken wire behind them, and pinholes of sunlight speckle the dark like a planetarium. Sand has drifted in up to your ankles. It smells of resin and summer.
+
+It's a dinosaur. You are //inside// a dinosaur, a fiberglass one exactly like the brontosaurus, lying on its side.
+
+At your feet, glowing a faint lime green, is your ball.
+
+It is warm, and it **hums**. You can feel the hum through the soles of your sneakers.
+
+<<set $ball to "with you">><<set $strokes to 0>>\
+[[Look around->H01_Look]]
+
+:: H01_Look [hole-01]
+<<par 2>>
+
+The belly is a long chamber. The neck end is packed solid with sand. At the other end the body narrows into the tail, a fiberglass tube that bends up and out of sight toward a dot of daylight. It's much too small for you, but just right for a ball.
+
+There's a seam down the dinosaur's side where two halves were bolted together, and a hatch outline you can't budge. Where the seam runs past the tail, its edges glow faintly, as if something on the other side is very bright.
+
+Halfway along, tucked between two ribs, is a folded piece of card.
+
+* [[Take the card->H01_Card]]
+* [[Putt straight up the tail->H01_Putt_Straight]]
+* [[Bank off a rib into the tail->H01_Putt_Bank]]
+
+:: H01_Card [hole-01 item]
+It's a scorecard, the kind with a stubby pencil. At the top it says ''PUTT-A-SAURUS'', but the eighteen holes listed underneath aren't the ones you just played. //The Belly. Comet, Sliced. The Buried Bridge. Vacancy. The Starlite.// And so on, down to //18. Again.//
+
+At the very bottom, in the same careful, old-fashioned hand: //19. Pay here. Exit cave closes at// and then a time that you can't quite read, because each time you look the ink seems to have moved.
+
+Under hole 1, very small: //the ball first, then you.//
+
+<<set $has_scorecard to true>>\
+[[Put it in your back pocket->H01_Look]]
+
+:: H01_Putt_Straight [hole-01]
+<<stroke>>You line up on the dot of daylight and stroke it firmly.
+
+The ball hits the first bend of the tail, climbs the curve, loses heart and rolls all the way back to your feet, humming as if a little offended.
+
+The tail bends. A straight putt dies on the bend.
+
+[[Try again->H01_Look]]
+
+:: H01_Putt_Bank [hole-01 portal-dark]
+<<stroke>>You find the angle: off the third rib, where the fiberglass is smooth, so that the ball enters the tail already curving the way the tail curves.
+
+It kisses the rib, swings into the tube and climbs. The hum rises with it, higher and higher, until it's almost a note.
+
+Then light pours in along the seam. The hatch you couldn't budge cracks open like an egg, and the whole side of the dinosaur falls away into the sand.
+
+Your ball is waiting for you outside, half buried and glowing.
+
+//The ball first, then you.//
+
+[[Climb out->H01_Solved]]
+
+:: H01_Solved [hole-01 bottleneck]
+<<holed 1>>\
+Outside is a dry lakebed, flat and cracked to every horizon and scattered with //things//.
+
+Not rocks. A filling station lies in slices like a loaf of bread. A steel bridge dives into the ground at an angle, as if it was dropped from a great height. There's a cowboy boot two storeys tall, and a chrome diner lying on its roof. In the west, alone in the desert, stands the white facade of a museum. Straight ahead stands the giant screen of a drive-in theater, glowing faintly in broad daylight.
+
+And running away from the dinosaur's side, round the whole lakebed, is a concrete path with a kerb and a dashed line down the middle, like the walks between holes on a real course. Tall pin flags stand over the things, one by one, all the way round. In the middle of it all is a dome of black, darker than any shadow, with a flag sticking out of the top.
+
+The light is wrong. It's flat and cream-coloured, like a stage set, and your shadow falls //toward// the sun.
+
+Next to the dinosaur, a drive-in speaker on a pole leans in the sand. It crackles.
+
+@@.lyle;"Well, would you look at that."@@ A man's voice: warm, a little hoarse, delighted. @@.lyle;"A live one. And you brought your own ball."@@
+
+[[“Who's there?”->H01_Voice]]
+
+:: H01_Voice [hole-01]
+@@.lyle;"Just the projectionist, kid. I run the picture house. Big screen, can't miss it."@@ A pause. @@.lyle;"You came through the cave, didn't you. Everybody comes through the cave."@@
+
+You ask where you are.
+
+@@.lyle;"Everybody asks that, too. Some folks call it the Margins. Some call it the Back Lot, or the Lumber Room. I've heard Out of Bounds. Lost things come here."@@ The speaker hisses. @@.lyle;"You're a lost thing now. No offence."@@
+
+You ask how to get home.
+
+@@.lyle;"Same way you came in. The cave. But it only opens when the clocks line up, and it'll want paying."@@ A dry laugh. @@.lyle;"Come on over to the Starlite, $playerName. That's what they called you, right? I heard them shouting it."@@
+
+You didn't tell him your name.<<if $past.length>> And there's something else in his voice, something careful, like a man who's watched this picture before and knows how some of the versions end.<</if>>
+
+@@.lyle;"It's a course, kid. It's always a course. Play it through, one hole after another, number two's right down the path. You can always come back to one that beats you."@@
+
+@@.lyle;"And mind the shadows that come first."@@
+
+[[Walk to the drive-in->Flats_Hub]]

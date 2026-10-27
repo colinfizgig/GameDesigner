@@ -1,0 +1,92 @@
+:: H13_Arrive [hole-13 hunter]
+<<par 4>>\
+<<set $janitorSeen to true>>
+
+The Galleries are long halls of glass cases in pools of light. Between the pools the dark is //real//. No painted shadows there, just nothing.
+
+In the cases are the people who slipped through before you.
+
+A barnstormer in leather and goggles, asleep on her feet, one gloved hand raised as if waving at a crowd. A man in a 1980s security uniform with a ring of keys at his belt, eyes closed. A woman in a black Victorian dress, her hands on a planchette. A kid in a baseball cap with a camcorder, filming nothing. They're breathing. Very slowly, but they're breathing. Each case has a typed placard: ''PRESERVED''.
+
+Some of the plinths are empty. Not looted: //clean//. The glass is gone and the velvet is gone. Only a pale square in the dust where something stood, and a faint pine smell of floor cleaner.
+
+And then you see it.
+
+Across the gallery, a long stooped shadow is moving over the far wall. There's a push broom in it. It sweeps, slowly, steadily. Nothing in the room is casting it.
+
+It stops sweeping.
+<<if $past.includes("swept")>>
+Your ankle goes cold before anything touches it. Your body remembers a wet floor, and a lullaby. //Stay in the light. Don't dim it.//
+<</if>>
+You hear keys.
+
+[[Get into the light->H13_Hunt1]]
+
+:: H13_Hunt1 [hole-13 hunter]
+You hold up the painted lantern and the circle of cream light spreads around your feet. The shadow on the far wall turns, the way a dog turns its head to a sound.
+
+It doesn't come into your light. But the dark at the edge of the light //thickens//, like water about to boil.
+
+Three cases down, in a pool of spotlight, is a case with a projector lens in it: ''SPECIMEN 212 · LENS, PROJECTOR · ORIGIN: A DRIVE-IN''. Its glass front has a keyhole, black and ball-sized.
+
+Between you and it there are two pools of light and one stretch of dark.
+
+* [[Run for it through the dark->H13_Hunt_Run]]
+* [[Putt the ball from pool to pool, and follow it->H13_Hunt_Pools]]
+
+:: H13_Hunt_Run [hole-13 hunter]
+<<near>>You run. The lantern swings and its light swings with it, and for one heartbeat your feet are in the real dark.
+
+The floor under you is wet. It wasn't wet a second ago.
+
+Something ice-cold brushes the back of your ankle, like the strands of a wet mop. You yelp and leap back into the spotlight, and the cold is gone, and the floor around the pool shines, wet, drying.
+
+The keys jingle, closer now.
+
+[[Stay in the light->H13_Hunt1]]
+
+:: H13_Hunt_Pools [hole-13 hunter]
+<<stroke>>Light is safe. You putt the ball along the edge of your lantern-light into the next spotlight pool and step after it, keeping the lantern high. Then the next pool. The shadow follows along the wall, keeping pace, never stepping into the light, sweeping the dark behind you as you go.
+
+Now you're in the spotlight beside SPECIMEN 212. The keyhole in the case's glass is at floor height.
+
+Behind you, the stretch of dark you just crossed shines, wet, all the way back.
+
+* [[Putt straight into the keyhole->H13_Hunt_Key]]
+* [[Turn the lantern down so the shadow loses you, then putt->H13_Hunt_Dim]]
+
+:: H13_Hunt_Dim [hole-13 hunter]
+<<near>>You turn the lantern down to a glimmer, thinking the shadow will lose you.
+
+It doesn't lose you. It //finds// you. The dark rushes in the instant the light shrinks. Cold wet strands slap the floor an inch from your sneakers, and the keys are right behind your ear.
+
+You twist the lantern back up. Cream light floods out. The shadow pulls back to the wall, sweeping, patient.
+
+Light is safe. Less light is not safer.
+
+[[Back->H13_Hunt_Pools]]
+
+:: H13_Hunt_Key [hole-13 hunter portal-dark]
+<<stroke>>You putt, firm and straight. The ball drops into the black keyhole, and inside the case there's a soft click. The glass front swings open. The lens rolls off its velvet plinth into your hand, heavy and cool and perfect.
+
+Your ball rolls back out of the case's base.
+
+The shadow on the wall stops. For a long moment it's perfectly still, a stooped figure with a broom, looking at you.
+
+Then <<keepersP>> lights come up in the wall all around, a rising pale-blue glow, and the shadow shrinks back into the corners like a stain drying, and the keys go away down a corridor you can't see.
+
+[[Breathe->H13_Solved]]
+
+:: H13_Solved [hole-13 item]
+<<holed 13>><<set $has_lens to true>>\
+''SPECIMEN 212 · LENS, PROJECTOR'' — the placard on the open case has a line through it now, in pencil: //returned to owner.// <<Keepers>> won't mind. They saved it. Saving was the point.
+
+You look at the sleeping barnstormer in her case. She's the pilot from the logbook. //Missed it by a MINUTE.// She's been here, asleep, ever since. Safe. Preserved. Not cleaned away.
+
+Behind her, the next empty case is very slightly smaller than the others, about your size, and its placard is already typed.
+
+You don't read it again.
+
+<<if $janitorNear gt 0>>Your ankle is still cold where the mop touched it.<</if>>
+
+[[Back to the rotunda->Museum_Hub]]
