@@ -3,7 +3,7 @@ title: The Game Author's handbook
 type: meta
 status: draft
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-10-28
 ---
 
 # The Game Author's handbook
@@ -37,4 +37,5 @@ Page set, planned (filled in phase 3 of the 2026-10-08 build):
 - `process-and-iteration` — how working designers start, iterate and know when they are done
 - `puzzles-and-spaces` — puzzles and the spaces that hold them: toy first, a small rule grammar, several solutions, dependency charts, signposting, knowledge gates, hints, honest physics, awe and VR comfort
 - `mystery-and-lore` — mysteries solved by exploring: questions, knowledge as the key, clue economy, fair play, lore without dumps, liminal out-of-placeness, mid-century and B-movie material, and the explained Why
+- `places-to-rest` — refuges and resting places: what a refuge keeps out, a view out and a covered back, a marked way in, warm uneven light, safety as a rule seen to hold, signs of life and a kept home, refuges as pockets in a harsher world, compression and release with the vista, and the resting place turned uncanny
 - `loops-and-clockwork-worlds` — days that repeat: what the loop is for, the ledger of what survives a reset, timetabled worlds, knowledge in layers, finding once and doing again, the last day, and wraparound space as the sign of a trap

@@ -6,9 +6,9 @@ domains: [aesthetics, evaluation, weird]
 feeds: [handbook, instruments]
 evidence: mixed
 tags: [music, soundtrack, sound-effects, audio, forewarning, enjoyment, meta-analysis, presentation]
-sources: ["[[sources/caroux-pujol-2023-meta-analysis-design-choices]]", "[[sources/perron-2012-silent-hill-terror-engine]]", "[[sources/sterchi-2005-sanity-system-patent]]", "[[sources/abeele-2020-player-experience-inventory]]", "[[sources/knaving-bjork-designing-for-fun]]"]
+sources: ["[[sources/caroux-pujol-2023-meta-analysis-design-choices]]", "[[sources/perron-2012-silent-hill-terror-engine]]", "[[sources/sterchi-2005-sanity-system-patent]]", "[[sources/abeele-2020-player-experience-inventory]]", "[[sources/knaving-bjork-designing-for-fun]]", "[[sources/short-2018-project-horseshoe-coziness]]"]
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-10-28
 ---
 
 # Audio and music
@@ -63,6 +63,15 @@ ambient score, the cadence of the prose, a table-side soundtrack [S].
 - [P] Zombies, Run! carries its play almost entirely in audio narrative that
   reacts to the runner
   ([[sources/knaving-bjork-designing-for-fun|Knaving & Björk 2013]], p. 133).
+- [P] Sound carries comfort as well as dread. In the cozy-games report,
+  softness (gentle, low-arousal signals at a slow tempo) is one of
+  coziness's three pillars; intrusive notifications and sudden stimuli break
+  it; a change of sound, with light, marks a rest point after intense play;
+  and danger heard muffled and distant from shelter heightens the comfort
+  inside
+  ([[sources/short-2018-project-horseshoe-coziness|Short et al. 2018]], §1,
+  §4, §9). See [[concepts/cozy-space]], and for tactile object sound,
+  [[concepts/game-feel-and-juice]].
 
 ## Contradictions
 
@@ -84,7 +93,7 @@ ambient score, the cadence of the prose, a table-side soundtrack [S].
 [[concepts/aesthetics-of-play]] · [[concepts/immersion-and-presence]] ·
 [[concepts/fun]] · [[concepts/pacing-and-intensity]] ·
 [[concepts/dread-and-withholding]] · [[concepts/feedback-and-legibility]] ·
-[[concepts/sanity-and-unreliable-perception]]
+[[concepts/sanity-and-unreliable-perception]] · [[concepts/cozy-space]]
 
 ## Use
 

@@ -6,9 +6,9 @@ domains: [mechanics, motivation, narrative, structure]
 feeds: [handbook, instruments]
 evidence: mixed
 tags: [work-as-play, routine, chores, labour, grind, padding, effort, care, daily-loop, papers-please, spiritfarer, death-stranding, animal-crossing]
-sources: ["[[sources/alexander-2014-pope-papers-please]]", "[[sources/ellingsworth-2021-guerin-spiritfarer]]", "[[sources/mcaloon-2019-kojima-death-stranding]]", "[[sources/nwr-2006-eguchi-animal-crossing]]", "[[sources/foddy-2018-getting-over-it-interviews]]", "[[sources/yee-2006-labor-of-fun]]", "[[sources/inzlicht-2018-effort-paradox]]", "[[sources/norton-2012-ikea-effect]]", "[[sources/marcus-aurelius-meditations-long]]", "[[sources/dubbelman-2016-narrative-game-mechanics]]", "[[sources/knaving-bjork-designing-for-fun]]", "[[sources/worthplaying-2003-desi-postal-2-interview]]", "[[sources/morrissette-2017-glory-to-arstotzka]]"]
+sources: ["[[sources/alexander-2014-pope-papers-please]]", "[[sources/ellingsworth-2021-guerin-spiritfarer]]", "[[sources/mcaloon-2019-kojima-death-stranding]]", "[[sources/nwr-2006-eguchi-animal-crossing]]", "[[sources/foddy-2018-getting-over-it-interviews]]", "[[sources/yee-2006-labor-of-fun]]", "[[sources/inzlicht-2018-effort-paradox]]", "[[sources/norton-2012-ikea-effect]]", "[[sources/marcus-aurelius-meditations-long]]", "[[sources/dubbelman-2016-narrative-game-mechanics]]", "[[sources/knaving-bjork-designing-for-fun]]", "[[sources/worthplaying-2003-desi-postal-2-interview]]", "[[sources/morrissette-2017-glory-to-arstotzka]]", "[[sources/short-2018-project-horseshoe-coziness]]"]
 created: 2026-10-10
-updated: 2026-10-17
+updated: 2026-10-28
 ---
 
 # Work and routine as play
@@ -125,6 +125,12 @@ second jobs ([[sources/yee-2006-labor-of-fun|Yee 2006]]).
 - [T] Required actions that serve only a reward layer break focus
   ([[sources/knaving-bjork-designing-for-fun|Knaving & Björk 2013]], p. 133).
   See [[concepts/annoyance-and-friction]].
+- [P] Repeated tasks relax players when they are safe, known and cheap in
+  attention, and players start optimising them into a job once an outside
+  payout shows through
+  ([[sources/short-2018-project-horseshoe-coziness|Short et al. 2018]], §5).
+  The cadence of such tasks is on [[concepts/ritual-and-daily-rhythm]];
+  tending things that grow or live, on [[concepts/care-and-tending]].
 
 ### Where the line falls [S]
 
@@ -194,7 +200,8 @@ together, the sources suggest five tests:
 [[concepts/rewards-and-reinforcement]] · [[concepts/intrinsic-motivation]] ·
 [[concepts/systemic-dilemmas]] · [[concepts/pacing-and-intensity]] ·
 [[concepts/knowledge-based-progression]] · [[concepts/relatedness]] ·
-[[concepts/ludonarrative-fit]] · [[synthesis/out-of-bounds-stoic-loop]]
+[[concepts/ludonarrative-fit]] · [[concepts/ritual-and-daily-rhythm]] ·
+[[concepts/care-and-tending]] · [[synthesis/out-of-bounds-stoic-loop]]
 
 ## Use
 

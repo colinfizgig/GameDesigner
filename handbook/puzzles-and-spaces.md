@@ -2,9 +2,9 @@
 title: Puzzles and spaces
 type: handbook
 status: draft
-compiled_from: ["[[concepts/puzzle-design]]", "[[concepts/multiple-solutions-and-systemic-design]]", "[[concepts/escape-room-design]]", "[[concepts/puzzle-dependency-charts]]", "[[concepts/aha-and-insight]]", "[[concepts/hint-systems]]", "[[concepts/affordances-and-signposting]]", "[[concepts/ability-and-knowledge-gates]]", "[[frameworks/nicholson-escape-room-structures]]", "[[concepts/portal-mechanics-and-puzzles]]", "[[concepts/impossible-spaces]]", "[[concepts/minigolf-hole-design]]", "[[concepts/golf-game-design]]", "[[concepts/core-toy-first]]", "[[concepts/physics-puzzles-and-emergence]]", "[[concepts/vr-locomotion-and-comfort]]", "[[concepts/scale-and-awe]]", "[[concepts/gating-and-lock-and-key]]", "[[concepts/pacing-and-intensity]]", "[[frameworks/level-design-book]]", "[[concepts/curiosity]]", "[[concepts/game-feel-and-juice]]", "[[concepts/world-consistency-and-secondary-belief]]", "[[concepts/design-by-subtraction]]", "[[concepts/render-and-inspect]]", "[[concepts/rule-ladders]]", "[[concepts/learning-progress]]", "[[concepts/prediction-and-surprise]]", "[[concepts/the-makers-contract]]", "[[sources/elumir-2018-2019-escape-room-puzzle-design]]", "[[sources/gilbert-1989-why-adventure-games-suck]]", "[[sources/veldkamp-2020-escape-education]]", "[[sources/kao-2024-juicy-feedback-motivation]]", "[[sources/santamaria-lopez-pernas-2024-hint-strategies]]"]
+compiled_from: ["[[concepts/puzzle-design]]", "[[concepts/multiple-solutions-and-systemic-design]]", "[[concepts/escape-room-design]]", "[[concepts/puzzle-dependency-charts]]", "[[concepts/aha-and-insight]]", "[[concepts/hint-systems]]", "[[concepts/affordances-and-signposting]]", "[[concepts/ability-and-knowledge-gates]]", "[[frameworks/nicholson-escape-room-structures]]", "[[concepts/portal-mechanics-and-puzzles]]", "[[concepts/impossible-spaces]]", "[[concepts/minigolf-hole-design]]", "[[concepts/golf-game-design]]", "[[concepts/core-toy-first]]", "[[concepts/physics-puzzles-and-emergence]]", "[[concepts/vr-locomotion-and-comfort]]", "[[concepts/scale-and-awe]]", "[[concepts/gating-and-lock-and-key]]", "[[concepts/pacing-and-intensity]]", "[[frameworks/level-design-book]]", "[[concepts/curiosity]]", "[[concepts/game-feel-and-juice]]", "[[concepts/world-consistency-and-secondary-belief]]", "[[concepts/design-by-subtraction]]", "[[concepts/render-and-inspect]]", "[[concepts/rule-ladders]]", "[[concepts/learning-progress]]", "[[concepts/prediction-and-surprise]]", "[[concepts/the-makers-contract]]", "[[concepts/uncertainty]]", "[[sources/elumir-2018-2019-escape-room-puzzle-design]]", "[[sources/gilbert-1989-why-adventure-games-suck]]", "[[sources/veldkamp-2020-escape-education]]", "[[sources/kao-2024-juicy-feedback-motivation]]", "[[sources/santamaria-lopez-pernas-2024-hint-strategies]]"]
 created: 2026-10-08
-updated: 2026-10-27
+updated: 2026-10-28
 ---
 
 # Puzzles and spaces
@@ -14,7 +14,8 @@ any puzzle game: rooms, scenes or encounters, in 3D or in text. It covers the
 order of work, the ladder of ideas, the moment of seeing, fairness and the
 game's promises, feedback, curiosity, help, and space shaped for wonder. Portal, physics, golf and VR
 craft is gathered in the last practice; engine specifics live in the engine
-profiles ([[authoring/engines/README]]).
+profiles ([[authoring/engines/README]]). Refuges and resting places are on
+[[handbook/places-to-rest]].
 
 ## Practices
 
@@ -34,12 +35,14 @@ profiles ([[authoring/engines/README]]).
    themselves. Give any exception a cause in the world, or change the rule for
    everything of its kind; where the law is the puzzle, put helps into
    conventions. Prefer a few strange laws that hold to many that wobble. Keep
-   the core verb the same and let each puzzle express one idea of the grammar.
+   the core verb the same and let each puzzle express one idea of the grammar,
+   built from how the elements always behave, so the player reasons from the
+   world rather than reading the maker's mind.
    (practitioner testimony from immersive sims and puzzle designers, plus
    theory on belief in made worlds:
    [[concepts/multiple-solutions-and-systemic-design]],
    [[concepts/world-consistency-and-secondary-belief]],
-   [[concepts/puzzle-design]])
+   [[concepts/puzzle-design]], [[concepts/uncertainty]])
 
 3. **List the rungs, then teach, test, twist and master each.** Before
    building levels, list what the player will come to perceive (each rule,
@@ -116,7 +119,9 @@ profiles ([[authoring/engines/README]]).
    promises (one answer, no guessing, nothing random in what must be learned,
    who may lie) and decide which to state; players reason from a stated
    promise, and using it becomes a technique. Keep every promise, and announce
-   any new term before it matters. Let the world mislead (a wrong sign, a
+   any new term before it matters; in the same way, prepare a surprising
+   device (a hidden way, a double, a disguise) before a solution leans on it,
+   rather than ruling it out. Let the world mislead (a wrong sign, a
    character's lie); keep the interface, narration and confirmation truthful.
    Emphasis reads as placed: make what is lingered on, repeated or usable pay,
    pay every anomaly, and give texture its own register. Keep false leads
@@ -124,29 +129,40 @@ profiles ([[authoring/engines/README]]).
    because a confident wrong conclusion is remembered. Confirm conclusions
    without inviting guesses: linked facts checked together, or an act in the
    world. (practitioner conventions from logic puzzles, puzzle hunts and
-   detective fiction, which split on red herrings; one memory study for the
+   detective fiction, which split on red herrings and on banning or
+   preparing a strange device; one memory study for the
    false click; the rest is our
    extension of relevance theory and the vault's proposal: [[concepts/the-makers-contract]],
    [[concepts/aha-and-insight]])
 
 10. **Answer handling quietly and success loudly.** Give objects the physical
     truth their look promises (weight, travel, a click); in text, give each verb
-    a brief, exact reply. Answer every attempt. Keep the response to everyday
+    a brief, exact reply. Let sound follow the hand: brief when a thing is
+    picked up, louder as it is handled faster, set by the softer of two
+    materials that meet, with a few key objects given sounds of their own.
+    Answer every attempt. Keep the response to everyday
     actions modest, save the big one for success, and scale it to the deed, so
     the player always sees what their action did. In a restrained world, make
     resolution unmistakable rather than loud. (one large pre-registered
     experiment in an action game, plus escape-room practice; carrying it to slow
-    puzzle play is our extension, untested: [[concepts/game-feel-and-juice]])
+    puzzle play is our extension, untested, with one studio's account of
+    handling sound in a calm game behind it: [[concepts/game-feel-and-juice]])
 
 11. **Feed curiosity with small questions that close.** Fill each space with
     things to open, turn, read or try, and let most of them answer. Show part of
     a thing and hide the rest. Make each hook a question the player could say
     aloud. Keep small ones closing steadily beside the large one that may stay
     open, plan answers that settle several at once, and show the next question
-    before one closes, since an answer spends its pull. Build interest from outcomes the player can learn to
-    predict, not from chance. Give searchers a sense of what they seek, and mark
-    each find. (one large experiment, qualitative escape-room studies, and
-    theory of curiosity as a gap in knowledge: [[concepts/curiosity]])
+    before one closes, since an answer spends its pull. Hide some rules as
+    well as some rooms: what combines with what, what an object does, found
+    by trying. Build interest from outcomes the player can learn to
+    predict, not from chance; where chance is used, let it set a new
+    situation to answer, never decide the result. Give searchers a sense of
+    what they seek, and mark each find. (one large experiment, qualitative
+    escape-room studies, and theory of curiosity as a gap in knowledge; the
+    hidden rules and the use of chance are one designer's argument, and the
+    evidence on chance is split: [[concepts/curiosity]],
+    [[concepts/uncertainty]])
 
 12. **Design several solutions, then welcome the ones you did not plan.**
     Author two or three routes keyed to different ideas, each with a real cost,

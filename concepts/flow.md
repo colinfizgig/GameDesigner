@@ -6,9 +6,9 @@ domains: [motivation, aesthetics, evaluation]
 feeds: [handbook, instruments]
 evidence: mixed
 tags: [flow, csikszentmihalyi, challenge-skill-balance, absorption, gameflow, geq, enjoyment, immersion, inverted-u, competence-progress]
-sources: ["[[sources/sweetser-wyeth-2005-gameflow]]", "[[sources/caroux-pujol-2023-meta-analysis-design-choices]]", "[[sources/lu-2026-narrative-and-sdt]]", "[[sources/knaving-bjork-designing-for-fun]]", "[[sources/law-2018-geq-systematic-review]]", "[[sources/jennett-2008-immersion]]", "[[sources/chiu-2022-real-life-escape-room]]", "[[sources/wiemker-elumir-clare-2015-escape-room-games]]", "[[sources/oudeyer-kaplan-2007-typology-intrinsic-motivation]]", "[[sources/lomas-2013-optimizing-challenge-educational-game]]", "[[sources/lomas-2017-is-difficulty-overrated]]", "[[sources/ten-2021-humans-monitor-learning-progress]]"]
+sources: ["[[sources/costikyan-2013-uncertainty-in-games]]", "[[sources/sweetser-wyeth-2005-gameflow]]", "[[sources/caroux-pujol-2023-meta-analysis-design-choices]]", "[[sources/lu-2026-narrative-and-sdt]]", "[[sources/knaving-bjork-designing-for-fun]]", "[[sources/law-2018-geq-systematic-review]]", "[[sources/jennett-2008-immersion]]", "[[sources/chiu-2022-real-life-escape-room]]", "[[sources/wiemker-elumir-clare-2015-escape-room-games]]", "[[sources/oudeyer-kaplan-2007-typology-intrinsic-motivation]]", "[[sources/lomas-2013-optimizing-challenge-educational-game]]", "[[sources/lomas-2017-is-difficulty-overrated]]", "[[sources/ten-2021-humans-monitor-learning-progress]]"]
 created: 2026-10-08
-updated: 2026-10-27
+updated: 2026-10-28
 ---
 
 # Flow
@@ -88,8 +88,22 @@ Csikszentmihalyi (1990, as cited); carried into game evaluation by GameFlow
 - [T] Immersion overlaps with flow but is distinct: graded, moment-to-moment,
   and possible without a challenge-skill balance
   ([[sources/jennett-2008-immersion|Jennett et al. 2008]], pp. 5–7, 32).
+- [P] Many games gain from breaking flow on purpose: a new puzzle jolts the
+  player into working out what to do, and a strategy game's best moments
+  include the one where a plan collapses and the player must stop and rethink
+  ([[sources/costikyan-2013-uncertainty-in-games|Costikyan 2013]], pp. 25–26,
+  62). Players who want to stay swept up, by contrast, resist being halted to
+  think (p. 91).
 
 ## Contradictions
+
+> [!contradiction] Sustain flow, or break it?
+> GameFlow treats flow as the target of game enjoyment (Sweetser & Wyeth 2005,
+> pp. 1–3). Costikyan argues the designer should sometimes break it, and that
+> puzzle and strategy play are made of such breaks (2013, pp. 25–26). The
+> claims meet if flow is a property of stretches, not of whole games [S]:
+> absorption within a stretch, a deliberate jolt between them. See
+> [[concepts/uncertainty]].
 
 > [!contradiction] Knaving & Björk on flow
 > The paper argues that formalising play into rules and goals (ludus) makes
@@ -150,6 +164,8 @@ Csikszentmihalyi (1990, as cited); carried into game evaluation by GameFlow
 - Remove interruptions that serve bookkeeping rather than play.
 - Do not aim every beat at absorption; let reflective, quiet or unsettling
   stretches be what they are.
+- Between absorbing stretches, place a deliberate jolt: a new kind of problem,
+  or a turn that undoes the plan, so the player stops and thinks.
 - Keep the means of acting direct, so attention goes to the decision.
 - Let the player choose to step up the demand rather than imposing it; a
   harder stretch the player picked absorbs, one handed to them can push them

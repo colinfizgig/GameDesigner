@@ -2,7 +2,7 @@
 title: The weird
 type: handbook
 status: draft
-compiled_from: ["[[concepts/the-fantastic-and-hesitation]]", "[[concepts/held-open-ambiguity]]", "[[concepts/the-eerie-and-the-weird]]", "[[concepts/dread-and-withholding]]", "[[concepts/monster-reveal]]", "[[concepts/cosmic-horror]]", "[[concepts/sanity-and-unreliable-perception]]", "[[concepts/suspense]]", "[[concepts/over-explanation]]", "[[concepts/over-resolution]]", "[[concepts/the-reveal-and-explained-mode]]", "[[studio/weird-tales-consultants]]"]
+compiled_from: ["[[concepts/the-fantastic-and-hesitation]]", "[[concepts/held-open-ambiguity]]", "[[concepts/the-eerie-and-the-weird]]", "[[concepts/dread-and-withholding]]", "[[concepts/monster-reveal]]", "[[concepts/cosmic-horror]]", "[[concepts/sanity-and-unreliable-perception]]", "[[concepts/suspense]]", "[[concepts/over-explanation]]", "[[concepts/over-resolution]]", "[[concepts/the-reveal-and-explained-mode]]", "[[studio/weird-tales-consultants]]", "[[concepts/cozy-space]]"]
 created: 2026-10-08
 updated: 2026-10-28
 ---
@@ -129,9 +129,16 @@ practice says which it rests on.
     leave its centre empty. Guard empty places from conveniences that would
     shrink them, and give them a rich surface so the emptiness reads as
     chosen. Give a strange thing with habits an ecology, so the player
-    learns its patterns without learning its nature. (theory, Fisher known
-    secondhand; emptiness rests on one studio's account; the ecology is our
-    guess: [[concepts/the-eerie-and-the-weird]])
+    learns its patterns without learning its nature. A place the player
+    learns by heart loses its menace and turns homely, so keep the places
+    meant to unsettle partly unlearned, and keep one place warm, lit and
+    inhabited as the contrast the unease is felt against. To turn a homely
+    place strange, keep its comforts and take out its people and its
+    purpose. (theory, Fisher known secondhand; emptiness rests on one
+    studio's account; the ecology is our guess; familiarity draining the
+    uncanny is theory, and the warm contrast place our proposal:
+    [[concepts/the-eerie-and-the-weird]], [[concepts/cozy-space]],
+    [[handbook/places-to-rest]])
 
 12. **Make perception unreliable with care.** Establish early that eyes and
     records can be wrong. Make each false event one a sane person might also
@@ -182,6 +189,9 @@ practice says which it rests on.
 - **An open centre, or a world that answers.** The held tradition keeps the
   big question open; curiosity theory says gaps that never close drive
   players off. Small questions that resolve bridge the two.
+- **Familiar as home, or familiar as spent dread.** The learning that lets
+  a player read a world drains its menace and makes it homely. Decide per
+  place which it is for.
 - **Withholding as dread, or as penalty.** Games usually withhold story from
   players who fail to investigate. Decide which one the player is feeling.
 

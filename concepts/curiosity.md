@@ -6,9 +6,9 @@ domains: [motivation, aesthetics, structure, narrative]
 feeds: [handbook, instruments]
 evidence: mixed
 tags: [curiosity, easy-fun, wonder, mystery, uncertainty, reducible-uncertainty, information-gap, learning-progress, exploration, search, pattern, novelty, playtime]
-sources: ["[[sources/kao-2024-juicy-feedback-motivation]]", "[[sources/lazzaro-2004-why-we-play-games]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/chiu-2022-real-life-escape-room]]", "[[sources/elumir-2018-2019-escape-room-puzzle-design]]", "[[sources/abeele-2020-player-experience-inventory]]", "[[sources/loewenstein-1994-psychology-of-curiosity]]", "[[sources/oudeyer-kaplan-2007-typology-intrinsic-motivation]]", "[[sources/oudeyer-2018-computational-theories-curiosity]]", "[[sources/gottlieb-oudeyer-2018-active-sampling-curiosity]]", "[[sources/schmidhuber-2010-formal-theory-creativity-fun]]", "[[sources/ten-2021-humans-monitor-learning-progress]]"]
+sources: ["[[sources/costikyan-2013-uncertainty-in-games]]", "[[sources/kao-2024-juicy-feedback-motivation]]", "[[sources/lazzaro-2004-why-we-play-games]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/chiu-2022-real-life-escape-room]]", "[[sources/elumir-2018-2019-escape-room-puzzle-design]]", "[[sources/abeele-2020-player-experience-inventory]]", "[[sources/loewenstein-1994-psychology-of-curiosity]]", "[[sources/oudeyer-kaplan-2007-typology-intrinsic-motivation]]", "[[sources/oudeyer-2018-computational-theories-curiosity]]", "[[sources/gottlieb-oudeyer-2018-active-sampling-curiosity]]", "[[sources/schmidhuber-2010-formal-theory-creativity-fun]]", "[[sources/ten-2021-humans-monitor-learning-progress]]"]
 created: 2026-10-26
-updated: 2026-10-27
+updated: 2026-10-28
 ---
 
 # Curiosity
@@ -68,6 +68,13 @@ consequences ([[sources/abeele-2020-player-experience-inventory|Abeele et al.
   items are over-hidden; give a sense of the target and confirm finds
   ([[sources/elumir-2018-2019-escape-room-puzzle-design|Elumir 2019]],
   "identify gates").
+- [P] Hidden information drives two searches: through a world whose contents
+  are unknown, and through a system's own rules, as when crafting recipes or
+  an item's effect must be found by trying; the second is exploration of the
+  rules rather than of space
+  ([[sources/costikyan-2013-uncertainty-in-games|Costikyan 2013]], pp. 92–93).
+  Goals whose rewards and unlocks are hidden pull players on even when the
+  rewards are small (pp. 53–54).
 
 ### The information gap and learning progress (added 2026-10-27)
 
@@ -115,6 +122,13 @@ consequences ([[sources/abeele-2020-player-experience-inventory|Abeele et al.
 > on theory: the purely random is as boring as the fully known
 > ([[sources/schmidhuber-2010-formal-theory-creativity-fun|Schmidhuber 2010]],
 > s. IV-A).
+
+> [!contradiction] Random variety
+> Kao et al. found random variety in feedback added no curiosity (p. 9).
+> Costikyan credits randomly generated encounters with keeping Rogue-likes
+> surprising after hundreds of plays (2013, pp. 48–49). Kao et al. varied
+> feedback; Costikyan's chance changes the situation the player must deal
+> with. Full discussion on [[concepts/uncertainty]].
 
 > [!contradiction] A gap, or a slope?
 > Loewenstein locates curiosity in a single salient question

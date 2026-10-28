@@ -2,9 +2,9 @@
 title: Motivation and play
 type: handbook
 status: draft
-compiled_from: ["[[frameworks/mda]]", "[[frameworks/pens-and-sdt-in-games]]", "[[frameworks/lazzaro-four-keys]]", "[[concepts/aesthetics-of-play]]", "[[concepts/fun]]", "[[concepts/curiosity]]", "[[concepts/basic-psychological-needs]]", "[[concepts/intrinsic-motivation]]", "[[concepts/autonomy-support]]", "[[concepts/competence-and-mastery]]", "[[concepts/relatedness]]", "[[concepts/rewarding-altruism]]", "[[concepts/flow]]", "[[concepts/challenge-and-difficulty]]", "[[concepts/rewards-and-reinforcement]]", "[[concepts/feedback-and-legibility]]", "[[concepts/game-feel-and-juice]]", "[[concepts/controls-and-input]]", "[[concepts/gamefulness-and-playfulness]]", "[[concepts/paidia-and-ludus]]", "[[concepts/proxy-scoring-and-gaming-the-system]]", "[[concepts/social-play]]", "[[concepts/audio-and-music]]", "[[concepts/prediction-and-surprise]]", "[[concepts/learning-progress]]", "[[concepts/rule-ladders]]", "[[sources/kao-2024-juicy-feedback-motivation]]", "[[sources/lazzaro-2004-why-we-play-games]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/chiu-2022-real-life-escape-room]]", "[[sources/swink-2007-game-feel]]", "[[sources/deci-koestner-ryan-1999-rewards-meta-analysis]]", "[[sources/lomas-2013-optimizing-challenge-educational-game]]", "[[sources/lomas-2017-is-difficulty-overrated]]", "[[sources/ten-2021-humans-monitor-learning-progress]]"]
+compiled_from: ["[[frameworks/mda]]", "[[frameworks/pens-and-sdt-in-games]]", "[[frameworks/lazzaro-four-keys]]", "[[concepts/aesthetics-of-play]]", "[[concepts/fun]]", "[[concepts/curiosity]]", "[[concepts/basic-psychological-needs]]", "[[concepts/intrinsic-motivation]]", "[[concepts/autonomy-support]]", "[[concepts/competence-and-mastery]]", "[[concepts/relatedness]]", "[[concepts/rewarding-altruism]]", "[[concepts/flow]]", "[[concepts/challenge-and-difficulty]]", "[[concepts/rewards-and-reinforcement]]", "[[concepts/feedback-and-legibility]]", "[[concepts/game-feel-and-juice]]", "[[concepts/controls-and-input]]", "[[concepts/gamefulness-and-playfulness]]", "[[concepts/paidia-and-ludus]]", "[[concepts/proxy-scoring-and-gaming-the-system]]", "[[concepts/social-play]]", "[[concepts/audio-and-music]]", "[[concepts/prediction-and-surprise]]", "[[concepts/learning-progress]]", "[[concepts/rule-ladders]]", "[[concepts/comfort-and-recovery-play]]", "[[concepts/low-stakes-and-no-fail-design]]", "[[concepts/ritual-and-daily-rhythm]]", "[[concepts/care-and-tending]]", "[[concepts/uncertainty]]", "[[sources/kao-2024-juicy-feedback-motivation]]", "[[sources/lazzaro-2004-why-we-play-games]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/chiu-2022-real-life-escape-room]]", "[[sources/swink-2007-game-feel]]", "[[sources/deci-koestner-ryan-1999-rewards-meta-analysis]]", "[[sources/lomas-2013-optimizing-challenge-educational-game]]", "[[sources/lomas-2017-is-difficulty-overrated]]", "[[sources/ten-2021-humans-monitor-learning-progress]]"]
 created: 2026-10-08
-updated: 2026-10-27
+updated: 2026-10-28
 ---
 
 # Motivation and play
@@ -45,15 +45,22 @@ weak ones loosely.
    of them answer. Keep small questions closing quickly beside the large one
    that may stay open. Plan some answers that settle several questions at
    once, and have the next question showing before the current one closes,
-   since an answer spends the pull that led to it. Build interest from
-   uncertainty the player can learn their way out of, not from chance, whose
-   range is soon known. Give searchers a sense of what they are looking for,
-   and mark each find.
+   since an answer spends the pull that led to it. Hide rules as well as
+   places: what combines, what a thing does, found by trying; and let what a
+   goal opens stay out of sight until it is reached, which pulls even when
+   the prize is small. Build interest from uncertainty the player can learn
+   their way out of, not from chance, whose range is soon known; where
+   chance is used, let it hand the player a new situation to answer rather
+   than decorate or decide. Give searchers a sense of what they are looking
+   for, and mark each find.
    (one large pre-registered experiment, in an action game: curiosity
    predicted enjoyment most strongly and was the only thing that predicted
-   choosing to play on; the question-shaped account and answers that close
-   several questions are Loewenstein's theory, untested in games; the rest
-   is qualitative fieldwork and practice: [[concepts/curiosity]],
+   choosing to play on, and random variety in feedback added none; the
+   question-shaped account and answers that close several questions are
+   Loewenstein's theory, untested in games; hidden rules, hidden unlocks
+   and chance that changes the situation are one designer's argument from
+   worked games; the rest is qualitative fieldwork and practice:
+   [[concepts/curiosity]], [[concepts/uncertainty]],
    [[concepts/fun]], [[frameworks/lazzaro-four-keys]])
 
 3. **Know what the player expects at each verdict.** Before a solve, a reveal
@@ -157,23 +164,29 @@ weak ones loosely.
    should absorb, keep near goals clear and answer actions promptly, and let
    the player step the demand up rather than imposing it: a harder stretch
    the player chose absorbs, one handed to them can push them away. Let
-   reflective or unsettling stretches be something else. Where play is
-   search, absorption is in the place, so give the place enough to hold
+   reflective or unsettling stretches be something else. Between absorbing
+   stretches, place a deliberate jolt: a new kind of problem, or a turn that
+   undoes the player's plan, so they stop and think; put it at a seam, since
+   a player swept up in a stretch resists being halted inside it. Where play
+   is search, absorption is in the place, so give the place enough to hold
    attention. Cut padding before raising demand. Tune any deadline so that
    most players barely make it. Losing can still be a good time when the
    attempt itself was rich, so design the failed run as carefully as the
    won one, and know that a room tuned too hard drags down mood and the
    sense of being capable. Follow a hard stretch with a calm one; relief is
-   a pleasure in its own right. Give any adaptive system a reason such as
+   a pleasure in its own right. Decide what the player can never lose, and
+   offer difficulty and assistance settings without comment. Give any adaptive system a reason such as
    access, not enjoyment; a difficulty the player picks is a different
    matter, and worth offering.
    (theory plus the pooled nulls, which include adaptive versus fixed
    difficulty; chosen over imposed challenge rests on one experiment, read
    only in summary, with children in an educational game; losing well and
    the over-hard room come from one confounded field study of a real escape
-   room; deadlines and padding are practitioner advice:
+   room; deadlines and padding are practitioner advice, and the jolt is one
+   designer's argument from puzzle and strategy games:
    [[concepts/flow]], [[concepts/challenge-and-difficulty]],
-   [[frameworks/lazzaro-four-keys]], [[concepts/fun]])
+   [[frameworks/lazzaro-four-keys]], [[concepts/fun]],
+   [[concepts/low-stakes-and-no-fail-design]])
 
 10. **Make relatedness out of characters who answer.** Give key characters
     their own state (trust, hurt, knowledge) that changes how they speak and
@@ -183,11 +196,16 @@ weak ones loosely.
     shared private information and goals hard to reach alone, show rival
     standing, and say what the other people add; keep teams small (three to
     six) and mix kinds of challenge so each player has something to be good
-    at. (strong in multiplayer surveys; groups showing more emotion than solo
-    players and pride in the helped come from qualitative fieldwork; team
-    size from educational escape-room studies; single-player relatedness
-    rests on one cited study and theory: [[concepts/relatedness]],
-    [[concepts/social-play]], [[concepts/rewarding-altruism]])
+    at. In a solo piece, let warmth come from the world: people with their
+    own lives who notice what the player did, give as well as receive, and
+    are glad when the player comes back. (strong in multiplayer surveys;
+    groups showing more emotion than solo players and pride in the helped
+    come from qualitative fieldwork; team size from educational escape-room
+    studies; single-player relatedness rests on one cited study and theory;
+    warmth from the world is designers' practice, with one fan survey in
+    which cozy players ranked company lowest of their motives:
+    [[concepts/relatedness]], [[concepts/social-play]],
+    [[concepts/rewarding-altruism]], [[concepts/care-and-tending]])
 
 11. **Make the activity worth doing, then let rewards inform.** Prefer
     rewards that change the player's situation (a place, option, fact or
@@ -236,10 +254,32 @@ weak ones loosely.
     [[concepts/gamefulness-and-playfulness]], [[concepts/paidia-and-ludus]])
 
 15. **Plan sound and cadence from the start.** Give music and sound a job
-    (mood, pacing, forewarning); in text, give the prose rhythm and let the
-    protagonist hear. Sound lifts good play; it does not rescue weak play.
+    (mood, pacing, forewarning, calm); in text, give the prose rhythm and let
+    the protagonist hear. For calm, keep sound soft and free of sudden
+    intrusions, and let it follow the hand, louder as the player handles
+    things faster. Sound lifts good play; it does not rescue weak play.
     (the one pooled presentation effect, small; transfer to text and the
-    table is untested: [[concepts/audio-and-music]])
+    table is untested; the calm and the handling sounds are designers'
+    practice: [[concepts/audio-and-music]], [[concepts/game-feel-and-juice]])
+
+16. **When play is for rest, design for the quality of an hour.** How long
+    people play barely matters to how they feel; whether play meets their
+    needs, and whether they feel pushed to it, does. Give a resting player
+    a task that is absorbing rather than empty: something easy to meet that
+    they can still get good at, and can see themselves getting good at. Let
+    the world wait on a player who has stopped, protect what can never be
+    lost, and confirm that something is finished without rating the
+    player's taste. Make it easy to stop with nothing lost, and never press
+    the player to return: no charge for absence and no reminders, only a
+    world that has something new and is glad to see them. Let the player
+    set the intensity, from soothing to demanding; light and sound can carry
+    the calm on their own. (logged play linked to surveys for the quality
+    over the hours; one laboratory study for felt competence as what lifts
+    mood; that some absorbing demand repairs mood better than none is known
+    from abstracts only; the rest is designers' practice:
+    [[concepts/comfort-and-recovery-play]],
+    [[concepts/low-stakes-and-no-fail-design]],
+    [[concepts/ritual-and-daily-rhythm]])
 
 ## Tensions to hold
 
@@ -265,10 +305,24 @@ weak ones loosely.
   relief and company have no place in a pure learning account, and plain
   success holds players in a way it does not predict. Design for several
   kinds, and let the learning account explain why any one of them wears out.
+- **Absorb or jolt.** One tradition treats unbroken absorption as the aim of
+  play; another holds that puzzle and strategy play are made of the moments
+  that break it, when a plan fails or a new problem appears. Treat
+  absorption as a property of stretches: hold it within one, and break it on
+  purpose between them. ([[concepts/flow]])
+- **Chance as noise or as a new problem.** In one large experiment, random
+  variety added no curiosity; a designer credits chance with keeping some
+  games fresh across hundreds of plays. The first varied the dressing, the
+  second the situation. Use chance, if at all, to set the player something
+  new to answer. ([[concepts/curiosity]], [[concepts/uncertainty]])
 - **Frustrating a need on purpose.** Tragedy and cosmic horror deny the
   character what the player wants. Whether repaying the player in
   completion and understanding keeps them motivated is untested; the
   direction decides how far to go.
+- **Soft or absorbing.** Comfort play is usually described as low in
+  demand; the mood and need studies favour some absorbing demand and a felt
+  sense of getting better. Make resting tasks easy to meet and still worth
+  attention. ([[concepts/comfort-and-recovery-play]])
 - **Toy or contest; shown or felt state.** Per-project choices, set by the
   target experiences.
 
@@ -288,5 +342,7 @@ weak ones loosely.
 - Should state be visible to the player or only felt through the fiction?
   How loud should success be?
 - Will there be music or sound, or must the prose carry it?
+- Is any of the piece for rest? What can the player never lose, and how
+  should a returning player be met?
 - For multiplayer work: competitive, cooperative or both, and how many at
   the table? For solo work: whom does the player get to help?

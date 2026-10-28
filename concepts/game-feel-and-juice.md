@@ -6,9 +6,9 @@ domains: [mechanics, aesthetics, motivation, evaluation]
 feeds: [handbook, instruments]
 evidence: mixed
 tags: [game-feel, juice, juiciness, polish, tuning, streamlining, amplification, success-dependent-feedback, outcome-binding, screen-shake, hit-stop, coyote-time, moment-to-moment]
-sources: ["[[sources/swink-2007-game-feel]]", "[[sources/pichlmair-johansen-2022-designing-game-feel]]", "[[sources/kao-2024-juicy-feedback-motivation]]", "[[sources/caroux-pujol-2023-meta-analysis-design-choices]]", "[[sources/elumir-2018-2019-escape-room-puzzle-design]]", "[[sources/veldkamp-2020-escape-education]]"]
+sources: ["[[sources/swink-2007-game-feel]]", "[[sources/pichlmair-johansen-2022-designing-game-feel]]", "[[sources/kao-2024-juicy-feedback-motivation]]", "[[sources/caroux-pujol-2023-meta-analysis-design-choices]]", "[[sources/elumir-2018-2019-escape-room-puzzle-design]]", "[[sources/veldkamp-2020-escape-education]]", "[[sources/couture-2022-dawson-unpacking]]"]
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-10-28
 ---
 
 # Game feel and juice
@@ -96,6 +96,14 @@ followed: Hicks et al.'s frameworks (2018, 2019), Juul & Begy (2016), Kao
   objects (weight, resistance, a mechanism's travel and click) and in the
   world's answer when a puzzle resolves. Kao et al. name turn-based and puzzle
   games as untested (p. 14).
+- [P, second-hand] In a calm game about unpacking a home, sound follows the
+  hand: pick-up sounds are short because the pick-up is instant, handling
+  speed sets the loudness, the softer of two meeting materials sets the
+  sound, and a few hero objects have sounds of their own; tactile handling
+  and object sound carry the game's coziness in a medium without touch
+  ([[sources/couture-2022-dawson-unpacking|Couture 2022]], citing Kerr 2022
+  on van Dyck's GDC 2022 talk). Practitioner support for the extension
+  above, and for quiet feel in play that is not about success.
 
 > [!contradiction] Is acting itself the pleasure, or succeeding?
 > The effectance view (Klimmt; Gray et al.) holds that seeing the world respond
@@ -124,7 +132,8 @@ followed: Hicks et al.'s frameworks (2018, 2019), Juul & Begy (2016), Kao
 [[concepts/competence-and-mastery]] · [[concepts/curiosity]] ·
 [[concepts/player-intention]] · [[concepts/core-toy-first]] ·
 [[concepts/audio-and-music]] · [[concepts/agency]] ·
-[[concepts/annoyance-and-friction]] · [[concepts/fun]]
+[[concepts/annoyance-and-friction]] · [[concepts/fun]] ·
+[[concepts/cozy-games]]
 
 ## Use
 

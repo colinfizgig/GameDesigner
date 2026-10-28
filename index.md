@@ -30,6 +30,7 @@ regenerates the catalogue from page frontmatter on every ingest.
 | designing a card, board or systems game | [[handbook/systems-and-rules]] |
 | writing a weird tale as a game | [[handbook/the-weird]] |
 | designing puzzles, portals and the spaces around them | [[handbook/puzzles-and-spaces]] |
+| building refuges, resting places and homes | [[handbook/places-to-rest]] |
 | building a mystery with an explained Why | [[handbook/mystery-and-lore]] |
 | iterating and deciding a pass is done | [[handbook/process-and-iteration]] |
 
@@ -46,7 +47,7 @@ regenerates the catalogue from page frontmatter on every ingest.
 
 | Section | Pages | Catalogue |
 |---|---|---|
-| Handbook — the Author's grounding (author-facing) | 13 | [[index/handbook]] |
+| Handbook — the Author's grounding (author-facing) | 14 | [[index/handbook]] |
 | Author Studio — skins | 19 | [[index/authoring-skins]] |
 | Author Studio — stages | 8 | [[index/authoring-stages]] |
 | Author Studio — engine profiles | 1 | [[index/authoring-engines]] |
@@ -58,7 +59,7 @@ regenerates the catalogue from page frontmatter on every ingest.
 | Plans and hand-offs | 3 | [[index/outputs]] |
 | Synthesis | 10 | [[index/synthesis]] |
 | Concepts | 163 | [[index/concepts]] |
-| Frameworks | 21 | [[index/frameworks]] |
+| Frameworks | 22 | [[index/frameworks]] |
 | Studio (Ships of Thespis, read-only mirror) | 7 | [[index/studio]] |
-| Sources | 264 | [[index/sources]] |
+| Sources | 266 | [[index/sources]] |
 | Literature (people and bodies of work) | 85 | [[index/lit]] |

@@ -92,16 +92,24 @@ explained mode; for questions the brief holds open, see [[handbook/the-weird]].
    [[concepts/characters-as-rule-systems]])
 
 8. **Play fair, and keep the promises.** Every fact the answer needs reaches
-   the player before the answer does, on every path that reaches it. Resolve
-   nothing with an agent or law the player has not met; a weird answer stays
-   fair if its law was seen working first. Write down the game's promises
-   (one answer, nothing random, who may lie), decide which the player is
-   told, and keep them absolutely, announcing any exception as a new rule
-   before it matters. The world may mislead (a wrong sign, a cover story);
-   the narration, interface and confirmation stay truthful. Re-read the game
-   from the ending: each early oddity should now make sense, or be declared
-   a held question. (detective-fiction doctrine and logic-puzzle practice;
-   the weird extension and the contract framing are ours:
+   the player before the answer does, on every path that reaches it. Put the
+   evidence itself in front of them, in a form they can inspect, and let its
+   meaning be the thing they may miss. Resolve nothing with an agent or law
+   the player has not met; a weird answer stays fair if its law was seen
+   working first. Prepare any improbable device (a double, a disguise, a
+   hidden way) before the answer leans on it, and keep it plausible where it
+   sits. Let investigation close the case: a hunch may open a line, and only
+   what the player then confirms settles it. Make the answer's agent someone
+   the player has watched from outside; a companion who reasons aloud shares
+   every thought and stays a step behind the player. Write down the game's
+   promises (one answer, nothing random, who may lie), decide which the
+   player is told, and keep them absolutely, announcing any exception as a
+   new rule before it matters. The world may mislead (a wrong sign, a cover
+   story); the narration, interface and confirmation stay truthful. Re-read
+   the game from the ending: each early oddity should now make sense, or be
+   declared a held question. (detective-fiction doctrine, in Van Dine's and
+   Knox's rules; logic-puzzle practice; the weird extension and the contract
+   framing are ours:
    [[concepts/mystery-structure-and-clue-economy]],
    [[concepts/the-makers-contract]])
 
@@ -144,11 +152,15 @@ explained mode; for questions the brief holds open, see [[handbook/the-weird]].
     familiar, realistic place and change one thing: remove what belongs, move
     a thing where it does not belong, repeat it, scale it wrong, empty a
     public place, leave one trace in a private one, or hide what a thing is
-    for. Keep rendering near-real, and alternate familiar stretches with
-    sharp deviations. Give every out-of-place thing a hidden reason the
-    reveal restores. (evidence from ratings of still images for the
-    deviations; whether restored purpose lands as awe or deflation is
-    untested: [[concepts/liminal-spaces]])
+    for. Keep the cues of a familiar, enclosed place and take away the signs
+    of living in it: people, purpose, personal things. Keep rendering
+    near-real, and alternate familiar stretches with sharp deviations; the
+    strangeness wears off as the player learns a place, so spend it where
+    they arrive. Give every out-of-place thing a hidden reason the reveal
+    restores. (evidence from ratings of still images for the deviations; the
+    lived cues and the wearing off are speculation from theory of the
+    uncanny; whether restored purpose lands as awe or deflation is untested:
+    [[concepts/liminal-spaces]])
 
 13. **Use mid-century design as a vocabulary.** Before building, list the
     forms the world draws on (Googie upswept roofs, starbursts, neon script,
@@ -177,6 +189,17 @@ explained mode; for questions the brief holds open, see [[handbook/the-weird]].
   placed helps the honest solver and hands the genre-literate one a
   shortcut: the one detail nothing else explains. A learnable register for
   texture keeps the shortcut small.
+- **Cut the strange device, or prepare it.** One fair-play tradition bars
+  doubles and look-alikes outright; another allows them once the player has
+  been readied. This page prepares, as it does for a weird law: a device
+  taught before it matters is a mechanic, not a cheat. Both traditions bar a
+  supernatural answer as such; the weird extension holds only because the
+  law is seen working first.
+- **The player as the cause.** Fair play keeps the answer out of any mind
+  the player has followed, and the player character is followed most of
+  all. An identity turn aimed at the player stays fair only if the player
+  was never shown that mind knowing the answer, and its clues were in view
+  like any other. ([[concepts/twist-endings]])
 - **Free order or a climactic reveal.** The brief's structure decides how many
   threads the final synthesis needs.
 - **Unease kept or relieved.** The reveal restores purpose, and lost purpose
@@ -195,7 +218,8 @@ explained mode; for questions the brief holds open, see [[handbook/the-weird]].
 
 - What is the Why, as one law, and which questions does it answer?
 - Which questions are explained, which held, and where may each answer land?
-- Is there a twist, and of what shape?
+- Is there a twist, and of what shape? Could the answer lie with the player
+  character, or with anyone whose thoughts the player shares?
 - What should the ending feel like?
 - Which surface story should the player expect at first, and which
   expectations do we deliver, defer or turn?

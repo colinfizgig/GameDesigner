@@ -6,7 +6,7 @@ domains: [weird, narrative, structure, evaluation]
 operationalises: ["[[concepts/held-open-ambiguity]]", "[[concepts/over-resolution]]", "[[concepts/over-explanation]]", "[[concepts/pacing-and-intensity]]", "[[concepts/suspense]]", "[[concepts/the-fantastic-and-hesitation]]", "[[concepts/monster-reveal]]", "[[concepts/dread-and-withholding]]", "[[concepts/false-choice]]"]
 studio_status: partial
 tags: [D5, ambiguity-ledger, promise-ledger, pacing-ledger, B7, resolve, leak-detectors, two-reading-audit, declared-vs-felt, intensity-graph, C3w]
-sources: ["[[sources/todorov-1975-the-fantastic]]", "[[sources/fisher-2016-the-weird-and-the-eerie]]", "[[sources/james-1929-some-remarks-on-ghost-stories]]", "[[sources/lovecraft-1927-supernatural-horror-in-literature]]", "[[sources/haahr-2023-lovecraftian-horror-story-driven-games]]", "[[sources/delatorre-2018-uncertainty-in-suspense]]", "[[sources/huang-2026-narra-gym]]", "[[sources/chakrabarty-2024-art-or-artifice]]", "[[sources/gerrig-bernardo-1994-readers-as-problem-solvers]]", "[[sources/perron-2012-silent-hill-terror-engine]]", "[[sources/andersen-2020-playing-with-fear]]", "[[sources/level-design-book]]", "[[sources/stang-2019-this-action-will-have-consequences]]", "[[sources/fein-2025-litbench]]", "[[sources/johnson-rosenbaum-2015-spoiler-alert]]", "[[sources/brookes-rosenbaum-ellithorpe-2024-spoilers-self-protection]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/kao-2024-juicy-feedback-motivation]]", "[[sources/weissenberger-2004-postal-2-review]]", "[[sources/ashwell-2015-standard-patterns]]", "[[sources/krzywinska-2002-hands-on-horror]]"]
+sources: ["[[sources/todorov-1975-the-fantastic]]", "[[sources/fisher-2016-the-weird-and-the-eerie]]", "[[sources/james-1929-some-remarks-on-ghost-stories]]", "[[sources/lovecraft-1927-supernatural-horror-in-literature]]", "[[sources/haahr-2023-lovecraftian-horror-story-driven-games]]", "[[sources/delatorre-2018-uncertainty-in-suspense]]", "[[sources/huang-2026-narra-gym]]", "[[sources/chakrabarty-2024-art-or-artifice]]", "[[sources/gerrig-bernardo-1994-readers-as-problem-solvers]]", "[[sources/perron-2012-silent-hill-terror-engine]]", "[[sources/andersen-2020-playing-with-fear]]", "[[sources/level-design-book]]", "[[sources/stang-2019-this-action-will-have-consequences]]", "[[sources/fein-2025-litbench]]", "[[sources/johnson-rosenbaum-2015-spoiler-alert]]", "[[sources/brookes-rosenbaum-ellithorpe-2024-spoilers-self-protection]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/kao-2024-juicy-feedback-motivation]]", "[[sources/weissenberger-2004-postal-2-review]]", "[[sources/ashwell-2015-standard-patterns]]", "[[sources/krzywinska-2002-hands-on-horror]]", "[[sources/costikyan-2013-uncertainty-in-games]]"]
 compiled_from: ["[[concepts/held-open-ambiguity]]", "[[concepts/over-resolution]]", "[[concepts/over-explanation]]", "[[concepts/pacing-and-intensity]]", "[[concepts/suspense]]", "[[concepts/the-fantastic-and-hesitation]]", "[[concepts/monster-reveal]]", "[[concepts/dread-and-withholding]]", "[[concepts/false-choice]]", "[[studio/studio-mode-architecture]]", "[[studio/open-decisions-and-next-steps]]", "[[studio/lessons-from-the-witness-loop]]", "[[concepts/curiosity]]", "[[concepts/the-eerie-and-the-weird]]"]
 created: 2026-10-08
 updated: 2026-10-28
@@ -99,7 +99,11 @@ Cheap, deterministic first; their job is to send units to the judge
 - **Small-question supply**, at the same checkpoints: the open questions the
   reader can state, and how many closed since the last. A held question with
   no closable ones around it risks reading as noise (Koster; Kao et al. [T];
-  our reconciliation [S]; [[concepts/curiosity]]).
+  our reconciliation [S]; [[concepts/curiosity]]). Tag each question by what
+  it is about, the story and world or the workings of the game itself (what
+  an item or action does, a rule found by trying), and count the two apart:
+  both are search that hidden information drives (Costikyan [P]), but only
+  the first bears on held questions.
 - **Spoiled re-test**: re-run with readers who know the endings; suspense
   should survive, if lowered, and the held question should still be held.
   Walkers told the endings are the forced case, which lowered suspense in

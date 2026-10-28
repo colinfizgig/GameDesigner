@@ -2,14 +2,14 @@
 title: Mechanics that tell
 type: handbook
 status: draft
-compiled_from: ["[[concepts/narrative-game-mechanics]]", "[[concepts/ludonarrative-fit]]", "[[concepts/embedded-vs-emergent-narrative]]", "[[concepts/environmental-storytelling]]", "[[concepts/mechanic-recontextualization]]", "[[concepts/character-and-companions]]", "[[concepts/player-character-identification]]", "[[concepts/parable-narratives]]", "[[concepts/narrative-persuasion-and-ethics]]", "[[frameworks/ludo-narrative-variable-model]]", "[[frameworks/mechanics-as-verbs]]", "[[concepts/characters-as-rule-systems]]", "[[concepts/procedural-rhetoric]]", "[[concepts/speculative-play]]", "[[concepts/novum-and-cognitive-estrangement]]", "[[concepts/world-consistency-and-secondary-belief]]"]
+compiled_from: ["[[concepts/narrative-game-mechanics]]", "[[concepts/ludonarrative-fit]]", "[[concepts/embedded-vs-emergent-narrative]]", "[[concepts/environmental-storytelling]]", "[[concepts/mechanic-recontextualization]]", "[[concepts/character-and-companions]]", "[[concepts/player-character-identification]]", "[[concepts/parable-narratives]]", "[[concepts/narrative-persuasion-and-ethics]]", "[[frameworks/ludo-narrative-variable-model]]", "[[frameworks/mechanics-as-verbs]]", "[[concepts/characters-as-rule-systems]]", "[[concepts/procedural-rhetoric]]", "[[concepts/speculative-play]]", "[[concepts/novum-and-cognitive-estrangement]]", "[[concepts/world-consistency-and-secondary-belief]]", "[[concepts/care-and-tending]]"]
 created: 2026-10-08
-updated: 2026-10-27
+updated: 2026-10-28
 ---
 
 # Mechanics that tell
 
-This page helps the Author make the options, rules and tracked state carry the story, instead of hanging story around a generic loop. It covers verbs, placed and produced events, characters, the protagonist's coherence, what consequences teach, and what the rules argue.
+This page helps the Author make the options, rules and tracked state carry the story, instead of hanging story around a generic loop. It covers verbs, placed and produced events, characters, the protagonist's coherence, what consequences teach, what the rules argue, and care as a verb.
 
 ## Practices
 
@@ -39,6 +39,8 @@ This page helps the Author make the options, rules and tracked state carry the s
 
 13. **Read the rules as an argument.** Write in plain sentences what the systems claim (what causes what, what pays, what costs), and check that Colin means those claims; where text and rewards disagree, players learn the rewards. Where the truth is contested, model the contest instead of quietly picking a side: show why outcomes happen, let the player change an assumption, give rival readings a voice. In a game about our real future, treat as right or wrong only predictions that follow from the world's own laws; for the future itself, reward the reasoning, the range imagined and the choice made. (theory after Bogost and Starr, contested in strength and untested as persuasion; the two kinds of prediction are our proposal: [[concepts/procedural-rhetoric]], [[concepts/speculative-play]], [[concepts/narrative-persuasion-and-ethics]])
 
+14. **Make care a verb whose effects show and stay.** Where the player looks after something (a garden, an animal, a house, a village, a person), make each act of attention change the tended thing visibly, and keep the change. Let one act of care feed the next, so tending is a web rather than a list of chores. Give the people the player cares for their own lives and moods; let them notice what was done and give back, and make gifts say something about giver and receiver rather than act as currency. Keep needs gentle: a tended thing can wait, and never suffers or leaves for being left. Decide what the care means: mastery, bringing something to flourish, or accompaniment, being there for what cannot be fixed; they tell different stories. (designers' practice and one cozy-games report; care turning to burden when it is required and punishing is that report's warning plus our reconciliation; mastery against accompaniment sets one close reading beside one designer's account: [[concepts/care-and-tending]], [[concepts/character-and-companions]])
+
 ## Tensions to hold
 
 **Characters first or mechanics first?** Aarseth reads characters as the strongest storytelling lever; Dubbelman says mechanics decide which stories players can have. Neither has player data. A relationship pitch puts first effort into companions; a pressure or systems pitch into verbs and rules.
@@ -51,6 +53,8 @@ This page helps the Author make the options, rules and tracked state carry the s
 
 **How much lost control?** Krzywinska treats designed loss of control as horror's core pleasure; Haahr treats it as a frustration risk. Both modulate rather than remove; the genre and the director decide how far.
 
+**Care as gift or care as burden?** The same tending is a comfort when it is offered and forgiving, and a duty when it is required and neglect is punished. Much of the cozy canon is built on care; its founding report lists needy companions and upkeep among what breaks comfort. Keep care voluntary, and let neglect be forgiven.
+
 **Fiction or fidelity?** When a game models a real practice, fitting the fiction and staying true to the practice can pull apart; the brief says which wins.
 
 ## Questions to ask the director
@@ -60,3 +64,4 @@ This page helps the Author make the options, rules and tracked state carry the s
 - Is the player's complicity a subject, so that dissonance may be staged?
 - How much of the protagonist is fixed, and how much is the player's to define?
 - Might someone who plays arrive already hurt by the subject?
+- If the player tends something, is the care mastery or accompaniment, and what may neglect cost?

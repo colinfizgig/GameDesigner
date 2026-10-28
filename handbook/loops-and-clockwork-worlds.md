@@ -2,7 +2,7 @@
 title: Loops and clockwork worlds
 type: handbook
 status: draft
-compiled_from: ["[[concepts/time-loops]]", "[[concepts/clockwork-worlds-and-schedules]]", "[[concepts/what-persists-across-a-loop]]", "[[concepts/layered-knowledge]]", "[[concepts/the-perfect-run]]", "[[concepts/trapped-spaces-and-wraparound]]", "[[concepts/knowledge-based-progression]]", "[[concepts/ability-and-knowledge-gates]]", "[[concepts/mystery-structure-and-clue-economy]]", "[[concepts/impossible-spaces]]", "[[concepts/curiosity]]", "[[concepts/held-open-ambiguity]]", "[[concepts/competence-and-mastery]]", "[[concepts/challenge-and-difficulty]]", "[[concepts/fun]]", "[[concepts/work-and-routine-as-play]]", "[[concepts/puzzle-design]]", "[[concepts/learning-progress]]", "[[concepts/rule-ladders]]", "[[concepts/characters-as-rule-systems]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/gilbert-1989-why-adventure-games-suck]]"]
+compiled_from: ["[[concepts/time-loops]]", "[[concepts/clockwork-worlds-and-schedules]]", "[[concepts/what-persists-across-a-loop]]", "[[concepts/layered-knowledge]]", "[[concepts/the-perfect-run]]", "[[concepts/trapped-spaces-and-wraparound]]", "[[concepts/knowledge-based-progression]]", "[[concepts/ability-and-knowledge-gates]]", "[[concepts/mystery-structure-and-clue-economy]]", "[[concepts/impossible-spaces]]", "[[concepts/curiosity]]", "[[concepts/held-open-ambiguity]]", "[[concepts/competence-and-mastery]]", "[[concepts/challenge-and-difficulty]]", "[[concepts/fun]]", "[[concepts/work-and-routine-as-play]]", "[[concepts/puzzle-design]]", "[[concepts/learning-progress]]", "[[concepts/rule-ladders]]", "[[concepts/characters-as-rule-systems]]", "[[concepts/ritual-and-daily-rhythm]]", "[[concepts/uncertainty]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/gilbert-1989-why-adventure-games-suck]]"]
 created: 2026-10-10
 updated: 2026-10-28
 ---
@@ -11,7 +11,8 @@ updated: 2026-10-28
 
 This page helps the Author design a day that repeats: a world on a
 timetable, a reset the player outlives, understanding that builds in layers,
-people the player learns to read, and a last day that uses all of it. Its
+people the player learns to read, a last day that uses all of it, and a
+day with a shape the player is glad to come back to. Its
 standing worry is the day that turns into a round of old actions with little
 new in it, and most practices below are ways to keep each pass alive. It
 extends [[handbook/mystery-and-lore]] and [[handbook/puzzles-and-spaces]] to
@@ -114,7 +115,9 @@ worlds that start again.
     large question the brief keeps open, or saves for the end, surround it
     with many small ones the player can settle in a single day by looking
     and acting: what is in the locked room, who meets whom at noon, why the
-    bell is late. Make each one a question the player could say aloud. Let
+    bell is late. Let some be about how the place's machinery works, found
+    by trying it, since hidden rules draw a search as surely as hidden rooms
+    do. Make each one a question the player could say aloud. Let
     each answer frame a sharper one, in view before the current one closes,
     since an answer spends the pull that led to it; let some answers settle
     several questions at once. Make
@@ -122,7 +125,8 @@ worlds that start again.
     chance, and mark each find when it happens. A world where nothing
     closes reads as noise; one where everything closes is spent. (one
     large experiment, two theories of curiosity, and design theory; the
-    balance is our reading: [[concepts/curiosity]],
+    search through rules is one designer's argument; the balance is our
+    reading: [[concepts/curiosity]],
     [[concepts/held-open-ambiguity]],
     [[concepts/mystery-structure-and-clue-economy]])
 
@@ -179,8 +183,12 @@ worlds that start again.
     opened way, a person who now helps. Have earlier days rehearse its
     parts, draw on every venue's lesson, and leave room to recover from a
     slip. This is the one day on which a fully learned pattern is wanted,
-    because it is performed rather than studied. (practice of *Deathloop*;
-    for long final days, our extrapolation: [[concepts/the-perfect-run]])
+    because it is performed rather than studied: knowing the day has spent
+    its questions, but doing it still asks for timing and nerve, so make the
+    last day ask for both. (practice of *Deathloop*; knowing and doing
+    counted apart is one designer's argument and our reconciliation; for
+    long final days, our extrapolation: [[concepts/the-perfect-run]],
+    [[concepts/uncertainty]])
 
 16. **Tell the player they are trapped with space.** Establish the place as
     ordinary. Give the player a reason to walk out, and let the way out
@@ -206,6 +214,21 @@ worlds that start again.
     on themselves, then on nothing, then on others. Let the world answer
     each use differently. (screenwriters' accounts; the stage model behind
     it is weak psychology: [[concepts/time-loops]])
+
+19. **Give the day a shape, and give the player leave to stop.** Whether the
+    day resets or goes on, let its parts be felt: morning, work, dusk and
+    rest, each with its own light and sound. Make the acts that open and
+    close a session small, safe and pleasant to repeat, so they become the
+    player's own ritual. Let the day end gracefully and tell the player it
+    is fine to stop there. Keep anything that runs on the real clock
+    optional, and give the impatient something to do now. Make return
+    wanted rather than owed: something has changed, someone has news, a
+    season has turned. If the player was away, greet them; never show them
+    what they lost by being gone. (designers' practice and a cozy-games
+    report; that daily tasks turn to chores once tied to goals or loss
+    rests on interviews, and that pressured play, not the hours, goes with
+    feeling worse on one logged-play study:
+    [[concepts/ritual-and-daily-rhythm]])
 
 ## Tensions to hold
 
@@ -251,8 +274,15 @@ worlds that start again.
   their own can only be understood and persuaded; knowing them well gives
   better choices, not command over them. Choose mastery for repair, wills
   for tragedy. ([[concepts/characters-as-rule-systems]])
+- **Rhythm as comfort, or rhythm as duty.** A day with a shape gives
+  structure and a reason to come back; tied to goals or to loss, the same
+  day becomes an obligation. Keep the return wanted, and forgive absence.
+  ([[concepts/ritual-and-daily-rhythm]])
 - **Explain the loop or leave it out.** Leave the cause out when the story
-  is the person. Explain it when the cause is the mystery.
+  is the person. Explain it when the cause is the mystery. If the cause
+  turns out to be the player, put its clues in view like any other, and
+  never show the player character knowing it before the reveal.
+  ([[concepts/mystery-structure-and-clue-economy]])
 - **A whole final day, or a limit accepted.** Everything mended, or one
   thing that cannot be.
 - **A wrap that unsettles or a wrap that reads.** Unsettle if it is only a
@@ -278,4 +308,5 @@ worlds that start again.
 - Does the last day mend everything?
 - Is the cause of the loop part of the answer, or left alone?
 - Who else remembers?
+- Where may a player stop, and what greets one who has been away?
 - How should the closed place feel at first, and at the end?

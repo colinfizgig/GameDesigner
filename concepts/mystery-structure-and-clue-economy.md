@@ -6,7 +6,7 @@ domains: [structure, narrative]
 feeds: [handbook, instruments]
 evidence: practitioner
 tags: [fair-play, clueing, clue-web, redundancy, misdirection, verification, re-read-test, detective-fiction, deduction-games, salience]
-sources: ["[[sources/van-dine-1928-twenty-rules]]", "[[sources/aristotle-poetics-butcher]]", "[[sources/mckeand-2015-making-of-her-story]]", "[[sources/default-2021-obra-dinn-rule-of-three]]", "[[sources/couture-2023-tunic-nes-manuals]]", "[[sources/alexander-2014-witness-modeling-epiphany]]", "[[sources/seville-2013-rand-miller-obduction]]", "[[sources/massongill-2018-miyazaki-sekiro-lore]]", "[[sources/gerrig-bernardo-1994-readers-as-problem-solvers]]", "[[sources/jefferies-2018-shadows-of-doubt-devblog-10]]", "[[sources/zunshine-2006-why-we-read-fiction]]", "[[sources/betaveros-2019-introduction-to-puzzlehunts]]", "[[sources/stuart-sudokuwiki-unique-rectangles]]", "[[sources/sperber-wilson-1986-relevance]]", "[[sources/bartlett-1932-remembering]]"]
+sources: ["[[sources/van-dine-1928-twenty-rules]]", "[[sources/knox-1929-detective-story-decalogue]]", "[[sources/aristotle-poetics-butcher]]", "[[sources/mckeand-2015-making-of-her-story]]", "[[sources/default-2021-obra-dinn-rule-of-three]]", "[[sources/couture-2023-tunic-nes-manuals]]", "[[sources/alexander-2014-witness-modeling-epiphany]]", "[[sources/seville-2013-rand-miller-obduction]]", "[[sources/massongill-2018-miyazaki-sekiro-lore]]", "[[sources/gerrig-bernardo-1994-readers-as-problem-solvers]]", "[[sources/jefferies-2018-shadows-of-doubt-devblog-10]]", "[[sources/zunshine-2006-why-we-read-fiction]]", "[[sources/betaveros-2019-introduction-to-puzzlehunts]]", "[[sources/stuart-sudokuwiki-unique-rectangles]]", "[[sources/sperber-wilson-1986-relevance]]", "[[sources/bartlett-1932-remembering]]"]
 created: 2026-10-08
 updated: 2026-10-28
 ---
@@ -25,7 +25,8 @@ before the answer is given, and the only deception is the world's own.
 ## Origin
 
 The fair-play rules of Golden Age detective fiction, best stated by Van Dine
-([[sources/van-dine-1928-twenty-rules|Van Dine 1928]]); Aristotle's account of
+([[sources/van-dine-1928-twenty-rules|Van Dine 1928]]) and Knox
+([[sources/knox-1929-detective-story-decalogue|Knox 1929]]); Aristotle's account of
 recognition ([[sources/aristotle-poetics-butcher|Aristotle]]); and in games,
 the practice of Cyan, Blow, Barlow, Pope and Shouldice. Puzzle-dependency
 charts ([[concepts/puzzle-dependency-charts]]) are the adventure-game tool for
@@ -46,6 +47,26 @@ the same budget.
 - [P] The answer's agent is someone already met (rule 10).
 - [P] The re-read test: the truth was apparent throughout to a shrewd reader
   (rule 15).
+- [P] Knox's decalogue, a year later, frames the same contract as a fair contest
+  and agrees on the core: clues shown, culprit met early, no supernatural, no
+  chance solution, no invented poisons, detective not the culprit
+  ([[sources/knox-1929-detective-story-decalogue|Knox 1929]], rules 8, 1, 2, 6,
+  4, 7). The Detection Club adopted his rules in 1930. Rule 5 is period
+  prejudice with no fair-play content (source page).
+- [P] Declare the clue: put the evidence itself before the reader and let them
+  miss its meaning; hiding a clue is cheap mystery-making (Knox 1929, rule 8 and
+  gloss). A critic calls declaration the underpinning precept of Golden Age fair
+  play, and separates evidence the reader can inspect from evidence staged to
+  show off the sleuth (JJ 2021, via the Knox source page).
+- [P] The culprit is not a mind the reader has followed (Knox 1929, rule 1): a
+  point-of-view term Van Dine lacks.
+- [P] A hunch may open a line of inquiry if investigation then confirms it; luck
+  and unchecked intuition may not close the case (Knox 1929, rule 6 and gloss).
+- [P] The reader's proxy (a Watson) shares every thought and is a little slower
+  than the reader (Knox 1929, rule 9).
+- [P] An improbable device (twins, doubles, disguise) is fair only once the
+  reader has been prepared for it; a secret passage only where plausible (Knox
+  1929, rules 10, 3).
 
 **Recognition should come from the events.**
 - [T] The best recognition arises from the incidents themselves; recognition
@@ -117,13 +138,6 @@ the same budget.
   drawn as routes on the city map, so alibis can be compared in space
   ([[sources/jefferies-2018-shadows-of-doubt-devblog-10|Jefferies 2018]], n.p., questioning).
 
-> [!question] **Knox's decalogue is not filed.** Ronald Knox's ten
-> commandments of detective fiction (1929) are the other Golden Age statement
-> of fair play, named by the research agenda beside Van Dine
-> ([[synthesis/research-agenda]]). Nothing on this page rests on them. Ingest
-> candidate: check public-domain status, then compare its terms with Van Dine's
-> and note where they differ.
-
 ## Parts of a clue economy
 
 | Part | Question it answers | Note |
@@ -159,10 +173,29 @@ the same budget.
 > ([[concepts/meta-prediction]], level 3) [S]. Texture with no clue weight, in a
 > register the player can learn, keeps the leak small.
 
-> [!contradiction] **Natural means (Van Dine rule 8) versus a weird answer.**
-> Van Dine bars supernatural solutions. A weird mystery can still play fair if
+> [!contradiction] **Natural means (Van Dine rule 8; Knox rule 2) versus a
+> weird answer.** Van Dine and Knox both bar supernatural solutions. A weird mystery can still play fair if
 > its strange law is shown working before the answer depends on it [S]; see
 > [[concepts/the-reveal-and-explained-mode]].
+
+> [!contradiction] **Ban the device (Van Dine) or prepare it (Knox).** Van Dine
+> forbids the twin or look-alike outright (rule 20, a list of banned tricks);
+> Knox allows twins, doubles and disguise once the reader has been prepared, and
+> allows a secret passage where one is plausible (Knox 1929, rules 10, 3). It
+> matters because the two give opposite advice for any strange device: Van
+> Dine's says cut it, Knox's says seed it. Knox's is the principle this page
+> already uses to let a weird answer play fair (strange law shown early) [S],
+> and it fits games better, where devices are mechanics the player can be taught.
+> The limit is the same in both: neither lets the supernatural be the answer.
+
+> [!contradiction] **A followed mind as culprit (Knox rule 1) versus the
+> player character.** Knox bars the culprit from being a mind the reader has
+> followed. A game's player character is the most followed mind there is, and
+> an identity reveal turned on the player (the player was the cause) is one of
+> the twist shapes a game can reach for ([[concepts/twist-endings]]) [S]. Read
+> as Knox's contract, it plays fair only if
+> the player was never shown that mind's knowledge of the answer, and the
+> clues to it were declared like any other [S].
 
 ## Related
 
@@ -187,6 +220,12 @@ the same budget.
   rumour. The narration and the interface never lie.
 - Show any strange law working on something small before the answer depends
   on it.
+- Prepare any improbable device (a double, a hidden door, a disguise) before
+  the answer leans on it, and keep it plausible where it sits.
+- Put the evidence itself in front of the player in a form they can inspect;
+  let the meaning be what they must find.
+- A companion who reasons aloud shares every thought and stays a step behind
+  the player.
 - Gate the final recognition behind a combination of threads, not behind a
   single item.
 - Let the player act on a conclusion in the world (open the right door, send
@@ -213,5 +252,8 @@ the same budget.
 - **Shortcut check.** Ask genre-experienced readers for the answer after the
   first act and their reason; reasons that cite structure ("the one unexplained
   detail", "the person introduced too casually") show the contract leaking.
+- **Followed-mind check.** List the minds the player sees inside (player
+  character, narrator, companion); if the answer's agent is one of them, check
+  what that mind was shown knowing before the reveal.
 - **Re-read probe.** After the ending, show players three early scenes and
   ask what each meant; compare with their first-pass reading.

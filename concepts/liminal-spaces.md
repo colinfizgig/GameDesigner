@@ -8,7 +8,7 @@ evidence: mixed
 tags: [liminal-spaces, backrooms, uncanny-valley, out-of-placeness, displacement, emptiness, repetition, hallways, bypassed-places, hauntology]
 sources: ["[[sources/diel-lewis-2022-uncanny-valley-of-places]]", "[[sources/pyle-2023-backrooms]]", "game:out-of-bounds/research/sources/bellmore-davanzo-2024-route-66", "game:out-of-bounds/research/sources/novak-2012-googie", "[[sources/fisher-2016-the-weird-and-the-eerie]]", "[[sources/ueda-kaido-2005-making-of-the-colossi]]", "[[sources/tolkien-1947-on-fairy-stories]]"]
 created: 2026-10-08
-updated: 2026-10-26
+updated: 2026-10-28
 ---
 
 # Liminal spaces
@@ -74,6 +74,13 @@ Fisher's eerie ([[concepts/the-eerie-and-the-weird]]).
   with Diel and Lewis's finding that the off place must first be realistic:
   estrangement needs an exact familiar to work on [S].
 
+**Cozy's shadow.**
+- [S] A liminal space keeps the cozy cues of familiarity and enclosure and
+  removes the lived ones: people, purpose, personal things. The uncanny is
+  the homely turned strange, and a space loses its uncanniness as the player
+  learns it (Freud 1919; Kirkland 2009, as reported on
+  [[concepts/cozy-space]]). That bears on the habituation question below.
+
 **Real liminality on the road.**
 - [T] Route 66 towns declined when interstates took the traffic; the road's
   buildings were stranded by a bypass
@@ -126,7 +133,7 @@ Fisher's eerie ([[concepts/the-eerie-and-the-weird]]).
 [[concepts/the-eerie-and-the-weird]] · [[concepts/impossible-spaces]] ·
 [[concepts/retro-futurism-and-atomic-age]] · [[concepts/environmental-storytelling]] ·
 [[concepts/dread-and-withholding]] · [[concepts/the-reveal-and-explained-mode]] ·
-[[concepts/scale-and-awe]]
+[[concepts/scale-and-awe]] · [[concepts/cozy-space]]
 
 ## Use
 

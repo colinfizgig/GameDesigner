@@ -7,7 +7,7 @@ feeds: []
 evidence: practitioner
 scope: design
 tags: [redirect, fair-play, detective-fiction, mystery, clueing, van-dine, knox]
-sources: ["[[sources/van-dine-1928-twenty-rules]]"]
+sources: ["[[sources/van-dine-1928-twenty-rules]]", "[[sources/knox-1929-detective-story-decalogue]]"]
 created: 2026-10-28
 updated: 2026-10-28
 ---
@@ -25,7 +25,8 @@ page holds:
   a game between author and reader
   ([[sources/van-dine-1928-twenty-rules|Van Dine 1928]]);
 - the contradictions with weird answers, deliberate gaps and twists;
-- an ingest note for Knox's decalogue (1929), which is not yet filed.
+- Knox's decalogue (1929) beside Van Dine, with where the two differ
+  ([[sources/knox-1929-detective-story-decalogue|Knox 1929]]).
 
 The general idea of promises a player reasons from is
 [[concepts/the-makers-contract]].

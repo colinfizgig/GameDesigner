@@ -6,9 +6,9 @@ domains: [structure, mechanics, narrative, evaluation]
 feeds: [handbook, instruments]
 evidence: mixed
 tags: [fair-play, uniqueness, setters-promise, every-clue-used, chekhovs-gun, relevance, conventions, puzzle-hunts, sudoku, obra-dinn, verification, trust]
-sources: ["[[sources/van-dine-1928-twenty-rules]]", "[[sources/stuart-sudokuwiki-unique-rectangles]]", "[[sources/betaveros-2019-introduction-to-puzzlehunts]]", "[[sources/sperber-wilson-1986-relevance]]", "[[sources/bordwell-2008-three-dimensions-of-film-narrative]]", "[[sources/default-2021-obra-dinn-rule-of-three]]", "[[sources/zunshine-2006-why-we-read-fiction]]", "[[sources/massongill-2018-miyazaki-sekiro-lore]]", "[[synthesis/prediction-puzzles-and-story-2026-10-27]]"]
+sources: ["[[sources/van-dine-1928-twenty-rules]]", "[[sources/knox-1929-detective-story-decalogue]]", "[[sources/stuart-sudokuwiki-unique-rectangles]]", "[[sources/betaveros-2019-introduction-to-puzzlehunts]]", "[[sources/sperber-wilson-1986-relevance]]", "[[sources/bordwell-2008-three-dimensions-of-film-narrative]]", "[[sources/default-2021-obra-dinn-rule-of-three]]", "[[sources/zunshine-2006-why-we-read-fiction]]", "[[sources/massongill-2018-miyazaki-sekiro-lore]]", "[[synthesis/prediction-puzzles-and-story-2026-10-27]]"]
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-10-28
 ---
 
 # The maker's contract
@@ -64,6 +64,14 @@ framing are the session's
 - [P] Fair play: reader and detective see the same clues; the only deceptions
   are those the culprit plays; the culprit is someone already met (Van Dine
   1928, rules 1, 2, 10).
+- [P] A contract can be adopted by a community of makers: Knox framed his rules
+  as the terms of a fair contest with the reader, and the Detection Club (1930)
+  took them as its members' rules, with an oath against solving by revelation,
+  intuition or coincidence
+  ([[sources/knox-1929-detective-story-decalogue|Knox 1929]], preface and rules
+  2, 6; Wikipedia, Detection Club). Knox's terms lean on preparation rather than
+  prohibition: an improbable device is allowed once announced (rule 10), the
+  same move as announcing a new rule before it matters [S].
 - [T] Batch verification in *Return of the Obra Dinn* blunts brute-force
   guessing but does not remove it, and multiple-choice lists leak (de Fault
   2021, n.p.; a critic's analysis, no designer testimony found).

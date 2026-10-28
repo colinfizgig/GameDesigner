@@ -7,7 +7,7 @@ feeds: [handbook, instruments]
 evidence: mixed
 tags: [balance, dominant-strategy, degenerate-strategy, dominated-option, intransitivity, rock-paper-scissors, cost-curves, counters, exploits, cheese, tuning, playtesting, exploiter, fairness, first-player-advantage]
 scope: design
-sources: ["[[sources/juul-2002-emergence-and-progression]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/interesting-decisions-debate]]", "[[sources/cormio-2024-design-approaches-conversations]]", "[[sources/choice-of-games-design-articles]]", "[[sources/mawhorter-choice-poetics]]", "[[sources/iten-meaningful-choices]]", "[[sources/browne-2012-ludi-evolutionary-game-design]]", "[[sources/todd-2024-gavel]]", "[[sources/nielsen-2015-rapp]]", "[[sources/mda-framework]]", "[[sources/pope-2012-2013-papers-please-devlog]]", "[[sources/sigman-2005-paper-prototyping]]", "[[sources/fullerton-game-design-workshop]]", "[[sources/ambinder-2009-valve-playtesting]]", "[[sources/xiao-yang-2024-llm-difficulty-testers]]", "[[sources/smith-2001-future-of-game-design]]", "[[sources/valve-2007-portal-developer-commentary]]", "[[sources/knaving-bjork-designing-for-fun]]", "[[sources/stang-2019-this-action-will-have-consequences]]", "[[sources/dubbelman-2016-narrative-game-mechanics]]"]
+sources: ["[[sources/costikyan-2013-uncertainty-in-games]]", "[[sources/juul-2002-emergence-and-progression]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/interesting-decisions-debate]]", "[[sources/cormio-2024-design-approaches-conversations]]", "[[sources/choice-of-games-design-articles]]", "[[sources/mawhorter-choice-poetics]]", "[[sources/iten-meaningful-choices]]", "[[sources/browne-2012-ludi-evolutionary-game-design]]", "[[sources/todd-2024-gavel]]", "[[sources/nielsen-2015-rapp]]", "[[sources/mda-framework]]", "[[sources/pope-2012-2013-papers-please-devlog]]", "[[sources/sigman-2005-paper-prototyping]]", "[[sources/fullerton-game-design-workshop]]", "[[sources/ambinder-2009-valve-playtesting]]", "[[sources/xiao-yang-2024-llm-difficulty-testers]]", "[[sources/smith-2001-future-of-game-design]]", "[[sources/valve-2007-portal-developer-commentary]]", "[[sources/knaving-bjork-designing-for-fun]]", "[[sources/stang-2019-this-action-will-have-consequences]]", "[[sources/dubbelman-2016-narrative-game-mechanics]]"]
 created: 2026-10-28
 updated: 2026-10-28
 ---
@@ -98,6 +98,16 @@ are not ingested (see the question below).
   player stayed under steady pressure, placed a relief event where the curve
   fell below zero, and used play-style bots to test pacing and balance
   ([[sources/pope-2012-2013-papers-please-devlog|Pope 2012–2013]], #535, #620).
+- [P] Symmetric starts with perfect information make players adopt the same
+  strategy and the right move obvious; Costikyan's own prototype of this kind
+  was dull ([[sources/costikyan-2013-uncertainty-in-games|Costikyan 2013]],
+  p. 106). A random or secret spread of starting assets breaks the symmetry
+  without tilting the game, so players value resources differently and cannot
+  read each other's standing at a glance (pp. 84–85).
+- [P] Asymmetry deepens analysis: when a commodity is worth more to one player
+  than another, or factions have different units, each must model what the
+  others want; factions that differ only in look add nothing (Costikyan 2013,
+  pp. 89–90).
 
 ### Finding imbalance
 
@@ -178,6 +188,14 @@ are not ingested (see the question below).
 > the leader's advantage on purpose to end the game (p. 4). Balance at the start
 > and in the middle, decisiveness at the end [S]; see [[concepts/feedback-loops]].
 
+> [!contradiction] Fair start, flat game
+> Balance between sides is usually sought through symmetry, as in the seat
+> checks under Use. Costikyan finds symmetry with perfect information dull, and
+> breaks it on purpose with secret or random assets
+> ([[sources/costikyan-2013-uncertainty-in-games|Costikyan 2013]], pp. 84–85,
+> 106). Both hold if the asymmetry is in *what* each player has and wants, while
+> the *odds* of each seat stay even [S]. See [[concepts/uncertainty]].
+
 > [!question] Ingest candidates
 > The page names the field's balance authors without having read them:
 > - Sirlin, *Playing to Win* (2006) and his writing and talks on balancing
@@ -241,6 +259,9 @@ are not ingested (see the question below).
 - Play it again as the player who wants to break it: do things early, late,
   twice, out of order, from the wrong place. Decide for each break whether it
   stays as a trick to discover or goes.
+- Give players different hands, goals or secret assets from the start, so the
+  same thing is worth more to one than another, while keeping each seat's
+  chances even.
 - Check the seats: whoever moves first or chooses first should not win more
   often for that reason alone. Where it helps, give the second seat something
   in return.

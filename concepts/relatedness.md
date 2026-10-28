@@ -6,9 +6,9 @@ domains: [motivation, narrative]
 feeds: [handbook, instruments]
 evidence: mixed
 tags: [sdt, relatedness, parasocial, companions, characters, co-play, social-presence, fellowship]
-sources: ["[[sources/lu-2026-narrative-and-sdt]]", "[[sources/ryan-rigby-przybylski-2006-motivational-pull]]", "[[sources/dubbelman-2016-narrative-game-mechanics]]", "[[sources/stang-2019-this-action-will-have-consequences]]", "[[sources/caroux-pujol-2023-meta-analysis-design-choices]]", "[[sources/knaving-bjork-designing-for-fun]]", "[[sources/mda-framework]]", "[[sources/aarseth-2012-narrative-theory-of-games]]"]
+sources: ["[[sources/lu-2026-narrative-and-sdt]]", "[[sources/ryan-rigby-przybylski-2006-motivational-pull]]", "[[sources/dubbelman-2016-narrative-game-mechanics]]", "[[sources/stang-2019-this-action-will-have-consequences]]", "[[sources/caroux-pujol-2023-meta-analysis-design-choices]]", "[[sources/knaving-bjork-designing-for-fun]]", "[[sources/mda-framework]]", "[[sources/aarseth-2012-narrative-theory-of-games]]", "[[sources/short-2018-project-horseshoe-coziness]]", "[[sources/daneels-maes-2025-cozy-game-players]]"]
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-10-28
 ---
 
 # Relatedness
@@ -70,6 +70,15 @@ Its narrative side is mapped by Lu & Moller (2026).
   p. 16). The companion presence meta-analysis found very large effects of
   human co-players on **social presence** (Caroux 2023, as summarised on p. 5).
   Relatedness itself was measured in neither.
+- [P] Warmth from non-player characters can be designed: hosts and mentors
+  whose gestures are not transactional, with lives of their own, who notice
+  the player and give back
+  ([[sources/short-2018-project-horseshoe-coziness|Short et al. 2018]], §7).
+  Self-identified cozy players rated the social motive lowest of their
+  motives ([[sources/daneels-maes-2025-cozy-game-players|Daneels & Maes
+  2025]], pp. 195–196), so in such games relatedness may come more from the
+  world than from co-players [S]. See [[concepts/care-and-tending]] and, for
+  greeting a returning player, [[concepts/ritual-and-daily-rhythm]].
 
 ## Contradictions
 
@@ -98,7 +107,8 @@ Its narrative side is mapped by Lu & Moller (2026).
 [[concepts/character-and-companions]] ·
 [[concepts/player-character-identification]] ·
 [[concepts/mechanic-recontextualization]] · [[concepts/meaningful-choice]] ·
-[[concepts/narrative-transportation]] · [[frameworks/pens-and-sdt-in-games]]
+[[concepts/narrative-transportation]] · [[concepts/care-and-tending]] ·
+[[concepts/ritual-and-daily-rhythm]] · [[frameworks/pens-and-sdt-in-games]]
 
 ## Use
 
