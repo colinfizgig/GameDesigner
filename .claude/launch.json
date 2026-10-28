@@ -33,6 +33,18 @@
         "8767"
       ],
       "port": 8767
+    },
+    {
+      "name": "designer-explainer",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8770",
+        "--directory",
+        "E:/projects2/Personal/colinfizgig.github.io-game-designer"
+      ],
+      "port": 8770
     }
   ]
 }

@@ -16,6 +16,47 @@ holds its memory (brief, standing, logs), design, world research, playtests and 
 never writes to it, and sends back only lessons. The first game, *Out of Bounds*, moved out on 27 October 2026. The
 history from before the split is in the archived repo `colinfizgig/GameDesign`.
 
+## How it works, and why
+An illustrated version is at **https://colinfizgig.github.io/game-designer/**.
+
+**The problem it answers.** A model asked to design a game reaches for the average of everything it has read. It
+has no memory between sessions, no way to tell lore from findings, and no record of what its last idea did to a
+player. If you grade its work with a rubric it can see, it learns to satisfy the rubric instead of the player. And
+if one big file holds every project's history, each new idea gets anchored to the last game.
+
+**The answers, one per failure:**
+
+| Failure | What the Designer does | Why it can work |
+|---|---|---|
+| Average taste, ungrounded claims | Sources compile into concepts, each claim graded (empirical, meta-analysis, practitioner, theory, speculation) | The Author can lean on findings and treat lore as lore; contradictions are named, not smoothed over |
+| No memory | The wiki is the memory: compiled once, kept current, cross-linked | Knowledge compounds instead of being re-derived each session (the LLM-wiki idea) |
+| Teaching to the test | The Goodhart wall: craft guidance (handbook) and measurement (instruments) are written separately, and a hook keeps author seats out of the instruments | A measure the author never sees can still tell you something |
+| Imitating its own drafts | The exemplar wall: generated game text is never an example of good work | Stops the model learning from its own output |
+| One voice for everything | The studio: stages with checkable sections, versioned role skins, a Director, stances run blind to each other, a critic on another model | Several narrow seats disagree usefully; one generalist agrees with itself |
+| Ideas built before they're tested | Test the core alone first: a cold read beside controls, then a toy played by fresh agent panels to a fourth pass, with the decision rule fixed in advance | Dead ends die cheaply, before humans' time is spent |
+| Improvement by accumulation | Folds: one grounded change at a time, with a pre-registered prediction, then measured | You learn which change helped; the Author improves by a ratchet |
+| Context flooded by history | Two memory tiers: a small hot memory (standing, accepted designs, the index map) and a cold archive (logs, `archive/`); retire, never delete | Sessions load what still binds, and the history is still there to check |
+| Bleed between games | One repo per game; knowledge flows down read-only; only lessons flow up, abstracted, as field reports | Each game is free to be itself, and the Designer learns only what generalises |
+
+**What makes it work in practice:**
+- the human stays the director: vision is theirs, means are the team's, and every suggestion's fate is logged;
+- most agent work runs as subagents in one session, so it's cheap enough to run panels often;
+- the tools are small: an index, a lint, a find, a retire, a stage driver and a hook.
+
+**How it could get better:**
+- **Measure the walls.** Count the hook's refusals over time. Move the instruments to their own repo if anything
+  leaks.
+- **Audit provenance monthly.** Track the rate at which sampled claims hold up against their raw pages.
+- **Close the loop with humans.** Agent panels lean toward going on, so check them against outside players once a
+  game is workable.
+- **Package the studio as a plugin** at the second game, so a new game repo installs the studio rather than
+  pointing at a folder.
+- **Let lessons accumulate across games** before they change the Author. Two games agreeing beats one game
+  insisting.
+- **Recompile on dependency, not memory.** Lint already flags stale compiles; a scheduled pass could clear them.
+
+To build your own version without any of these files, start from [[SEED]].
+
 ## Shape
 
 ```
