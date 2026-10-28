@@ -1,5 +1,9 @@
 # The Game Designer
 
+[![Out of Bounds V1: a day in the town of the first game made here](https://img.youtube.com/vi/Cf65bPXcp3k/maxresdefault.jpg)](https://youtu.be/Cf65bPXcp3k)
+
+*Out of Bounds V1, the first game made with the Designer.* [Watch on YouTube](https://youtu.be/Cf65bPXcp3k).
+
 The design knowledge and working studio of a **Game Author**: an AI designer-writer that takes direction from
 Colin and comes back with good game design and narrative. It started on the
 [LLM-Wiki pattern](raw/LLMWIKI.md) and has become a design-knowledge compiler. Sources become graded concepts.

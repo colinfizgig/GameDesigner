@@ -28,3 +28,6 @@ On Colin's "go": `colinfizgig/GameDesigner` (private) created and pushed at `aba
 
 ## [2026-10-27] decision | The explainer page published to the user site
 An illustrated, scroll-driven explainer of how the Designer works, built in Colin's site repo (`colinfizgig/colinfizgig.github.io`, folder `game-designer/`, branch `game-designer`, commit `6460ff6`), never in this repo. Mid-century cartoon-modern art (Revisions 1–4b: line over field, colour gathered at the point of interest, captions set into the page's white in the top corners), synthesised Web Audio stingers, a film slot for a future Out of Bounds timelapse, and `seed.md`. Opened as PR #19 into `master`, which Pages serves; Colin merges it. The README's "How it works, and why" links to it. `.claude/launch.json` gains `designer-explainer` (port 8770) for local review.
+
+## [2026-10-27] decision | Out of Bounds V1 on the README and the drive-in screen
+Colin's video, *Out of Bounds V1* (https://youtu.be/Cf65bPXcp3k), now heads this README as a linked thumbnail. It also plays on the explainer's S6 drive-in screen, which was the film slot until now (site commit `2b08d25`, PR #20 into `master` for Colin to merge). The footage was recorded in the game repo's film build of the greybox.
