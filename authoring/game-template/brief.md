@@ -18,7 +18,7 @@ updated: YYYY-MM-DD
 ## Design pillars (≤3)
 <each a sentence the Author can say yes or no against>
 
-## Target aesthetics (1–3)
+## Target aesthetics (2–4)
 <declared promises; see designer:frameworks/mda>
 
 ## Structure pattern

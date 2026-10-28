@@ -8,7 +8,7 @@ evidence: practitioner
 tags: [fair-play, clueing, clue-web, redundancy, misdirection, verification, re-read-test, detective-fiction, deduction-games, salience]
 sources: ["[[sources/van-dine-1928-twenty-rules]]", "[[sources/aristotle-poetics-butcher]]", "[[sources/mckeand-2015-making-of-her-story]]", "[[sources/default-2021-obra-dinn-rule-of-three]]", "[[sources/couture-2023-tunic-nes-manuals]]", "[[sources/alexander-2014-witness-modeling-epiphany]]", "[[sources/seville-2013-rand-miller-obduction]]", "[[sources/massongill-2018-miyazaki-sekiro-lore]]", "[[sources/gerrig-bernardo-1994-readers-as-problem-solvers]]", "[[sources/jefferies-2018-shadows-of-doubt-devblog-10]]", "[[sources/zunshine-2006-why-we-read-fiction]]", "[[sources/betaveros-2019-introduction-to-puzzlehunts]]", "[[sources/stuart-sudokuwiki-unique-rectangles]]", "[[sources/sperber-wilson-1986-relevance]]", "[[sources/bartlett-1932-remembering]]"]
 created: 2026-10-08
-updated: 2026-10-27
+updated: 2026-10-28
 ---
 
 # Mystery structure and clue economy
@@ -34,6 +34,11 @@ the same budget.
 ## Claims
 
 **Fair play.**
+- [P] The detective story is framed as a game between author and reader, and
+  the rules set its terms: the fair-play contract
+  ([[sources/van-dine-1928-twenty-rules|Van Dine 1928]], summary). About half
+  of Van Dine's twenty rules are period taste, not fair play (source page,
+  summary). The contract as a general idea is [[concepts/the-makers-contract]].
 - [P] Reader and detective get the same chance; every clue is stated (Van
   Dine 1928, rule 1).
 - [P] The only deceptions allowed are those the culprit plays (rule 2).
@@ -111,6 +116,13 @@ the same budget.
   building is the strongest sighting. Answers are stored as timelines and
   drawn as routes on the city map, so alibis can be compared in space
   ([[sources/jefferies-2018-shadows-of-doubt-devblog-10|Jefferies 2018]], n.p., questioning).
+
+> [!question] **Knox's decalogue is not filed.** Ronald Knox's ten
+> commandments of detective fiction (1929) are the other Golden Age statement
+> of fair play, named by the research agenda beside Van Dine
+> ([[synthesis/research-agenda]]). Nothing on this page rests on them. Ingest
+> candidate: check public-domain status, then compare its terms with Van Dine's
+> and note where they differ.
 
 ## Parts of a clue economy
 

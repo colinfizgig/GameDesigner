@@ -1,14 +1,15 @@
 ---
 title: Desert world-building — vistas, landforms, procedural mesas and stylized art direction (research, 2026-10-20)
 type: synthesis
-status: draft
+status: superseded
 domains: [aesthetics, structure, process, playtesting]
 feeds: [handbook]
 evidence: mixed
 tags: [world-building, level-design, vistas, sightlines, cozy, desert, geomorphology, blender, procedural, low-poly, art-direction, out-of-bounds]
 sources: []
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-10-28
+superseded_by: "[[synthesis/composing-vistas-and-coziness]]"
 ---
 
 # Desert world-building: research for Out of Bounds (2026-10-20)

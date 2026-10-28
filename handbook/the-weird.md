@@ -4,7 +4,7 @@ type: handbook
 status: draft
 compiled_from: ["[[concepts/the-fantastic-and-hesitation]]", "[[concepts/held-open-ambiguity]]", "[[concepts/the-eerie-and-the-weird]]", "[[concepts/dread-and-withholding]]", "[[concepts/monster-reveal]]", "[[concepts/cosmic-horror]]", "[[concepts/sanity-and-unreliable-perception]]", "[[concepts/suspense]]", "[[concepts/over-explanation]]", "[[concepts/over-resolution]]", "[[concepts/the-reveal-and-explained-mode]]", "[[studio/weird-tales-consultants]]"]
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-10-28
 ---
 
 # The weird
@@ -37,13 +37,17 @@ practice says which it rests on.
 2. **Name each held question and where it may settle.** One line each: its
    kind (whether it is real, what it is, who acted, how it works, world or
    mind, fact or figure), its mode, and which endings, if any, may answer
-   it. (a working scheme built on theory: [[concepts/held-open-ambiguity]])
+   it. Keep the facts identical across branches and let only the reading
+   differ. (a working scheme built on theory: [[concepts/held-open-ambiguity]])
 
 3. **Make the world concrete and the mechanism dark.** Give definite places,
    objects, people and dates; give the strange thing no rules, origins or
-   causes, and no vocabulary that implies a known system behind it. (the
-   genre's craft doctrine, James and Lovecraft:
-   [[concepts/held-open-ambiguity]])
+   causes, and no vocabulary that implies a known system behind it. Set it
+   in an exact, ordinary world (real prices, real weather, real routines):
+   the plainer the frame, the stranger the centre. (the genre's craft
+   doctrine, James and Lovecraft; the ordinary frame is our reading of
+   Tolkien: [[concepts/held-open-ambiguity]],
+   [[concepts/the-eerie-and-the-weird]])
 
 4. **Keep two readings alive on every route.** When a scene adds weight to
    one reading, give the other something soon after. Let a character carry
@@ -55,22 +59,30 @@ practice says which it rests on.
 5. **Keep every channel neutral.** A question can be settled by a trusted
    voice, by explained workings, by full description, by certainty no one
    answers, by comfort that implies the matter is closed, or by the game's
-   own names for items, entries and endings. Check each channel in each
-   scene that touches a held question. (the vault's catalogue, built on
-   theory: [[concepts/held-open-ambiguity]])
+   own names for items, entries and endings, or by a scene that says what
+   the strange thing stands for. Check each channel in each scene that
+   touches a held question, and where the strange thing shows only one
+   face, give back the other with a trace or a doubt voiced by someone
+   present. (the vault's
+   catalogue, built on theory: [[concepts/held-open-ambiguity]])
 
 6. **Make knowledge the hazard.** Let digging cost safety, sanity, trust or
    a worse ending, and tie the darkest outcomes to the most zealous seeking,
    so curiosity becomes the central choice. Let each revelation pay
    something and name what stays hidden behind it, so the core is never
-   reached. (theory, Haahr; an ending that worsens with seeking is proposed
-   and untried: [[concepts/cosmic-horror]],
-   [[concepts/held-open-ambiguity]])
+   reached. Around each held question keep a steady supply of small
+   questions the player can close by looking and acting, so the world reads
+   as patterned and only its centre stays open. (theory, Haahr; an ending
+   that worsens with seeking is proposed and untried; the supply of small
+   answers is our reconciliation with curiosity theory, untested:
+   [[concepts/cosmic-horror]], [[concepts/held-open-ambiguity]])
 
 7. **Separate finishing from winning.** Let the player complete the game
    with skill while the fiction ends in loss, madness or denial. Show the
    doom early, so the end reads as fate rather than the player's mistake.
-   Write denial, refusal and departure as full endings. Give verbs of
+   Write denial, refusal and departure as full endings that finish the
+   protagonist's story and the player's last act while the question stays
+   posed. Give verbs of
    exposure rather than conquest: listen, hide, hold the door, look away,
    warn. Keep beats that ignore the player's choice few, and legible as the
    world's indifference. (theory from close readings,
@@ -80,10 +92,14 @@ practice says which it rests on.
    and use shocks as rare releases. Give each threat a herald (a sound, a
    trace, a change in the light or in the sentences) before it appears, and
    leave the edge of perception unlocated: say exactly what the lantern
-   reaches and nothing past it. Keep intensity moderate and moving. (dread
-   craft is theory; the evidence is general: forewarning raised fright in
-   one film study known secondhand, and enjoyment peaked at moderate fear
-   in one haunted-house study; nothing tests withholding in games:
+   reaches and nothing past it, and choose per scene what will not be
+   rendered and why. Keep intensity moderate and moving, and retire a
+   threat before it becomes routine. Unease can be the whole register, with
+   a familiar place, drawn exactly, carrying the fear. (dread craft is
+   theory; the evidence is general: forewarning raised fright in one film
+   study known secondhand, and enjoyment peaked at moderate fear in one
+   haunted-house study; nothing tests withholding in games; the register of
+   unease rests on one designer's account:
    [[concepts/dread-and-withholding]])
 
 9. **Ration the monster.** Let it reach the player as sound, then touch or
@@ -96,18 +112,26 @@ practice says which it rests on.
 10. **Run ambiguity and suspense on separate dials.** Ambiguity is about
     what is true; suspense is about what will happen. Build tension from the
     second: show the ways out, then close them where the player sees it, and
-    let doom approach in view. Vary threat patterns before the player can
-    master them. (evidence about suspense in general, from lab readings of
-    short texts, partly known from abstracts: narrowing escape routes raised
-    suspense, and suspense survived knowing the ending; mastery ending fear
-    is theory: [[concepts/suspense]])
+    let doom approach in view. Make the player care about the people at
+    risk before the danger arrives, since concern, more than not knowing,
+    carries the tension. Vary threat patterns before the player can master
+    them. (evidence about suspense in general, from lab readings of short
+    texts and one television study, partly known from abstracts: narrowing
+    escape routes raised suspense; knowing the ending softened suspense in
+    one larger study and left it standing in others; mastery ending fear is
+    theory: [[concepts/suspense]])
 
 11. **Use the eerie and the weird as two lenses.** For the eerie, build
     presences and absences that make the player ask who did this, and never
     supply the agent. For the weird, put in plain view a thing that fits no
-    category the player owns. Aim at fascination as well as fear. In text,
-    render the edges of an absence precisely and leave its centre empty. (theory, Fisher known secondhand:
-    [[concepts/the-eerie-and-the-weird]])
+    category the player owns. Choose the lens per scene. Aim at fascination
+    as well as fear. In text, render the edges of an absence precisely and
+    leave its centre empty. Guard empty places from conveniences that would
+    shrink them, and give them a rich surface so the emptiness reads as
+    chosen. Give a strange thing with habits an ecology, so the player
+    learns its patterns without learning its nature. (theory, Fisher known
+    secondhand; emptiness rests on one studio's account; the ecology is our
+    guess: [[concepts/the-eerie-and-the-weird]])
 
 12. **Make perception unreliable with care.** Establish early that eyes and
     records can be wrong. Make each false event one a sane person might also
@@ -120,11 +144,16 @@ practice says which it rests on.
 
 13. **Show the consequence; leave the meaning.** Let a tension stand across
     several beats before relief, stay with fear or grief before anyone tries
-    to fix it, and earn every comfort. In an explained mode, hold the
-    explanation back until it lands with full force. (writers' craft
-    doctrine, with evidence only from literary fiction and machine-run
-    narration outside games: [[concepts/over-explanation]],
-    [[concepts/over-resolution]])
+    to fix it, and earn every comfort. Return earlier choices obliquely, as
+    thanks, reprimand or rumour. In an explained mode, hold the explanation
+    back until it lands with full force, and guard the how and why more than
+    the what, so a player who guessed the outcome still has the mechanism to
+    assemble. Seed so the answer a genre-literate player assumes is visibly
+    incomplete. (writers' craft doctrine, with evidence only from literary
+    fiction and machine-run narration outside games; the oblique return is
+    one designer's practice; the spoiler studies are few and disagree:
+    [[concepts/over-explanation]], [[concepts/over-resolution]],
+    [[concepts/the-reveal-and-explained-mode]])
 
 ## Tensions to hold
 
@@ -150,6 +179,9 @@ practice says which it rests on.
 - **How much control to take.** Haahr treats loss of control as a
   frustration risk, Krzywinska as horror's core pleasure. Both favour
   modulating over removing it; the direction sets how far.
+- **An open centre, or a world that answers.** The held tradition keeps the
+  big question open; curiosity theory says gaps that never close drive
+  players off. Small questions that resolve bridge the two.
 - **Withholding as dread, or as penalty.** Games usually withhold story from
   players who fail to investigate. Decide which one the player is feeling.
 

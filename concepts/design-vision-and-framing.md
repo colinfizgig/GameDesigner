@@ -8,7 +8,7 @@ evidence: mixed
 tags: [vision, framing, hook, pillars, cohesion, fixed-vision, promises, ending-guard, house-style, workshop]
 sources: ["[[sources/cormio-2024-design-approaches-conversations]]", "[[sources/mda-framework]]", "[[sources/bond-2009-reviews-inform-design]]", "[[sources/church-1999-formal-abstract-design-tools]]", "[[sources/gallotta-2024-llms-and-games-survey]]", "[[sources/anderson-2024-homogenization-creative-ideation]]", "[[sources/li-2025-cardiverse]]", "[[sources/level-design-book]]", "[[sources/maine-2021-pillars-and-triangles]]", "[[sources/macklin-sharp-2016-design-values]]", "[[sources/ueda-kaido-2005-making-of-the-colossi]]", "[[sources/schell-2008-art-of-game-design-lenses]]"]
 created: 2026-10-08
-updated: 2026-10-26
+updated: 2026-10-28
 ---
 
 # Design vision and framing
@@ -152,7 +152,7 @@ horizontal", cited by Cormio et al. (p. 20).
 > the director's scenario at conception, and a live ledger audits them scene by
 > scene; unlanded promises come back at act boundaries as "where does it land, or
 > do you strike it?" ([[studio/workshop-direction-process]] §2, K.2). Before the
-> ledger, the tragedy lost its own premise: 11 of 14 promises went unstaged while
+> ledger, the tragedy lost its own premise: it staged only 11 of 14 promises while
 > every gate passed. With it, 17 of 18 landed, then 18 of 18 (§4). This is
 > Cormio et al.'s "preserving the overall view" turned into machinery.
 

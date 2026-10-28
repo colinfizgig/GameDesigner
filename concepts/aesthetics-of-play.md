@@ -191,13 +191,17 @@ about neighbouring constructs.
 > items.
 
 > [!studio] The brief's target aesthetics
-> The studio's design brief declares one to three of MDA's eight as target
+> The studio's design brief declared one to three of MDA's eight as target
 > aesthetics, held as promises the promise ledger audits; its example is a
 > game promising Discovery whose Act II offers no discovery beat
 > ([[studio/studio-mode-architecture]], C2 item 4 and Part D5). Two lessons
 > from the workshop apply. The house needs players whose approval is earnable
 > for the declared aesthetics ([[studio/lessons-from-the-witness-loop]] §2),
 > and landing every promise did not by itself produce the experience (§6).
+> On 2026-10-28 Colin set the Designer's brief to two to four, as
+> [[concepts/design-vision-and-framing]] advises (handbook/the-design-brief,
+> the game template); the Ships of Thespis spec still says one to three until
+> the change is carried across.
 > The Weird Tales consultant Clara is a ready voice for the explorer motive
 > behind Discovery ([[studio/weird-tales-consultants]] §3). For weird
 > pitches, the brief may need a target MDA lacks (dread, unease); the list's

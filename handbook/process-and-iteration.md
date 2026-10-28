@@ -4,7 +4,7 @@ type: handbook
 status: draft
 compiled_from: ["[[concepts/design-process-and-approaches]]", "[[concepts/iterative-design]]", "[[concepts/playtesting]]", "[[concepts/variety-and-cohesion]]", "[[concepts/design-constraints]]", "[[concepts/generate-and-test]]", "[[concepts/compile-vs-correctness]]", "[[frameworks/balancing-permanence-and-change]]", "[[frameworks/design-thinking-models]]", "[[concepts/prototyping]]", "[[concepts/walking-skeleton]]", "[[concepts/fresh-testers]]", "[[frameworks/rite-method]]", "[[concepts/core-toy-first]]", "[[concepts/game-design-document]]", "[[concepts/design-values-and-lenses]]", "[[concepts/design-by-subtraction]]", "[[concepts/design-vision-and-framing]]", "[[concepts/independence-of-judges]]", "[[concepts/render-and-inspect]]", "[[lit/fullerton-tracy]]"]
 created: 2026-10-08
-updated: 2026-10-26
+updated: 2026-10-28
 ---
 
 # Process and iteration

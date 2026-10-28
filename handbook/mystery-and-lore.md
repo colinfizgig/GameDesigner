@@ -4,7 +4,7 @@ type: handbook
 status: draft
 compiled_from: ["[[concepts/knowledge-based-progression]]", "[[concepts/mystery-structure-and-clue-economy]]", "[[concepts/lore-delivery]]", "[[concepts/the-reveal-and-explained-mode]]", "[[concepts/twist-endings]]", "[[concepts/liminal-spaces]]", "[[concepts/retro-futurism-and-atomic-age]]", "[[concepts/b-movie-sci-fi-tropes]]", "[[concepts/environmental-storytelling]]", "[[concepts/ability-and-knowledge-gates]]", "[[concepts/held-open-ambiguity]]", "[[concepts/over-explanation]]", "[[concepts/meta-prediction]]", "[[concepts/the-makers-contract]]", "[[concepts/characters-as-rule-systems]]", "[[concepts/novum-and-cognitive-estrangement]]", "[[concepts/suspense]]"]
 created: 2026-10-08
-updated: 2026-10-27
+updated: 2026-10-28
 ---
 
 # Mystery and lore

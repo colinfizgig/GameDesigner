@@ -11,7 +11,7 @@ url: https://book.leveldesignbook.com/
 raw_artifact: raw/web/level-design-book.md
 license: CC BY-NC-SA 4.0 (concepts only; no text reproduced)
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-10-28
 ---
 
 # The Level Design Book: Pacing, Typology, Gates, Critical path, Playtesting
@@ -40,6 +40,7 @@ A free, volunteer-run reference on level design for 3D games, licensed CC BY-NC-
 11. **The critical path is the scoping spine.** The intended route through beats determines what is essential vs optional, and helps find a minimum viable layout (Critical path). [P]
 12. **Path-first design has a cost.** Designing spaces first and deriving the route later (GoldenEye 007) can feel more real (Critical path, alternatives). [P]
 13. **Observe, don't explain.** Brief briefly, watch silently, note behaviour, trust actions over words; testers' diagnoses are usually right even when their fixes are not; playtest early and often (Playtesting). [P]
+14. **Safety is a game state, not a shape** (added 2026-10-28, from the Blockout > Massing > Prospect-refuge page, read for the cozy batch). The page prefers sightline and vista to "prospect", and cover, enclosure or base to "refuge"; it holds that no geometry is safe in itself, since safety comes from encounter design, earlier events and rules, as when a boss arena becomes a quiet save point once the boss is dead; and it treats the theory's evidence as shaky, citing the review that supported prospect and not refuge (Prospect-refuge). [P]
 
 ## Methods and limits
 
@@ -68,6 +69,7 @@ A free, volunteer-run reference on level design for 3D games, licensed CC BY-NC-
 
 - [[frameworks/level-design-book]] (primary)
 - [[concepts/pacing-and-intensity]]
+- [[concepts/prospect-refuge]] · [[concepts/cozy-space]] (claim 14)
 - [[concepts/gating-and-lock-and-key]]
 - [[concepts/critical-path]] (new)
 - [[concepts/playtesting]], [[concepts/iterative-design]]

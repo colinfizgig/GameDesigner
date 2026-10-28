@@ -5,11 +5,11 @@ status: draft
 domains: [structure, choice, evaluation, playtesting]
 operationalises: ["[[concepts/meaningful-choice]]", "[[concepts/false-choice]]", "[[concepts/agency]]", "[[concepts/state-tracking]]", "[[concepts/gating-and-lock-and-key]]", "[[concepts/quit-points-and-drop-off]]", "[[concepts/compile-vs-correctness]]", "[[concepts/consistency-and-state-errors]]", "[[concepts/critical-path]]"]
 studio_status: partial
-tags: [E1, bot-walker, reachability, dead-end, strand, false-choice, state-ledger, run-length, survival, hazard, skill-gap, rapp, ludi]
-sources: ["[[sources/nielsen-2015-rapp]]", "[[sources/browne-2012-ludi-evolutionary-game-design]]", "[[sources/todd-2024-gavel]]", "[[sources/fendt-2012-illusion-of-agency]]", "[[sources/bauckhage-2012-player-interest-lifetimes]]", "[[sources/xiao-yang-2024-llm-difficulty-testers]]", "[[sources/ashwell-2015-standard-patterns]]"]
-compiled_from: ["[[concepts/meaningful-choice]]", "[[concepts/false-choice]]", "[[concepts/agency]]", "[[concepts/state-tracking]]", "[[concepts/gating-and-lock-and-key]]", "[[concepts/quit-points-and-drop-off]]", "[[concepts/compile-vs-correctness]]", "[[concepts/generate-and-test]]", "[[frameworks/gavel-metrics]]", "[[frameworks/ashwell-choice-patterns]]", "[[studio/d0-baseline-findings]]"]
+tags: [E1, bot-walker, reachability, dead-end, strand, false-choice, state-ledger, run-length, survival, hazard, skill-gap, rapp, ludi, omission, manner-of-play]
+sources: ["[[sources/nielsen-2015-rapp]]", "[[sources/browne-2012-ludi-evolutionary-game-design]]", "[[sources/todd-2024-gavel]]", "[[sources/fendt-2012-illusion-of-agency]]", "[[sources/bauckhage-2012-player-interest-lifetimes]]", "[[sources/xiao-yang-2024-llm-difficulty-testers]]", "[[sources/ashwell-2015-standard-patterns]]", "[[sources/liu-tatar-2026-mage]]", "[[sources/yang-2024-holodeck]]", "[[sources/weissenberger-2004-postal-2-review]]", "[[sources/rose-2013-stanley-parable-behind-the-scenes]]", "[[sources/pope-2012-2013-papers-please-devlog]]", "[[sources/caroux-pujol-2023-meta-analysis-design-choices]]", "[[sources/smith-whitehead-2010-expressive-range]]"]
+compiled_from: ["[[concepts/meaningful-choice]]", "[[concepts/false-choice]]", "[[concepts/agency]]", "[[concepts/state-tracking]]", "[[concepts/gating-and-lock-and-key]]", "[[concepts/quit-points-and-drop-off]]", "[[concepts/compile-vs-correctness]]", "[[concepts/generate-and-test]]", "[[frameworks/gavel-metrics]]", "[[frameworks/ashwell-choice-patterns]]", "[[studio/d0-baseline-findings]]", "[[concepts/ludonarrative-fit]]", "[[concepts/render-and-inspect]]", "[[concepts/expressive-range]]"]
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-10-28
 ---
 
 # Walker metrics (E1)
@@ -24,11 +24,15 @@ updated: 2026-10-08
 where play gets stuck, which choices change anything, which state is used, and
 how long runs last under different ways of choosing. **How.** Deterministic
 walkers over the inkjs runtime (exhaustive, random, fixed-policy), plus two
-proposed goal-directed walkers. $0 except the optional LLM reader walker.
+proposed goal-directed walkers. $0 except the optional LLM reader walker. In
+the cost-ordered cascade the walkers sit after compile and the graph gate and
+before the house and judges ([[concepts/generate-and-test]]).
 **Grain.** Structure and consequence, not experience. Walker numbers never
 stand alone: pair each with house behaviour ([[instruments/the-house]]),
 because structure and experience can point opposite ways
-([[studio/lessons-from-the-witness-loop]] §2).
+([[studio/lessons-from-the-witness-loop]] §2). (Ink only: spatial builds have
+their own ladder, observed by looking from the player's position;
+[[concepts/render-and-inspect]].)
 
 ## Status at c05c6eb
 
@@ -57,12 +61,25 @@ reachable → design measures.
 - Report each rung's pass count, never one pass rate. Compile pass is nearly
   meaningless on its own: 8/9 Sonnet d0 games compiled, 6/9 passed the graph
   gate, and one compiling game stranded 95% of random runs
-  ([[studio/d0-baseline-findings]] §2). MAGE found build pass anti-correlated
-  with mechanism correctness [E] ([[sources/liu-tatar-2026-mage]]).
+  ([[studio/d0-baseline-findings]] §2). In MAGE the build pass rate moved
+  against mechanism correctness [E], though part of the size of that inversion
+  comes from how empty win paths were scored
+  ([[sources/liu-tatar-2026-mage]], pp. 2, 7).
 - Every script that counts successes runs `validateDraft` first: an empty reply
   compiles (rule 19's trap, met twice).
 - Beside every repair or gate result, report **size kept**, so a fix by
   deletion shows ([[concepts/proxy-scoring-and-gaming-the-system]]).
+- **Declared against present.** Diff the source's inventory (knots, endings,
+  variables, locks and keys) against what the brief declares. A declared item
+  missing from the source is an omission, a different failure from one present
+  but never reached, and a clean ladder can hide it: a 3D layout solver kept
+  its scenes valid by quietly dropping what would not fit [E]
+  ([[concepts/compile-vs-correctness]]).
+- Located failures returned to the repair seat are kept in a repair ledger
+  (failure class, verified fix) carried into the next repair note.
+- A structure-first fold may lower first-pass compile while raising every later
+  rung; the concept page asks that any such fold pre-register this as the
+  expected price ([[concepts/compile-vs-correctness]]).
 
 ### 2. Reachability and walk completeness
 
@@ -94,7 +111,12 @@ Per walker policy: the share of runs reaching each ending. Under random play
 the G1 pitches' promised ending was rare (2–9%). Rare is readable only
 against the brief's declared conditions for each ending: *earned* (reachable
 by attentive play, rare by chance) versus *hidden* (rare under any play). The
-baseline walkers below are what separate the two.
+baseline walkers below are what separate the two. Where the brief declares
+endings open in any order with no steering, read the informed walker's
+distribution against that claim: makers who meant not to steer were still
+felt to nudge (one interview, [P];
+[[sources/rose-2013-stanley-parable-behind-the-scenes|Rose 2013]]). Whether
+players *feel* steered is the house's question, not the walker's.
 
 ### 5. Choice consequence, per authored choice
 
@@ -111,7 +133,14 @@ baseline walkers below are what separate the two.
   **branching** (different knots or endings). Fendt et al. found players rate
   acknowledged convergence close to real branching on most agency items, but
   not on the counterfactual belief [E] ([[concepts/false-choice]]). The four
-  counts keep that distinction visible.
+  counts keep that distinction visible. Keep called back apart from branching
+  in particular: only Fendt's branching version called back, so part of its
+  advantage may be remembering, not branching ([[concepts/state-tracking]],
+  [S] reading of the design).
+- **Payoff parity.** For choices the brief frames as moral, compare what each
+  option pays in state; near-parity is flagged, since the choice's weight must
+  then come from elsewhere ([[concepts/false-choice]];
+  [[concepts/ludonarrative-fit]]).
 - Report the share of authored choices any walk actually reached; an
   unreached choice has no class.
 
@@ -128,7 +157,14 @@ a measure of it ([[concepts/agency]]).
   does not matter), read-never-written (unreachable content), read before any
   write on some path.
 - Single-stat dominance: one variable tested in most conditions.
+- **Early lock-in** (thin grounding, [S]): the share of later tests whose
+  outcome is already fixed by a stat's value at an early depth, a sign that
+  early advantage decides the rest ([[concepts/state-tracking]]).
 - Memory index: the count of conditionals on visit counts or flags, per knot.
+- **Recaps that track.** For passages that sum up past play, compare their
+  text across runs that reached them with different state. A recap identical
+  under different histories was written from the script, not the player's
+  deeds (one review, [P]; [[concepts/state-tracking]]).
 - **Carried through each bottleneck**: variables set before a merge and read
   after it. A declared Branch-and-Bottleneck carrying none is a hard D4 fail
   already ([[frameworks/ashwell-choice-patterns]]).
@@ -151,11 +187,17 @@ facts each variable carries; detection is then a walk
 ([[concepts/consistency-and-state-errors]]). Candidate, after the state ledger
 exists.
 
-### 10. Coverage per run
+### 10. Coverage per run, and per manner of play
 
 Share of authored passages one playthrough sees, under each policy. A
 Time Cave expects low coverage per run; a Gauntlet high
 ([[frameworks/ashwell-choice-patterns]]). Read against the declared pattern.
+
+Where the brief allows several manners of play (restraint as well as force,
+say), run a fixed-policy walker per manner and count the content and
+callbacks only that manner reaches. A manner the game permits but never
+answers collapses into the others' route: possible is not answered (one
+review, [P]; [[concepts/false-choice]]).
 
 ### 11. Run-length distributions, survival and hazard
 
@@ -201,7 +243,10 @@ alive, a resource kept):
 - First-option ≈ random ≈ informed on every goal suggests cosmetic choices.
 - **Foreclosure points** (oracle by-product, $0): choice points at which some
   option makes a declared ending unreachable. Count them and where they sit;
-  a foreclosure with no prior signal is a blind choice at its sharpest.
+  a foreclosure with no prior signal is a blind choice at its sharpest. Note
+  too where one option forecloses and another keeps the way open: uneven
+  reversibility is a feature of the choice worth recording, not a fault (one
+  game's devlog, [P]; [[concepts/meaningful-choice]]).
 
 A mood piece may intend a small gap. The expected gap is set **per project, in
 the brief's instrument record, before measuring** ([[concepts/meaningful-choice]]),
@@ -226,11 +271,20 @@ never inferred after.
 - **Most plausible metrics do not track taste.** 17 of LUDI's 57 aesthetic
   measures matched human rankings [E]. Walker metrics are flaw detectors and
   structural descriptors, not quality scores; any new one needs calibration
-  against house or human verdicts before it enters a stop rule.
+  against house or human verdicts before it enters a stop rule. Branching
+  counts in particular have no enjoyment evidence behind them: only 4 of 70
+  enjoyment experiments manipulated narrative, and none were pooled [M]
+  ([[sources/caroux-pujol-2023-meta-analysis-design-choices|Caroux & Pujol 2023]],
+  pp. 11–12).
 - **Ledgers can be met by subtraction.** Deleting a variable clears
   written-never-read; collapsing a choice clears false choice. Size kept,
   choice count and variable count are reported beside every ledger result
   ([[studio/lessons-from-the-witness-loop]] §6).
+- **A gate narrows what survives.** Where walker results select or reject
+  drafts, compare the spread of structural descriptors (pattern, branching,
+  ending count, length) across drafts before and after the gate; one
+  selector in a level generator collapsed its range while another kept it [E]
+  ([[concepts/expressive-range]]).
 - **Walkability is a design constraint**: every variable multiplies the state
   space. Bounded walks on 40-knot games are lower bounds; the per-unit loop
   (G2) is the fix ([[studio/d0-baseline-findings]] §2).
@@ -238,11 +292,11 @@ never inferred after.
 ## Concepts operationalised
 
 [[concepts/meaningful-choice]] (consequence definitions, skill gap) ·
-[[concepts/false-choice]] (four-way classification, first-option baseline) ·
+[[concepts/false-choice]] (four-way classification, first-option baseline, manner coverage) ·
 [[concepts/agency]] (option availability, labelled as structural) ·
-[[concepts/state-tracking]] (state ledger) ·
+[[concepts/state-tracking]] (state ledger, recaps) ·
 [[concepts/gating-and-lock-and-key]] (lock order) ·
 [[concepts/quit-points-and-drop-off]] (strands, run-length survival) ·
-[[concepts/compile-vs-correctness]] (the ladder) ·
+[[concepts/compile-vs-correctness]] (the ladder, declared against present) ·
 [[concepts/consistency-and-state-errors]] (contradiction audit) ·
 [[concepts/critical-path]] (ending distribution by policy)

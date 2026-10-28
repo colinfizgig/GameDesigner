@@ -56,9 +56,9 @@ regenerates the catalogue from page frontmatter on every ingest.
 | Instruments (never shown to the Author) | 6 | [[index/instruments]] |
 | Instrument candidates (never shown to the Author) | 21 | [[index/outputs-instrument-candidates]] |
 | Plans and hand-offs | 3 | [[index/outputs]] |
-| Synthesis | 9 | [[index/synthesis]] |
-| Concepts | 150 | [[index/concepts]] |
+| Synthesis | 10 | [[index/synthesis]] |
+| Concepts | 163 | [[index/concepts]] |
 | Frameworks | 21 | [[index/frameworks]] |
 | Studio (Ships of Thespis, read-only mirror) | 7 | [[index/studio]] |
-| Sources | 252 | [[index/sources]] |
-| Literature (people and bodies of work) | 84 | [[index/lit]] |
+| Sources | 264 | [[index/sources]] |
+| Literature (people and bodies of work) | 85 | [[index/lit]] |

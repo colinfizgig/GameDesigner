@@ -4,7 +4,7 @@ type: handbook
 status: draft
 compiled_from: ["[[concepts/time-loops]]", "[[concepts/clockwork-worlds-and-schedules]]", "[[concepts/what-persists-across-a-loop]]", "[[concepts/layered-knowledge]]", "[[concepts/the-perfect-run]]", "[[concepts/trapped-spaces-and-wraparound]]", "[[concepts/knowledge-based-progression]]", "[[concepts/ability-and-knowledge-gates]]", "[[concepts/mystery-structure-and-clue-economy]]", "[[concepts/impossible-spaces]]", "[[concepts/curiosity]]", "[[concepts/held-open-ambiguity]]", "[[concepts/competence-and-mastery]]", "[[concepts/challenge-and-difficulty]]", "[[concepts/fun]]", "[[concepts/work-and-routine-as-play]]", "[[concepts/puzzle-design]]", "[[concepts/learning-progress]]", "[[concepts/rule-ladders]]", "[[concepts/characters-as-rule-systems]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/gilbert-1989-why-adventure-games-suck]]"]
 created: 2026-10-10
-updated: 2026-10-27
+updated: 2026-10-28
 ---
 
 # Loops and clockwork worlds

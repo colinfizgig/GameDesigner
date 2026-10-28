@@ -2,9 +2,9 @@
 title: Systems and rules
 type: handbook
 status: draft
-compiled_from: ["[[concepts/feedback-loops]]", "[[concepts/emergent-dynamics]]", "[[concepts/defining-games]]", "[[concepts/games-as-artifacts]]", "[[concepts/designer-and-player-perspectives]]", "[[concepts/challenge-and-difficulty]]", "[[concepts/world-consistency-and-secondary-belief]]", "[[concepts/multiple-solutions-and-systemic-design]]", "[[concepts/ludonarrative-fit]]", "[[concepts/design-by-subtraction]]", "[[concepts/variety-and-cohesion]]", "[[frameworks/gavel-metrics]]", "[[frameworks/game-design-patterns-bjork]]", "[[frameworks/mechanics-as-verbs]]", "[[frameworks/caillois-play-forms]]", "[[studio/studio-mode-architecture]]", "[[sources/juul-2005-half-real]]", "[[sources/hogenbirk-2018-clarifying-incoherence]]", "[[sources/tolkien-1947-on-fairy-stories]]", "[[sources/chiu-2022-real-life-escape-room]]", "[[sources/veldkamp-2020-escape-education]]"]
+compiled_from: ["[[concepts/feedback-loops]]", "[[concepts/emergent-dynamics]]", "[[concepts/defining-games]]", "[[concepts/games-as-artifacts]]", "[[concepts/designer-and-player-perspectives]]", "[[concepts/challenge-and-difficulty]]", "[[concepts/world-consistency-and-secondary-belief]]", "[[concepts/multiple-solutions-and-systemic-design]]", "[[concepts/ludonarrative-fit]]", "[[concepts/design-by-subtraction]]", "[[concepts/variety-and-cohesion]]", "[[frameworks/gavel-metrics]]", "[[frameworks/game-design-patterns-bjork]]", "[[frameworks/mechanics-as-verbs]]", "[[frameworks/caillois-play-forms]]", "[[studio/studio-mode-architecture]]", "[[sources/juul-2005-half-real]]", "[[sources/hogenbirk-2018-clarifying-incoherence]]", "[[sources/tolkien-1947-on-fairy-stories]]", "[[sources/chiu-2022-real-life-escape-room]]", "[[sources/veldkamp-2020-escape-education]]", "[[concepts/novum-and-cognitive-estrangement]]"]
 created: 2026-10-08
-updated: 2026-10-26
+updated: 2026-10-28
 ---
 
 # Systems and rules
@@ -138,11 +138,17 @@ stats and relationship values of choice-based fiction too.
     game, a mystery, an eerie place), the less incoherence players will
     forgive, so put helps and comforts into conventions and keep the law
     whole. Strange laws are fine if they hold; prefer fewer marvels that
-    hold over many that wobble. (theory, Tolkien's secondary belief, Juul's
-    incoherent worlds and Hogenbirk's reading of players as charitable
-    interpreters, with immersive-sim and Team Ico testimony; the
-    world-or-convention reconciliation is our reading and untested with
-    players: [[concepts/world-consistency-and-secondary-belief]],
+    hold over many that wobble, and rest them on an exactly observed
+    ordinary. In a speculative world, name its one new law in a sentence and
+    trace its consequences through work, home, institutions and everyday
+    objects, so a player who grasps it can predict what the world will
+    hold. (theory, Tolkien's secondary belief, Juul's incoherent worlds,
+    Hogenbirk's reading of players as charitable interpreters and Suvin's
+    novum, with immersive-sim and Team Ico testimony; the
+    world-or-convention reconciliation and the novum as a learnable rule
+    are our reading and untested with players:
+    [[concepts/world-consistency-and-secondary-belief]],
+    [[concepts/novum-and-cognitive-estrangement]],
     [[concepts/multiple-solutions-and-systemic-design]],
     [[concepts/designer-and-player-perspectives]])
 
@@ -196,7 +202,8 @@ stats and relationship values of choice-based fiction too.
 - How much should skill decide, against luck? Are late comebacks wanted?
 - Is there a clock, and how often should players fail it?
 - Which parts should players read as world and which as plain convention?
-  Is the world's law itself the puzzle?
+  Is the world's law itself the puzzle, and if the world is speculative,
+  what is its one new law?
 - What should scarcity mean thematically, and how faithful must the model
   of its subject be?
 - What are the component limits (cards only, print size, no app)?
