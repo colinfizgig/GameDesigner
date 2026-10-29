@@ -8,7 +8,7 @@ evidence: mixed
 tags: [multi-agent, roles, seats, templates, debug-protocol, redundancy, what-was-validated]
 sources: ["[[sources/chen-2023-gamegpt]]", "[[sources/jiang-2026-opengame]]", "[[sources/li-2026-autobg]]", "[[sources/earle-2025-scriptdoctor]]", "[[sources/gallotta-2024-llms-and-games-survey]]", "[[sources/hu-2024-scenecraft]]", "[[sources/panickssery-2024-llm-self-preference]]", "[[sources/kim-2025-correlated-errors-llms]]"]
 created: 2026-10-08
-updated: 2026-10-26
+updated: 2026-10-29
 ---
 
 # Agentic and multi-agent design pipelines
@@ -86,6 +86,18 @@ critic and persona modules ([[sources/li-2026-autobg|Li et al. 2026b]]).
 > within about 900 characters; the transfer is to keep the designer and pen
 > seats split even when one model could fill both
 > ([[studio/lessons-from-the-witness-loop]], §7).
+
+> [!studio] **The executor's self-report** ([[field-reports/out-of-bounds-2026-10-29-revision-claims-need-a-second-reader]]).
+> [P]. At Out of Bounds, author seats answering a critique reported more fixed
+> than a separate reader confirmed, and a narrow pass changed things it was not
+> asked to. The reviewer role checks the report as well as the work: what was
+> claimed, and what else moved.
+
+> [!studio] **No design through the repair channel** ([[field-reports/out-of-bounds-2026-10-29-build-fixes-must-not-carry-design]]).
+> [P]. At an Out of Bounds gate a break-in finding that changed a rule was
+> relayed straight to the builder; the build then departed from the document
+> under test and the behaviour went unread. The same split as above, from the
+> other side: a fix that changes what the rules allow goes to the author seat.
 
 ## Related
 

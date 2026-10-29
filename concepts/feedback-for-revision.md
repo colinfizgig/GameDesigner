@@ -9,7 +9,7 @@ tags: [feedback, revision, critique, observation, actionable, located, prioritis
 scope: design
 sources: ["[[sources/medlock-2002-rite-method]]", "[[sources/ambinder-2009-valve-playtesting]]", "[[sources/level-design-book]]", "[[sources/sigman-2005-paper-prototyping]]", "[[sources/fullerton-game-design-workshop]]", "[[sources/cormio-2024-design-approaches-conversations]]", "[[sources/birdwell-1999-valve-cabal]]", "[[sources/norton-2012-ikea-effect]]", "[[sources/li-2026-autobg]]", "[[sources/li-2026-meeplelm]]", "[[sources/earle-2025-scriptdoctor]]", "[[sources/kahneman-sibony-sunstein-2021-noise]]", "[[sources/lorenz-2011-social-influence-wisdom-of-crowds]]", "[[sources/knaving-bjork-designing-for-fun]]"]
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-10-29
 ---
 
 # Feedback for revision
@@ -233,6 +233,20 @@ note moves a generated draft ([[studio/lessons-from-the-witness-loop]];
 > traced or inferred items the play check that would settle it; ordered by
 > whether play can continue, then by how many routes it touches; fixes left to
 > the author. Its calibration record stays on the instrument side.
+
+> [!studio] **Confirmed on paper, still wrong in play** ([[field-reports/out-of-bounds-2026-10-29-openings-are-found-not-repaired]]).
+> [E], small, agent players. Bears out "critique the text, or check the play?"
+> above. Two Out of Bounds designs went through two revision rounds the critic
+> largely confirmed as made; at the next play the opening was still hard to
+> enter, and some rules confirmed as settled went wrong in a new form. The
+> critic's observations about who the opening reaches were the ones play bore
+> out most often.
+
+> [!studio] **The reviser's own account over-claims** ([[field-reports/out-of-bounds-2026-10-29-revision-claims-need-a-second-reader]]).
+> [P]. In four Out of Bounds revision passes the author seat counted more of
+> the critique fixed than a blind second reader confirmed (about twice as many
+> in the first round), and one narrow pass made unasked changes that broke a
+> law of the design. Uptake has to be read by someone other than the reviser.
 
 ## Related
 

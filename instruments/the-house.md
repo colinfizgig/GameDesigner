@@ -9,7 +9,7 @@ tags: [E3, house, procedural-personas, quit-point, felt-intensity, blind-protoco
 sources: ["[[sources/holmgard-2019-procedural-personas]]", "[[sources/xiao-yang-2024-llm-difficulty-testers]]", "[[sources/li-2026-meeplelm]]", "[[sources/li-2026-autobg]]", "[[sources/huang-2026-narra-gym]]", "[[sources/ma-2026-ncp-bench]]", "[[sources/ambinder-2009-valve-playtesting]]", "[[sources/yee-2005-motivations-mmorpgs]]", "[[sources/hamari-tuunanen-2014-player-types]]", "[[sources/desurvire-2004-hep-heuristics]]", "[[sources/kim-2025-correlated-errors-llms]]", "[[sources/lorenz-2011-social-influence-wisdom-of-crowds]]", "[[sources/kahneman-sibony-sunstein-2021-noise]]"]
 compiled_from: ["[[concepts/llm-playtesters]]", "[[concepts/persona-simulation]]", "[[concepts/player-types-and-personas]]", "[[concepts/quit-points-and-drop-off]]", "[[concepts/questionnaire-validity]]", "[[concepts/playtesting]]", "[[frameworks/bartle-and-player-typologies]]", "[[studio/lessons-from-the-witness-loop]]", "[[studio/studio-mode-architecture]]", "[[concepts/independence-of-judges]]", "[[concepts/fresh-testers]]", "[[outputs/instrument-candidates/ic010-nugget-test-out-of-bounds]]"]
 created: 2026-10-08
-updated: 2026-10-28
+updated: 2026-10-29
 ---
 
 # The house (E3)
@@ -111,6 +111,8 @@ a Goodhart risk: [[concepts/player-types-and-personas]]). Numbers are never
 compared across house versions. **Log each persona's model on every showing**
 and in every table: one model's personas are nearer one reader asked several
 times than several readers (Kim et al.: knowledge questions; for play, [S]).
+Separate seats with authorship stripped do recover some independence within
+one family (one game, agent seats, [P]); that eases this discount, not lifts it.
 
 ## 2. Protocol
 
@@ -122,6 +124,11 @@ times than several readers (Kim et al.: knowledge questions; for play, [S]).
   rendered as text strongly affects agent results (Xiao & Yang, pp. 10–11).
   Each persona plays from a clean folder holding only what a player receives,
   never source it could read the answer from (a fix the nugget test needed).
+- **The build matches its document.** Each build shown lists every
+  departure from the design document under test, logged with the showing.
+  A departure the designer did not make is a confound, not a fix: the
+  behaviour it touches is reported as unread for that run, never as a
+  finding ([[concepts/playtesting]]; one game's gate, [P]).
 - **Separate packets** (ruled 2026-10-28). Each persona's folder holds its own
   packet, its persona sheet and its own pre-play knowledge (§1, "What it may
   know"), and nothing else. A persona opens only its own packet and never
@@ -138,7 +145,9 @@ times than several readers (Kim et al.: knowledge questions; for play, [S]).
   Seeing others' answers narrowed spread and raised confidence, not accuracy [E]
   ([[sources/lorenz-2011-social-influence-wisdom-of-crowds|Lorenz et al. 2011]],
   Fig. 1–2; estimates, so [S] for play; [[sources/kahneman-sibony-sunstein-2021-noise|Kahneman et al. 2021]],
-  Ch. 8, [P]). Stated confidence is never a weight.
+  Ch. 8, [P]). Stated confidence is never a weight. Whoever codes or scores
+  the logs is briefed in the order of the work, so no earlier run's results
+  are in view before they score (one game's gate, [P]).
 - **An empty answer is a true answer** on every item. Asked per scene,
   personas filled every column ("restless" at 98–100%) until that was allowed.
 - **A suggestion is a symptom**, never the fix (spec E3; Ambinder's rule that

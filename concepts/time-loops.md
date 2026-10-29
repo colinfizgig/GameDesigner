@@ -8,7 +8,7 @@ evidence: mixed
 tags: [time-loop, groundhog-day, majoras-mask, outer-wilds, deathloop, loop-length, skip-time, redoing, ending-the-loop, repetition, character-arc]
 sources: ["[[sources/barkman-2022-videogame-time-loops]]", "[[sources/genovesi-2025-taxonomy-of-time-loops]]", "[[sources/van-mol-2025-decisions-in-the-loop]]", "[[sources/brown-2019-clockwork-games-and-time-loops]]", "[[sources/nintendo-2015-iwata-asks-majoras-mask-3d]]", "[[sources/64-dream-2000-majoras-mask-interview]]", "[[sources/outer-wilds-later-designer-interviews]]", "[[sources/cameron-2015-outer-wilds-road-to-igf]]", "[[sources/deathloop-bakaba-interviews-2021]]", "[[sources/sexy-brutale-design-interviews]]", "[[sources/xbox-wire-2021-pearce-forgotten-city]]", "[[sources/king-2021-antonio-twelve-minutes]]", "[[sources/couture-2019-minit-road-to-igf]]", "[[sources/elsinore-golden-glitch-interviews]]", "[[sources/ghost-trick-takumi-interview-and-criticism]]", "[[sources/groundhog-day-and-palm-springs-makers-accounts]]", "[[sources/keogh-2014-notes-on-pt]]", "[[sources/winslow-yost-2022-stanley-parable-exhausting]]", "[[sources/automaton-2024-kotake-exit-8-origins]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/gilbert-1989-why-adventure-games-suck]]"]
 created: 2026-10-10
-updated: 2026-10-26
+updated: 2026-10-29
 ---
 
 # Time loops
@@ -196,6 +196,16 @@ The remedies on record:
 > view is developed in [[concepts/work-and-routine-as-play]],
 > [[concepts/practice-and-deliberate-mastery]] and
 > [[concepts/stoic-acceptance-in-games]].
+
+> [!studio] **Waiting fills a repeated day** ([[field-reports/out-of-bounds-2026-10-29-repeat-days-fill-with-waiting]]).
+> [E], small, agent players. In two pre-registered plays of two Out of Bounds
+> designs, where each help waited on a fixed hour, players spent much of each
+> day letting time pass, and re-running a known morning was the reason they
+> named for stopping. Waits that stop at events and shortcuts through a learned
+> morning made the waiting quicker to play, not fuller. This weighs on the
+> contradiction above: the redone mornings read as cost, though the acts redone
+> were mostly not yet ones of skill or care, so it cautions the decision rather
+> than overturning it. It bears on the long-day question below too.
 
 > [!contradiction] **A visible deadline versus no clock.** *Majora's Mask*
 > and *Outer Wilds* run a clock the player cannot stop; *Deathloop* removed

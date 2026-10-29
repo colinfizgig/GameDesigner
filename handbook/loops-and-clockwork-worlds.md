@@ -2,9 +2,9 @@
 title: Loops and clockwork worlds
 type: handbook
 status: draft
-compiled_from: ["[[concepts/time-loops]]", "[[concepts/clockwork-worlds-and-schedules]]", "[[concepts/what-persists-across-a-loop]]", "[[concepts/layered-knowledge]]", "[[concepts/the-perfect-run]]", "[[concepts/trapped-spaces-and-wraparound]]", "[[concepts/knowledge-based-progression]]", "[[concepts/ability-and-knowledge-gates]]", "[[concepts/mystery-structure-and-clue-economy]]", "[[concepts/impossible-spaces]]", "[[concepts/curiosity]]", "[[concepts/held-open-ambiguity]]", "[[concepts/competence-and-mastery]]", "[[concepts/challenge-and-difficulty]]", "[[concepts/fun]]", "[[concepts/work-and-routine-as-play]]", "[[concepts/puzzle-design]]", "[[concepts/learning-progress]]", "[[concepts/rule-ladders]]", "[[concepts/characters-as-rule-systems]]", "[[concepts/ritual-and-daily-rhythm]]", "[[concepts/uncertainty]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/gilbert-1989-why-adventure-games-suck]]"]
+compiled_from: ["[[concepts/time-loops]]", "[[concepts/clockwork-worlds-and-schedules]]", "[[concepts/what-persists-across-a-loop]]", "[[concepts/layered-knowledge]]", "[[concepts/the-perfect-run]]", "[[concepts/trapped-spaces-and-wraparound]]", "[[concepts/knowledge-based-progression]]", "[[concepts/ability-and-knowledge-gates]]", "[[concepts/mystery-structure-and-clue-economy]]", "[[concepts/impossible-spaces]]", "[[concepts/curiosity]]", "[[concepts/held-open-ambiguity]]", "[[concepts/competence-and-mastery]]", "[[concepts/challenge-and-difficulty]]", "[[concepts/fun]]", "[[concepts/work-and-routine-as-play]]", "[[concepts/puzzle-design]]", "[[concepts/learning-progress]]", "[[concepts/rule-ladders]]", "[[concepts/characters-as-rule-systems]]", "[[concepts/ritual-and-daily-rhythm]]", "[[concepts/uncertainty]]", "[[sources/koster-2003-theory-of-fun]]", "[[sources/gilbert-1989-why-adventure-games-suck]]", "[[field-reports/out-of-bounds-2026-10-29-repeat-days-fill-with-waiting]]"]
 created: 2026-10-10
-updated: 2026-10-28
+updated: 2026-10-29
 ---
 
 # Loops and clockwork worlds
@@ -39,9 +39,12 @@ worlds that start again.
    a helper, shortened by what was kept, or kept whole as work the game
    values. Keep an act whole only if it asks for a judgement each time and
    serves someone the player can see; cut anything in the day that carries
-   no meaning, because it will be passed many times. (designers' accounts;
-   they disagree on the last option: [[concepts/time-loops]],
-   [[concepts/work-and-routine-as-play]])
+   no meaning, because it will be passed many times. Once the player has
+   mastered a stretch, it asks nothing new: let them skip it or hand it
+   off, so the next pass begins where something is still to be found or
+   done well. (designers' accounts; they disagree on the last option; the
+   mastered stretch rests on one small playtest with agent players:
+   [[concepts/time-loops]], [[concepts/work-and-routine-as-play]])
 
 4. **Plan the run of days as a ladder of lessons.** Succeeding keeps a
    player in the day; getting better is what carries them through the run of
@@ -69,9 +72,16 @@ worlds that start again.
    night there are three different visits. Keep it deterministic, so a
    lesson from yesterday holds today; leave chance out of anything the
    player is meant to learn. Rough out the whole day and walk it before
-   finishing any part, because late changes ripple everywhere. (practice of
-   *The Sexy Brutale* and *Deathloop*, with learning theory on chance:
-   [[concepts/clockwork-worlds-and-schedules]], [[concepts/learning-progress]])
+   finishing any part, because late changes ripple everywhere. As you walk
+   it, mark the hours the player would spend only waiting. Where help hangs
+   on fixed hours, the clock sets the day's shape and the player waits for
+   it; spread what matters across the day, give the hours between something
+   to attend to, or let the player choose when a help comes. A quicker way
+   to pass time shortens the wait without filling it. (practice of
+   *The Sexy Brutale* and *Deathloop*, with learning theory on chance; the
+   waiting rests on one small playtest with agent players:
+   [[concepts/clockwork-worlds-and-schedules]], [[concepts/learning-progress]],
+   [[concepts/work-and-routine-as-play]])
 
 6. **Size the day to memory, and divide a long one.** Shorter loops are
    easier to hold in mind and lighter to begin again; *Majora's Mask* and
@@ -239,7 +249,9 @@ worlds that start again.
   costs something makes the player plan and take care; *Majora's Mask* was
   built that way. The brief decides. Where the direction values work,
   remove repeated *finding* entirely and keep repeated *doing* that asks for
-  skill or care and changes a little each day. (disputed:
+  skill or care and changes a little each day, and test that it still asks
+  for them: a mastered stretch redone reads as cost, not care. (disputed;
+  the caution is one small playtest:
   [[concepts/time-loops]], [[concepts/work-and-routine-as-play]])
 - **Failure as fault, or failure as method.** Older adventure-game fairness
   holds that a careful player should never need to die or reload. A loop
@@ -302,7 +314,8 @@ worlds that start again.
 - Which people should the player learn to read, and does anyone break their
   pattern at the end?
 - Can the player see the clock? Can they pass time, or end a day early?
-  Which events should land at the last moment?
+  Which events should land at the last moment? What fills the hours
+  between the ones that matter?
 - How long is a day, and what should a late mistake cost? What should a
   failed day teach?
 - Does the last day mend everything?

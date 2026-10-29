@@ -8,7 +8,7 @@ evidence: mixed
 tags: [work-as-play, routine, chores, labour, grind, padding, effort, care, daily-loop, papers-please, spiritfarer, death-stranding, animal-crossing]
 sources: ["[[sources/alexander-2014-pope-papers-please]]", "[[sources/ellingsworth-2021-guerin-spiritfarer]]", "[[sources/mcaloon-2019-kojima-death-stranding]]", "[[sources/nwr-2006-eguchi-animal-crossing]]", "[[sources/foddy-2018-getting-over-it-interviews]]", "[[sources/yee-2006-labor-of-fun]]", "[[sources/inzlicht-2018-effort-paradox]]", "[[sources/norton-2012-ikea-effect]]", "[[sources/marcus-aurelius-meditations-long]]", "[[sources/dubbelman-2016-narrative-game-mechanics]]", "[[sources/knaving-bjork-designing-for-fun]]", "[[sources/worthplaying-2003-desi-postal-2-interview]]", "[[sources/morrissette-2017-glory-to-arstotzka]]", "[[sources/short-2018-project-horseshoe-coziness]]"]
 created: 2026-10-10
-updated: 2026-10-28
+updated: 2026-10-29
 ---
 
 # Work and routine as play
@@ -131,6 +131,11 @@ second jobs ([[sources/yee-2006-labor-of-fun|Yee 2006]]).
   ([[sources/short-2018-project-horseshoe-coziness|Short et al. 2018]], §5).
   The cadence of such tasks is on [[concepts/ritual-and-daily-rhythm]];
   tending things that grow or live, on [[concepts/care-and-tending]].
+- [E] Small, agent players: in a repeating day, a morning players had already
+  mastered became the reason they gave for stopping, and hours spent waiting
+  for a fixed time read as empty however quickly they could be passed
+  ([[field-reports/out-of-bounds-2026-10-29-repeat-days-fill-with-waiting]]).
+  The line fell where the repeated act no longer asked anything new.
 
 ### Where the line falls [S]
 

@@ -8,7 +8,7 @@ evidence: practitioner
 tags: [design-hypothesis, observation, think-aloud, telemetry, blind-protocol, suggestions-as-symptoms, human-sessions]
 sources: ["[[sources/ambinder-2009-valve-playtesting]]", "[[sources/desurvire-2004-hep-heuristics]]", "[[sources/sweetser-wyeth-2005-gameflow]]", "[[sources/holmgard-2019-procedural-personas]]", "[[sources/cormio-2024-design-approaches-conversations]]", "[[sources/level-design-book]]", "[[sources/mda-framework]]", "[[sources/medlock-2002-rite-method]]", "[[sources/fullerton-game-design-workshop]]", "[[sources/birdwell-1999-valve-cabal]]", "[[sources/weinbaum-2015-eastshade-tissue-testing]]", "[[sources/van-dongen-2018-finding-enough-playtesters]]", "[[sources/sigman-2005-paper-prototyping]]", "[[sources/lorenz-2011-social-influence-wisdom-of-crowds]]", "[[sources/kahneman-sibony-sunstein-2021-noise]]"]
 created: 2026-10-08
-updated: 2026-10-26
+updated: 2026-10-29
 ---
 
 # Playtesting
@@ -146,6 +146,13 @@ expert review ([[lit/desurvire-heather]]).
 > blind protocol (observe first, debrief second) and treats a player's
 > suggestion as a symptom, never the fix
 > ([[studio/studio-mode-architecture]], E3, E5). E5 has not started.
+
+> [!studio] **A departure is a confound** ([[field-reports/out-of-bounds-2026-10-29-build-fixes-must-not-carry-design]]).
+> [P]. At an Out of Bounds gate a fix made in the build alone changed a rule
+> of the design under test, and the behaviour it touched could not be read
+> for a second play. A build lists every departure from its document; one the
+> designer did not make is a confound, not a fix. Observers are briefed in
+> the order they work, so they do not see results before they score.
 
 ## Related
 

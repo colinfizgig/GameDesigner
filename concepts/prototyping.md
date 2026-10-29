@@ -8,7 +8,7 @@ evidence: practitioner
 tags: [prototype, paper-prototype, physical-prototype, digital-prototype, game-feel, throwaway, fidelity, one-question, prototype-stages, playcentric]
 sources: ["[[sources/fullerton-game-design-workshop]]", "[[sources/sigman-2005-paper-prototyping]]", "[[sources/hunt-thomas-2003-tracer-bullets]]", "[[sources/birdwell-1999-valve-cabal]]", "[[sources/gilbert-2011-vertical-slice]]", "[[sources/cormio-2024-design-approaches-conversations]]"]
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-10-29
 ---
 
 # Prototyping (paper and digital)
@@ -98,6 +98,13 @@ software's distinction between throwaway prototypes and kept code
 > used chiefly for feel and for negotiating a shared idea within the team; it
 > was skimmed, not ingested. No study compares paper-first with digital-first
 > outcomes.
+
+> [!studio] **The opening as a prototype's question** ([[field-reports/out-of-bounds-2026-10-29-openings-are-found-not-repaired]]).
+> [E], small, agent players. Two blind Out of Bounds designs could not be
+> entered by cold players at their first play; two rounds of rule repair,
+> each with the opening named first, left it hard to enter at the second play.
+> The first minutes are a question a document cannot answer. A case for trying
+> them as a one-question prototype before the document is refined, not after.
 
 ## Related
 

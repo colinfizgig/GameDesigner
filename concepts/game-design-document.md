@@ -8,7 +8,7 @@ evidence: empirical
 tags: [gdd, documentation, planning, vision, design-brief]
 sources: ["[[sources/cormio-2024-design-approaches-conversations]]", "[[sources/level-design-book]]", "[[sources/birdwell-1999-valve-cabal]]"]
 created: 2026-10-08
-updated: 2026-10-26
+updated: 2026-10-29
 ---
 
 # Game design document (GDD)
@@ -50,6 +50,12 @@ long specification to a short living page.
 > recorded what play had settled as much as it planned (Birdwell 1999). Both are
 > practitioner reports; the difference may be one of studio culture rather than
 > of method.
+
+> [!studio] **What play has settled** ([[field-reports/out-of-bounds-2026-10-29-openings-are-found-not-repaired]]).
+> [E], small, agent players. At Out of Bounds the design document's rules were
+> tightened twice to fix an opening players could not find, and the opening
+> did not move far. It sides with Cabal's practice for the first minutes at
+> least: the document should record an opening play has found, not plan one.
 
 > [!studio] A brief, not a document
 > Studio mode condenses a consensus GDD outline into a design brief that keeps

@@ -9,7 +9,7 @@ tags: [D4, graph-gate, pattern-classifier, declared-vs-realised, expressive-rang
 sources: ["[[sources/ashwell-2015-standard-patterns]]", "[[sources/smith-whitehead-2010-expressive-range]]", "[[sources/anderson-2024-homogenization-creative-ideation]]", "[[sources/wenger-kenett-2025-creative-homogeneity]]", "[[sources/li-2025-cardiverse]]", "[[sources/todd-2024-gavel]]", "[[sources/level-design-book]]", "[[sources/aarseth-2012-narrative-theory-of-games]]", "[[sources/kim-2025-correlated-errors-llms]]", "[[sources/jiang-2026-opengame]]", "[[sources/macklin-sharp-2016-design-values]]", "[[sources/huang-2025-what-if]]", "[[sources/rose-2013-stanley-parable-behind-the-scenes]]", "[[sources/lu-2026-narrative-and-sdt]]"]
 compiled_from: ["[[concepts/branching-structure]]", "[[concepts/expressive-range]]", "[[concepts/homogenisation-and-house-style]]", "[[frameworks/ashwell-choice-patterns]]", "[[studio/d0-baseline-findings]]", "[[studio/open-decisions-and-next-steps]]", "[[studio/lessons-from-the-witness-loop]]", "[[concepts/independence-of-judges]]"]
 created: 2026-10-08
-updated: 2026-10-28
+updated: 2026-10-29
 ---
 
 # Structure and expressive range
@@ -174,7 +174,9 @@ implementation change they would not have noticed without the plot [E] (p. 4).
   a narrowing no single verdict shows (screening monoculture,
   [[sources/kim-2025-correlated-errors-llms|Kim et al. 2025]], Sec. 5; carried
   to design judging, [S]). Record the model behind each gate and judge
-  ([[concepts/independence-of-judges]]).
+  ([[concepts/independence-of-judges]]). A separate seat with authorship
+  stripped recovers some independence on checkable faults even on one model
+  (one game, [P]); nothing yet shows it widens what a one-model screen lets through.
 - **Templates fix shape as well as steadying it** [T]
   ([[sources/jiang-2026-opengame|Jiang et al. 2026]], p. 2). A change to the
   studio's game template is the kind of quiet implementation change Smith and

@@ -8,7 +8,7 @@ evidence: mixed
 tags: [wisdom-of-crowds, independence, diversity, aggregation, noise, noise-audit, decision-hygiene, correlated-errors, self-preference, director, clerk, panels]
 sources: ["[[sources/surowiecki-2004-wisdom-of-crowds]]", "[[sources/lorenz-2011-social-influence-wisdom-of-crowds]]", "[[sources/kahneman-sibony-sunstein-2021-noise]]", "[[sources/kim-2025-correlated-errors-llms]]", "[[sources/panickssery-2024-llm-self-preference]]", "[[sources/ambinder-2009-valve-playtesting]]"]
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-10-29
 ---
 
 # Independence of judges
@@ -119,6 +119,13 @@ puts AI panels on the weak side of every condition.
 > [!question] How much independence does swapping the model buy?
 > Kim et al. measure knowledge questions. Whether different models also share **design**
 > and **taste** errors is unmeasured; the homogenisation evidence suggests they do.
+
+> [!studio] **A separate seat, same model** ([[field-reports/out-of-bounds-2026-10-29-revision-claims-need-a-second-reader]]).
+> [P]. At Out of Bounds a critic seat of the same model family, reading copies
+> with authorship stripped, still found the author seat's over-claimed fixes
+> and an unasked change that broke a law. Weak evidence that a separate seat
+> with stripped authorship recovers some independence, even without swapping
+> the model.
 
 ## Related
 

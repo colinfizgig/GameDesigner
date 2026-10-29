@@ -8,7 +8,7 @@ evidence: practitioner
 tags: [clockwork-games, schedules, timetable, right-place-right-time, simultaneity, determinism, choreography, missable-events, time-as-resource, npc-routines]
 sources: ["[[sources/brown-2019-clockwork-games-and-time-loops]]", "[[sources/sexy-brutale-design-interviews]]", "[[sources/64-dream-2000-majoras-mask-interview]]", "[[sources/nintendo-2015-iwata-asks-majoras-mask-3d]]", "[[sources/outer-wilds-later-designer-interviews]]", "[[sources/cameron-2015-outer-wilds-road-to-igf]]", "[[sources/deathloop-bakaba-interviews-2021]]", "[[sources/elsinore-golden-glitch-interviews]]", "[[sources/king-2021-antonio-twelve-minutes]]", "[[sources/van-mol-2025-decisions-in-the-loop]]", "[[sources/ghost-trick-takumi-interview-and-criticism]]", "[[sources/potter-2022-shadows-of-doubt-preview]]", "[[sources/macleod-2020-the-longing-waiting]]"]
 created: 2026-10-10
-updated: 2026-10-17
+updated: 2026-10-29
 ---
 
 # Clockwork worlds and schedules
@@ -156,6 +156,12 @@ rooms at once and each visitor sees a different cut of it (MCV 2018, n.p.).
 > midnight, played in one to two hours, is longer than any single day in
 > these cases. Does each venue keep its own small clock inside the town's
 > large one?
+
+> [!studio] **Every help on the clock** ([[field-reports/out-of-bounds-2026-10-29-repeat-days-fill-with-waiting]]).
+> [E], small, agent players. Two Out of Bounds designs fixed each person's
+> help to an hour of a long day; in play the clock, not the player, set the
+> shape of each day, and players waited through hours to reach the late ones.
+> Bears on the sixteen-hours question above.
 
 ## Related
 

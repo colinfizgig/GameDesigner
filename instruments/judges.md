@@ -9,7 +9,7 @@ tags: [E4, llm-as-judge, rubric, pairwise, blind, length-bias, positivity-bias, 
 sources: ["[[sources/fein-2025-litbench]]", "[[sources/chakrabarty-2024-art-or-artifice]]", "[[sources/huang-2026-narra-gym]]", "[[sources/li-2026-meeplelm]]", "[[sources/sun-2025-drama-llama]]", "[[sources/jiang-2026-opengame]]", "[[sources/sweetser-wyeth-2005-gameflow]]", "[[sources/desurvire-2004-hep-heuristics]]", "[[sources/church-1999-formal-abstract-design-tools]]", "[[sources/interesting-decisions-debate]]", "[[sources/iten-meaningful-choices]]", "[[sources/fendt-2012-illusion-of-agency]]", "[[sources/mawhorter-choice-poetics]]", "[[sources/stang-2019-this-action-will-have-consequences]]", "[[sources/panickssery-2024-llm-self-preference]]", "[[sources/kim-2025-correlated-errors-llms]]", "[[sources/kahneman-sibony-sunstein-2021-noise]]", "[[sources/hogenbirk-2018-clarifying-incoherence]]", "[[sources/haahr-2023-lovecraftian-horror-story-driven-games]]", "[[sources/rose-2013-stanley-parable-behind-the-scenes]]", "[[sources/pope-2012-2013-papers-please-devlog]]"]
 compiled_from: ["[[concepts/judge-reliability]]", "[[concepts/meaningful-choice]]", "[[concepts/false-choice]]", "[[concepts/ludonarrative-fit]]", "[[concepts/over-resolution]]", "[[concepts/over-explanation]]", "[[concepts/questionnaire-validity]]", "[[frameworks/ttcw]]", "[[frameworks/gameflow]]", "[[frameworks/play-and-hep-heuristics]]", "[[studio/lessons-from-the-witness-loop]]", "[[concepts/independence-of-judges]]", "[[concepts/world-consistency-and-secondary-belief]]"]
 created: 2026-10-08
-updated: 2026-10-28
+updated: 2026-10-29
 ---
 
 # Judges (E4)
@@ -90,6 +90,7 @@ per-choice rubric; see §5 for a condition on that.
 | Drama Llama (Sun et al. 2025) | an LLM deciding whether storylet triggers fired was experienced as stochastic (p. 4) | [E] | a judge used as a gate needs its own repeatability check |
 | OpenGame (Jiang et al. 2026) | its intent-alignment judge checks presence of requested features, not quality (p. 7) | [E] | presence checks are cheap and reliable; do not mistake them for quality |
 | GameFlow (Sweetser & Wyeth 2005) | validated by one expert review of two games, the ranking known beforehand (pp. 11, 19, 22) | [E] | heuristic judging by humans is no better validated |
+| Out of Bounds critic seat ([[field-reports/out-of-bounds-2026-10-29-revision-claims-need-a-second-reader]]) | a separate critic seat of the author seats' own family, reading revisions with authorship stripped, found fixes the author seat claimed but had not made, and an unasked change that broke a design law | [P], one game, agent seats | a separate seat with authorship stripped recovers some independence on checkable faults; an author's account of its own fixes is a claim for the judge, not a result |
 | Witness loop | a local judge filed 4 favourable and 1 failure where Opus filed 1 and 5; starved judges zero-filled cells; the yield of a pastiche judge was its list of reasons | studio | frontier at boundaries; token floors; keep the reasons |
 
 **Summary of the evidence.** Judges are usable for coarse, holistic, blind
@@ -223,6 +224,10 @@ preference model (LitBench's 78%).
   among the models a subagent can run here, so the boundary judge is the most
   distant one available (`claude-fable-5-1`, the 2026-10-28 ruling under
   Status), never the author seats' own model. Authorship is never shown.
+  Where only same-family seats can run (loops, gates), the judge is still a
+  separate seat that reads the work itself, not the author's account of
+  what changed: that separation recovers some independence (§1, Out of
+  Bounds row; one game, [P]), though not from shared errors.
   **Stated confidence is not a weight** when pooling.
 - **Dimension separation** before trusting any multi-heading rubric:
   [[outputs/instrument-candidates/ic008-dimension-separation-check]].

@@ -61,5 +61,6 @@ regenerates the catalogue from page frontmatter on every ingest.
 | Concepts | 163 | [[index/concepts]] |
 | Frameworks | 22 | [[index/frameworks]] |
 | Studio (Ships of Thespis, read-only mirror) | 7 | [[index/studio]] |
+| Field reports (lessons from the games) | 4 | [[index/field-reports]] |
 | Sources | 266 | [[index/sources]] |
 | Literature (people and bodies of work) | 85 | [[index/lit]] |
