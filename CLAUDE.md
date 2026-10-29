@@ -43,7 +43,8 @@ games; game design broadly (motivation, evaluation, practice, the weird genre, L
    is written separately, in different words. The Author learns *how to make* a meaningful choice, never *how one is
    scored*.
    - **Enforcement (soft):** the `wall.py` hook refuses every subagent except the instrument-side agents in
-     `.claude/agents/` (critic, playtest-analyst, pitch-setter, exploiter) access to the three instrument folders.
+     `.claude/agents/` (critic, playtest-analyst, pitch-setter, exploiter) access to the three instrument folders
+     and to each game's `playtests/*/instrument-side/`. It checks Read, Grep, Glob, Bash and PowerShell.
    - So author seats run as subagents, and instrument seats run as the named agents.
    - Refusals are logged to `tools/hooks/wall-log.jsonl`.
    - If the wall ever leaks, the instruments move to their own repo.

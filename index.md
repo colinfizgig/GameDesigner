@@ -55,7 +55,7 @@ regenerates the catalogue from page frontmatter on every ingest.
 | Fold candidates (designer spec) | 12 | [[index/outputs-folds]] |
 | Twin candidates (game-designer consultants) | 6 | [[index/outputs-twin-candidates]] |
 | Instruments (never shown to the Author) | 6 | [[index/instruments]] |
-| Instrument candidates (never shown to the Author) | 21 | [[index/outputs-instrument-candidates]] |
+| Instrument candidates (never shown to the Author) | 23 | [[index/outputs-instrument-candidates]] |
 | Plans and hand-offs | 3 | [[index/outputs]] |
 | Synthesis | 10 | [[index/synthesis]] |
 | Concepts | 163 | [[index/concepts]] |

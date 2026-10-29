@@ -122,7 +122,7 @@ def wire(slug, d):
     rule = "//" + dv[0].lower() + dv[2:] if dv[1:2] == ":" else "/" + dv  # D:/x -> //d/x (permission-rule form)
     settings = {
         "permissions": {"additionalDirectories": [dv], "deny": [f"Edit({rule}/**)"]},
-        "hooks": {"PreToolUse": [{"matcher": "Read|Grep|Glob|Bash", "hooks": [
+        "hooks": {"PreToolUse": [{"matcher": "Read|Grep|Glob|Bash|PowerShell", "hooks": [
             {"type": "command", "command": f"python {dv}/tools/hooks/wall.py"}]}]},
     }
     write(os.path.join(d, ".claude", "settings.json"), json.dumps(settings, indent=2) + "\n")
@@ -544,24 +544,37 @@ def cmd_check(a):
 
 # ---------- riff and verdict ------------------------------------------------
 
-def cmd_riff(a):
+def run_scope(a, st):
+    """A run (--run) keeps its own direction log, verdicts and round counts under runs/<run>/, blind to the others."""
     d = project_dir(a.slug)
+    run = getattr(a, "run", None)
+    if not run:
+        return d, st
+    if not os.path.isdir(os.path.join(d, "runs", run)):
+        sys.exit(f"no run '{run}' in {rel(d)}/runs/")
+    return os.path.join(d, "runs", run), st.setdefault("runs", {}).setdefault(run, {})
+
+
+def cmd_riff(a):
     st = load_state(a.slug)
+    d, sc = run_scope(a, st)
     stage = a.stage or st.get("stage", "?")
-    st.setdefault("rounds", {})[stage] = st["rounds"].get(stage, 0) + 1
-    st.setdefault("history", []).append({"date": TODAY, "event": f"riff {stage}"})
+    rounds = sc.setdefault("rounds", {})
+    rounds[stage] = rounds.get(stage, 0) + 1
+    tag = f" (run {a.run})" if a.run else ""
+    st.setdefault("history", []).append({"date": TODAY, "event": f"riff {stage}{tag}"})
     save_state(a.slug, st)
     append(os.path.join(d, "direction-log.md"),
-           f"\n## [{TODAY}] Riff ({stage}, round {st['rounds'][stage]})\n"
+           f"\n## [{TODAY}] Riff ({stage}{tag}, round {rounds[stage]})\n"
            f"**Direction (Colin's words):** \"{a.note}\"\n"
            f"**Sorted as:** {a.sort or 'to sort (vision / means)'}\n"
            f"**Author's response:** pending\n")
-    print(f"logged riff round {st['rounds'][stage]} for {stage} in projects/{a.slug}/direction-log.md")
+    print(f"logged riff round {rounds[stage]} for {stage}{tag} in {rel(os.path.join(d, 'direction-log.md'))}")
 
 
 def cmd_verdict(a):
-    d = project_dir(a.slug)
     st = load_state(a.slug)
+    d, sc = run_scope(a, st)
     packet = os.path.join(d, "packets", f"{a.stage}-{a.version}-packet.md")
     if not os.path.exists(packet):
         # a version written in answer to the critic has no packet of its own: use the stage's latest
@@ -570,26 +583,32 @@ def cmd_verdict(a):
             if os.path.isdir(pdir) else []
         packet = os.path.join(pdir, older[-1]) if older else packet
     lead = load_doc(packet)[0].get("lead_skin", "?") if os.path.exists(packet) else "?"
-    rounds = st.get("rounds", {}).get(a.stage, 0)
+    rounds = sc.get("rounds", {}).get(a.stage, 0)
     vpath = os.path.join(d, "verdicts.md")
     if not os.path.exists(vpath):
         write(vpath, VERDICTS_HEADER.format(title=st.get("title", a.slug), slug=a.slug, date=TODAY))
     append(vpath, f"| {TODAY} | {a.stage} | {a.version} | {lead} | {a.verdict} | {a.rating or ''} | {rounds} | {a.note or ''} |\n")
     if a.verdict == "accept":
-        st.setdefault("accepted", {})[a.stage] = a.version
-        st["rounds"][a.stage] = 0
+        sc.setdefault("accepted", {})[a.stage] = a.version
+        sc.setdefault("rounds", {})[a.stage] = 0
         src = os.path.join(d, "design", f"{a.stage}-{a.version}.md")
         if os.path.exists(src):
             shutil.copyfile(src, os.path.join(d, "design", f"{a.stage}-accepted.md"))
-    st.setdefault("history", []).append({"date": TODAY, "event": f"verdict {a.stage} {a.version} {a.verdict}"})
+    tag = f" (run {a.run})" if a.run else ""
+    st.setdefault("history", []).append({"date": TODAY, "event": f"verdict {a.stage} {a.version} {a.verdict}{tag}"})
     save_state(a.slug, st)
     print(f"recorded: {a.stage} {a.version} {a.verdict} (lead {lead}, riff rounds {rounds})")
 
 
 def cmd_report(a):
     agg = defaultdict(lambda: {"accept": 0, "revise": 0, "reject": 0, "ratings": [], "rounds": []})
+    paths = []
     for s, pd in sorted(all_projects().items()):
-        p = os.path.join(pd, "verdicts.md")
+        paths.append(os.path.join(pd, "verdicts.md"))
+        rd = os.path.join(pd, "runs")
+        if os.path.isdir(rd):
+            paths += [os.path.join(rd, r, "verdicts.md") for r in sorted(os.listdir(rd))]
+    for p in paths:
         if not os.path.exists(p):
             continue
         for line in read(p).splitlines():
@@ -633,10 +652,12 @@ def main():
     p.set_defaults(fn=cmd_stage)
     p = sub.add_parser("check"); p.add_argument("file"); p.add_argument("--stage"); p.set_defaults(fn=cmd_check)
     p = sub.add_parser("riff"); p.add_argument("slug"); p.add_argument("note")
-    p.add_argument("--sort", choices=["vision", "means", "unsure"]); p.add_argument("--stage"); p.set_defaults(fn=cmd_riff)
+    p.add_argument("--sort", choices=["vision", "means", "unsure"]); p.add_argument("--stage")
+    p.add_argument("--run", help="log the riff in runs/<run>/, blind to the other runs"); p.set_defaults(fn=cmd_riff)
     p = sub.add_parser("verdict"); p.add_argument("slug"); p.add_argument("stage"); p.add_argument("version")
     p.add_argument("verdict", choices=["accept", "revise", "reject"]); p.add_argument("--rating", type=int)
-    p.add_argument("--note"); p.set_defaults(fn=cmd_verdict)
+    p.add_argument("--note"); p.add_argument("--run", help="record the verdict in runs/<run>/")
+    p.set_defaults(fn=cmd_verdict)
     p = sub.add_parser("report"); p.set_defaults(fn=cmd_report)
     a = ap.parse_args()
     sys.exit(a.fn(a) or 0)

@@ -3,7 +3,7 @@ title: The Author Studio (in-session, no API)
 type: meta
 status: draft
 created: 2026-10-08
-updated: 2026-10-27
+updated: 2026-10-28
 ---
 
 # The Author Studio
@@ -80,6 +80,8 @@ Above Paradowski), and can serve any game with an engine profile.
    skin answers them.
 5. Colin reads and riffs: `author.py riff <slug> "<note>"`, then a new version.
    He gives a verdict: `author.py verdict <slug> S1 vN accept|revise|reject --rating N`.
+   In a parallel run, both take `--run <run>`: the riff goes to `runs/<run>/direction-log.md`, the verdict to
+   `runs/<run>/verdicts.md`, and the round counts are the run's own, so neither run sees the other's direction.
 6. An accepted document becomes `design/<stage>-accepted.md`, the input to the
    next stage.
 
