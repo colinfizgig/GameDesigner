@@ -10,7 +10,7 @@ output: "design/<stage>-v{n+1}.md"
 required_sections: []
 min_solutions: 0
 created: 2026-10-08
-updated: 2026-10-27
+updated: 2026-10-29
 ---
 
 # Riff: the revision loop
@@ -28,7 +28,10 @@ This is the direction loop ([[handbook/the-direction-loop]]) as an operation.
    `vN`, and write the new one as `vN+1`. A fix still obeys the laws ledger; if
    it needs an exception, find the world's reason or bring the law to Colin. If a
    note asks for something hard to make, say so with options, never a quiet
-   stand-in.
+   stand-in. When a note or a play brief finds the opening hard to enter, revise
+   it in the opening build (S1, step 3): change what the player meets, try it on
+   fresh players with the Director, and only then write it into the document. A
+   change to the opening counts as made once players find their way in with it.
 4. **Report back in four parts:** what changed, and why; what was declined or
    only partly done, and why (logged in `uptake.md`); and what needs deciding.
    Few questions, each saying what it decides. For means and structural findings

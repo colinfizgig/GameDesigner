@@ -6,13 +6,13 @@ status: draft
 lead: lead-designer
 support: ["puzzle-smith"]
 consult: ["wells", "dudeney", "mackenzie", "lovecraft", "blackwood", "howard", "wright-editor"]
-inputs: ["brief.md", "standing.md", "harvest.md"]
+inputs: ["brief.md", "standing.md", "harvest.md", "design/W-accepted.md"]
 output: "design/N-v{n}.md"
 required_sections: ["The nugget", "The four questions", "Why the mechanics are the story", "The proof unit", "The first five minutes", "The shape of the whole", "What it rules out", "The play check", "Open forks"]
 min_solutions: 3
 solutions_scope: first
 created: 2026-10-10
-updated: 2026-10-27
+updated: 2026-10-29
 ---
 
 # N: The nugget
@@ -29,7 +29,10 @@ A nugget is **one sentence** that answers four things at once:
 - what "home" or the goal is.
 
 ## Procedure
-1. **Brainstorm wide** when the nugget is open: 6–8 one-line candidates, grouped
+1. **Start from the workshop.** Where a pitch workshop has run (stage W), its
+   accepted counter-pitch, with Colin's riffs, is the starting point; sharpen it
+   rather than brainstorming afresh.
+   **Brainstorm wide** when the nugget is open and no workshop has run: 6–8 one-line candidates, grouped
    by who or what made the place. Colin reacts; the Author builds on what he
    picks. His own idea, once offered, leads.
 2. **Sharpen** it into the one sentence. Test it aloud: can it be said to
@@ -37,7 +40,9 @@ A nugget is **one sentence** that answers four things at once:
 3. **Prove it with one unit.** The puzzle-smith designs a single unit (a room,
    scene, hole or encounter) in which the nugget's story *is* the puzzle: at least three solutions, each
    of which is a piece of the story. If the proof unit needs the story explained
-   beside it, the nugget isn't carrying the mechanics yet.
+   beside it, the nugget isn't carrying the mechanics yet. Where the workshop
+   ran, start from the accepted counter-pitch's cheapest test: it is the first
+   shape of the proof unit.
 4. **Put it in front of play (the Director's paper gate).** Before the verdict,
    the proof unit and the first five minutes are played on cards, on paper or as
    text by cold players; where the core verb is physical, a toy check in a

@@ -3,7 +3,7 @@
 Usage (from the vault root):
   python tools/author.py new <slug> --title "Title" --engine out-of-bounds
   python tools/author.py status [<slug>]
-  python tools/author.py stage <slug> <S0|N|S1|S2|S3|S4|riff> [--run R] [--stance S]   # writes a packet; prints its path
+  python tools/author.py stage <slug> <S0|W|N|S1|S2|S3|S4|riff> [--run R] [--stance S]   # writes a packet; prints its path
   python tools/author.py check <file> [--stage S1]                # validates a stage document
   python tools/author.py riff <slug> "<note, verbatim>" [--sort vision|means|unsure] [--stage S1]
   python tools/author.py verdict <slug> <stage> <vN> <accept|revise|reject> [--rating 1-5] [--note "..."]
@@ -21,7 +21,7 @@ PROJECTS = os.path.join(VAULT, "projects")  # legacy: games now live in their ow
 GAMES_JSON = os.path.join(VAULT, "games.json")
 GAMES_HOME = os.path.join(os.path.dirname(VAULT), "Games")
 TEMPLATE = os.path.join(AUTH, "game-template")
-STAGE_FILES = {"S0": "S0-pitch.md", "N": "N-nugget.md", "S1": "S1-rough-design.md", "S2": "S2-worked-design.md",
+STAGE_FILES = {"S0": "S0-pitch.md", "W": "W-workshop.md", "N": "N-nugget.md", "S1": "S1-rough-design.md", "S2": "S2-worked-design.md",
                "S3": "S3-build-handoff.md", "S4": "S4-playtest.md", "riff": "RIFF.md"}
 TODAY = datetime.date.today().isoformat()
 
@@ -487,7 +487,7 @@ def cmd_check(a):
         if not any(h.startswith(req.lower()) for h in have):
             fails.append(f"missing section: ## {req}")
     # provenance
-    if stage in ("N", "S1", "S2", "S3", "S4") and "provenance" not in meta:
+    if stage in ("W", "N", "S1", "S2", "S3", "S4") and "provenance" not in meta:
         fails.append("frontmatter has no provenance line")
     # units and solutions
     minsol = int(smeta.get("min_solutions", 0) or 0)

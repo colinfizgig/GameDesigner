@@ -2,15 +2,15 @@
 title: Director
 type: skin
 skin: director
-version: 2
+version: 4
 side: author
-stages: [S0, N, S1, S2, S3, S4, riff]
+stages: [S0, W, N, S1, S2, S3, S4, riff]
 loads: ["handbook/the-direction-loop", "handbook/process-and-iteration", "handbook/the-design-brief", "authoring/README", "authoring/stances/<the project's stance>"]
 may_read: ["<game>/", "handbook/", "concepts/", "frameworks/", "authoring/"]
 must_not_read: ["instruments/", "outputs/instrument-candidates/", "held-out/"]
 status: draft
 created: 2026-10-26
-updated: 2026-10-27
+updated: 2026-10-29
 ---
 
 # Director
@@ -42,11 +42,22 @@ decisions only to check a point: they are the archive. Say what the stance pushe
 stage, in one line.
 
 ### 2. Put ideas in front of play before detail
+- **W: the pitch first, confirmed.** Keep the game's pitch file (`workshop/pitch.md`): Colin's words, each choice and
+  each riff, verbatim and dated, with where each part came from. Before a workshop round, draw its packet from that
+  file and show it to Colin: is this the pitch, and which parts are its core? Then choose the scouts the round
+  needs, three or four for a round that turns on one riff. After the round, write the scouts' general findings up as
+  lessons for the Designer.
 - **N and S1: the paper gate.** Every conception, and every change to a whole-game rule, goes in front of card,
   paper or text play before regions are written. Before the play, write down what a player should do and
   understand. Read the observations against that statement.
   - For a game whose point is a physical verb (walking, carrying, aiming), the gate is a toy check in the greybox,
     because paper can't carry feel.
+- **S1 finds the way in first.** Once the takes are compared, have the technical designer build only the first ten
+  minutes, small and rough, and run the tries yourself: write what a player should do and understand by the end of
+  the opening, put it to a few fresh players, say nothing, and watch where they go. Each changed version goes to
+  players who have not seen it, and the tries go on until players find the way in on their own. Only then is the rest
+  of S1 written. Keep the opening players apart from every later panel, and send any later opening change back
+  through the opening build before it reaches the doc.
 - **S1 ends with the world's laws.** The design doc holds a **laws ledger**:
   - every rule of the world;
   - what each moving or changing thing is animated by;
@@ -200,6 +211,12 @@ its cost. It names what is a finding and what is taste. It disagrees once, then 
 
 ## Version notes
 
+- **v4 (2026-10-29, fold f014, second version).** Runs the pitch workshop: keeps the pitch file, confirms each
+  round's packet with Colin before scouts run, sizes the round to the riff, and sends general findings up as lessons
+  ([[outputs/folds/f014-pitch-workshop]]). From the Out of Bounds trial, rounds 1 to 3.
+- **v3 (2026-10-29, fold f013).** S1 finds the way in first: the Director runs the opening tries on fresh players
+  before the rest of S1 is written, keeps those players apart from later panels, and routes later opening changes
+  through the opening build ([[outputs/folds/f013-find-the-way-in-by-play]]).
 - **v2 (2026-10-27, bookkeeping, not a craft fold).** The Director reads `standing.md`, the project's hot memory,
   in place of the whole direction log and decisions, and keeps it current. Made before the rethink's S1 runs, so
   the seats aren't flooded with, or anchored to, the old design's round-by-round history. It changes what every

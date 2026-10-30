@@ -5,7 +5,7 @@ status: draft
 domains: [process, llm-authorship]
 tags: [folds, ratchet, d1, G2, G6]
 created: 2026-10-08
-updated: 2026-10-27
+updated: 2026-10-29
 ---
 
 # Fold candidates
@@ -131,10 +131,12 @@ f008 was a declared batch and is applied. From f009 on, folds go in one at a tim
 
 | # | Fold | Target | Status | Measured by |
 |---|---|---|---|---|
-| 9 | [[outputs/folds/f009-rule-ladder]] | the Studio's stages and skins | proposed | a toy or paper gate played to a fourth pass (ic010 Part B measures) |
+| 9 | [[outputs/folds/f009-rule-ladder]] | the Studio's stages and skins | measured 2026-10-29: partly confirmed | a toy or paper gate played to a fourth pass (ic010 Part B measures) |
 | 10 | [[outputs/folds/f010-priors-step]] | the Studio's stages and skins | proposed | [[outputs/instrument-candidates/ic011-call-it-probe]] |
 | 11 | [[outputs/folds/f011-people-as-rule-systems]] | the Studio's stages and skins | proposed | ic010 Part B's care measure, per day log |
 | 12 | [[outputs/folds/f012-novum-ledger]] | the Studio's stages and skins | idea (waits for a speculative pitch) | the critic's count of late laws; a sameness check |
+| 13 | [[outputs/folds/f013-find-the-way-in-by-play]] | the Studio's stages and skins | applied 2026-10-29; ic014 parked (see f014) | a new pre-registration (ic014): ic012's opening measures on Out of Bounds run A, and on a held-out pitch written twice blind, with and without the fold |
+| 14 | [[outputs/folds/f014-pitch-workshop]] | a new stage (W) and seat (scout), declared batch | applied 2026-10-29 for the Out of Bounds trial | Colin's judgement of the counter-pitches; whether the workshop names what Out of Bounds later paid for in play |
 
 The suggested order is f009 first, because it answers the nugget toy's main gap and the rethink's paper gates can
 measure it. f011 comes next, then f010 once ic011 exists.

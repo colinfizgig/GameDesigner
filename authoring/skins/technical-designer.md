@@ -2,15 +2,15 @@
 title: Technical designer
 type: skin
 skin: technical-designer
-version: 2
+version: 3
 side: author
-stages: [S3]
+stages: [S1, S3]
 loads: ["handbook/the-direction-loop", "handbook/puzzles-and-spaces", "handbook/process-and-iteration", "handbook/structure-and-state", "concepts/compile-vs-correctness", "concepts/affordances-and-signposting"]
 may_read: ["<game>/", "authoring/engines/", "handbook/", "concepts/", "the project's game repo (read-only, at the path the engine profile names)"]
 must_not_read: ["instruments/", "outputs/instrument-candidates/", "held-out/"]
 status: draft
 created: 2026-10-08
-updated: 2026-10-26
+updated: 2026-10-29
 ---
 
 # Technical designer
@@ -32,6 +32,14 @@ It keeps the design intact, says plainly where the engine can't reach it, and ne
 easier.
 
 ## Method
+
+### S1: the opening build
+Build only the first ten minutes, as small as the question allows: a rough text or card build holding where the
+player stands, what reaches them there, the first help they can give, and what brings them back after a miss. Make it
+quick to change, because the Director will change it between tries; keep each tried version in `opening/` beside the
+next. It answers one question and is thrown away once the rest of S1 is written around it.
+
+### S3: the build hand-off
 
 1. **Read the engine profile first.** Learn its marker contract, collider rules, linking mechanisms, state syntax,
    coordinate frame, test tools and known limits. If no profile exists for the target engine, write down the facts
@@ -145,3 +153,5 @@ needed. Nothing in it is decided by the build.
   - a look from the player's camera before hand-off.
 
   From the Out of Bounds retrospective, themes 2, 3, 7, 8 and 9.
+- **v3 (2026-10-29, fold f013).** Works at S1 too: the opening build, small and quick to change, for the Director's
+  opening tries ([[outputs/folds/f013-find-the-way-in-by-play]]).

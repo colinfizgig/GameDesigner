@@ -17,10 +17,10 @@ It serves Colin's 3D puzzle and exploration games (Out of Bounds, Escape Artist,
 Above Paradowski), and can serve any game with an engine profile.
 
 ```
- S0 PITCH ─► N NUGGET ─► S1 ROUGH DESIGN DOC ─► riff ─► S2 WORKED DESIGN ─► riff ─► S3 BUILD HAND-OFF ─► S4 PLAYTEST
- interviewer  lead-designer  lead-designer (+lens takes)   world-builder, puzzle-smith,    technical-designer  playtest-analyst
-              + one proof    puzzle-smith, world-builder    writer (+voice skin)            (engine profile)    (separate agent)
-                unit
+ S0 PITCH ─► W WORKSHOP ─► N NUGGET ─► S1 ROUGH DESIGN DOC ─► riff ─► S2 WORKED DESIGN ─► riff ─► S3 BUILD HAND-OFF ─► S4 PLAYTEST
+ interviewer 5 scouts,      lead-designer  lead-designer (+lens takes)   world-builder, puzzle-smith,    technical-designer  playtest-analyst
+             then a chair:  + one proof    puzzle-smith, world-builder    writer (+voice skin)            (engine profile)    (separate agent)
+             A/B/C pitches    unit
           consultants on call: wells · dudeney · mackenzie      voices: lovecraft · blackwood · howard · wright-editor
           critic: a separate agent, the only skin besides the analyst that reads instruments/
 ```

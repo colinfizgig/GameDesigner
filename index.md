@@ -48,14 +48,14 @@ regenerates the catalogue from page frontmatter on every ingest.
 | Section | Pages | Catalogue |
 |---|---|---|
 | Handbook — the Author's grounding (author-facing) | 14 | [[index/handbook]] |
-| Author Studio — skins | 19 | [[index/authoring-skins]] |
-| Author Studio — stages | 8 | [[index/authoring-stages]] |
+| Author Studio — skins | 20 | [[index/authoring-skins]] |
+| Author Studio — stages | 9 | [[index/authoring-stages]] |
 | Author Studio — engine profiles | 1 | [[index/authoring-engines]] |
 | Author Studio | 3 | [[index/authoring]] |
-| Fold candidates (designer spec) | 12 | [[index/outputs-folds]] |
+| Fold candidates (designer spec) | 14 | [[index/outputs-folds]] |
 | Twin candidates (game-designer consultants) | 6 | [[index/outputs-twin-candidates]] |
 | Instruments (never shown to the Author) | 6 | [[index/instruments]] |
-| Instrument candidates (never shown to the Author) | 23 | [[index/outputs-instrument-candidates]] |
+| Instrument candidates (never shown to the Author) | 25 | [[index/outputs-instrument-candidates]] |
 | Plans and hand-offs | 3 | [[index/outputs]] |
 | Synthesis | 10 | [[index/synthesis]] |
 | Concepts | 163 | [[index/concepts]] |

@@ -4,7 +4,7 @@ type: stage
 stage: S1
 status: draft
 lead: lead-designer
-support: ["puzzle-smith", "world-builder"]
+support: ["puzzle-smith", "world-builder", "technical-designer"]
 consult: ["wells", "dudeney", "mackenzie", "lovecraft", "blackwood", "howard", "wright-editor"]
 inputs: ["brief.md", "standing.md", "design/N-accepted.md", "harvest.md", "takes/README.md"]
 output: "design/S1-v{n}.md"
@@ -12,7 +12,7 @@ required_sections: ["Pitch in verbs", "Puzzle grammar", "First unit, fully desig
 min_solutions: 3
 solutions_scope: first
 created: 2026-10-08
-updated: 2026-10-27
+updated: 2026-10-29
 ---
 
 # S1: Rough design doc
@@ -30,20 +30,37 @@ Strong on play first; theme comes out of play.
    Agreement on structure is a strong signal; agreement on taste is an open
    question for Colin, since the takes share their priors. Write
    `takes/comparison.md`.
-3. **Consult (optional).** Put one or two translated questions to a consultant
+3. **Find the way in (the opening build).** Before the rest of the document is
+   written, make the first ten minutes of the recommended direction playable on
+   their own: a small, rough, throwaway text or card build of only the opening,
+   holding where the player stands, what reaches them there, the first help they
+   can give, and what brings them back after a miss. Bring the first help to the
+   player where they begin, or let the place lead them to it, and leave a first
+   miss a clear second chance within the same stretch of play. Before each try,
+   write what a player should do and understand by the end of the opening; the
+   Director puts it to a few fresh players, says nothing, and watches where they
+   go and what they take the day to be. Change what they meet and try the new
+   version on players who have not seen it, until players find the way in on
+   their own. Keep these players apart from any later panel. Record each try in
+   `opening/` (the build, the statement, what the players did, what changed).
+4. **Consult (optional).** Put one or two translated questions to a consultant
    or voice skin. For example, a puzzle consultant on a unit's several routes, or Wells on
    the toy. Log each suggestion in `uptake.md`.
-4. **Synthesise** `design/S1-v1.md`: the convergent core, plus the recommended
-   direction, with every unresolved choice listed under **Riff points** as an
-   explicit option set. Write the **World laws** section with the world-builder:
-   the laws ledger, and each central question's mode, declared before any cause
-   is proposed.
-5. **Put it in front of play (the Director's paper gate).** The first unit, the
+5. **Synthesise** `design/S1-v1.md` around the opening play found: the convergent
+   core, plus the recommended direction, with every unresolved choice listed under
+   **Riff points** as an explicit option set. Write the **World laws** section with
+   the world-builder: the laws ledger, and each central question's mode, declared
+   before any cause is proposed.
+6. **Put it in front of play (the Director's paper gate).** The first unit, the
    first ten minutes and the world's laws are played on cards, paper or text by
    cold players (a toy check where the verb is physical), against a statement,
    written beforehand, of what a player should do and understand. The gate runs
-   again on any later change to a whole-game rule.
-6. **Check:** run `author.py check design/S1-v1.md --stage S1`. Then the
+   again on any later change to a whole-game rule. When play finds the opening
+   hard to enter, here or at any later version, go back to the opening build:
+   change it, try it on fresh players, and only then write the change into the
+   document. A change to the opening counts as made once players have found
+   their way in with it.
+7. **Check:** run `author.py check design/S1-v1.md --stage S1`. Then the
    **critic** (a separate agent, on every version) reviews it and writes observations, in play
    terms only, to `design/S1-vN-critic.md`. The lead-designer answers them in
    `S1-v(N+1)` with a `## Critic response` table (fixed or declined, with
@@ -62,7 +79,9 @@ Strong on play first; theme comes out of play.
 - **Second unit, sketched**: teach, test, twist with one new atom; solutions in
   brief.
 - **Set piece, sketched**.
-- **The first ten minutes**: beat by beat.
+- **The first ten minutes**: beat by beat, as play settled it: the version the
+  opening tries settled on, then each earlier try in a line with what its change
+  taught.
 - **World and structure**: the pattern by name, justified against habit; a map
   sketch; gates.
 - **Mystery spine**: the questions; **the Why, in full**; a `clues` block for the
